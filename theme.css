@@ -641,3 +641,19 @@ html.light .hw-report-go:hover {
         height: 2em;
     }
 }
+
+/* Heavier reading text, with citations below the source list. */
+.table p { font-weight: 700; }
+sup.cite a {
+    display: inline-block;
+    padding: 0.25em 0.12em;
+    line-height: 1.2;
+    font-weight: 700;
+    text-decoration: underline !important;
+    text-underline-offset: 0.12em;
+}
+.hw-citation-source { scroll-margin-top: 5rem; }
+.hw-citation-source:target {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}

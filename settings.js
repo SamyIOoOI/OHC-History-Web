@@ -607,3 +607,33 @@
         }
     }
 })();
+
+// Keep citations after the sources, in the same link-and-icon format.
+(() => {
+    const table = document.querySelector('.table');
+    if (!table) return;
+    const markers = [...table.querySelectorAll('sup.cite a[href^="#src"]')];
+    if (!markers.length) return;
+    const numbers = [...new Set(markers.map(marker => marker.getAttribute('href').slice(4)))].sort((a, b) => Number(a) - Number(b));
+    const heading = document.createElement('h1');
+    heading.className = 'hw-citations-heading';
+    heading.style.fontSize = 'large';
+    heading.textContent = 'Citations:';
+    const citations = document.createDocumentFragment();
+    citations.appendChild(heading);
+    for (const number of numbers) {
+        const source = document.getElementById('src' + number);
+        if (!source) continue;
+        const link = source.cloneNode(true);
+        link.id = 'citation-' + number;
+        link.classList.add('hw-citation-source');
+        link.removeAttribute('style');
+        link.insertBefore(document.createTextNode('[' + number + '] '), link.firstChild);
+        citations.appendChild(link);
+    }
+    table.appendChild(citations);
+    for (const marker of markers) {
+        const number = marker.getAttribute('href').slice(4);
+        if (document.getElementById('citation-' + number)) marker.setAttribute('href', '#citation-' + number);
+    }
+})();
