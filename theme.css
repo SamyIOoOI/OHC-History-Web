@@ -642,8 +642,7 @@ html.light .hw-report-go:hover {
     }
 }
 
-/* Heavier reading text, with citations below the source list. */
-.table p { font-weight: 700; }
+/* Citations below the source list; original reading text weight retained. */
 sup.cite a {
     display: inline-block;
     padding: 0.25em 0.12em;
@@ -656,4 +655,10 @@ sup.cite a {
 .hw-citation-source:target {
     outline: 2px solid currentColor;
     outline-offset: 4px;
+}
+
+/* Source and citation rows are centered; the article remains left-aligned. */
+.table > a[id^="src"],
+.table > a.hw-citation-source {
+    text-align: center;
 }
