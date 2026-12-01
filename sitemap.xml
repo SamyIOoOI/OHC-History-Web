@@ -6,11 +6,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thehistoryweb.org/articles</loc>
-    <lastmod>2026-11-14</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://thehistoryweb.org/asia</loc>
     <lastmod>2026-11-14</lastmod>
     <priority>0.8</priority>
@@ -124,11 +119,6 @@
     <loc>https://thehistoryweb.org/europe</loc>
     <lastmod>2026-11-14</lastmod>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thehistoryweb.org/favicons/favicon-code</loc>
-    <lastmod>2026-11-14</lastmod>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thehistoryweb.org/</loc>
@@ -4084,5 +4074,8 @@
     <loc>https://thehistoryweb.org/subtopics/southam/modern/venezuelasfederalwar</loc>
     <lastmod>2026-11-14</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thehistoryweb.org/about</loc>
   </url>
 </urlset>

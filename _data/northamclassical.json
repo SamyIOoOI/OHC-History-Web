@@ -18,7 +18,69 @@
   "source3label": "Humanities LibreTexts: 12.2: Teotihuacan",
   "source3icon": "human.libretexts.org.png",
   "source4label": "UNESCO World Heritage Centre: Pre-Hispanic&#x20;City&#x20;of&#x20;Teotihuacan",
-  "source4icon": "whc.unesco.org.png"
+  "source4icon": "whc.unesco.org.png",
+  "article": [
+   {
+    "p": "Teotihuacan was the first great metropolis of the Americas. Located in the Basin of Central Mexico, it was the largest, most influential and most revered city in the history of the New World, and it flourished in the Classic Period of the first millennium CE.[[2]] Britannica calls it the largest and most influential city in pre-Aztec central Mexico.[[1]]"
+   },
+   {
+    "h2": "Founding and Growth"
+   },
+   {
+    "p": "The city was founded around 100 BCE and reached its peak population around 450 CE.[[3]] World History Encyclopedia says the city first formed between 150 BCE and 200 CE, benefited from a plentiful supply of spring water channelled through irrigation, and had its largest structures completed before the third century CE.[[2]] Population estimates vary by source: Britannica gives between 125,000 and 200,000 around 500 CE, and World History Encyclopedia says as high as 200,000 in the fourth century.[[1]][[2]] Older estimates give around 100,000 people, and eighty to ninety percent of the valley's population lived in the city, which covered about 21 square kilometers. UNESCO says the city was built between the first and seventh centuries AD.[[4]]"
+   },
+   {
+    "h2": "Planning and Monuments"
+   },
+   {
+    "p": "Teotihuacan was dominated by two gigantic pyramids and a huge sacred avenue.[[2]] The key structures are the Pyramid of the Moon, the Pyramid of the Sun and the Temple of Quetzalcoatl in the Ciudadela, and the layout is dominated by the Avenue of the Dead.[[1]] The Pyramid of the Sun is the largest building at the site, measuring 246 feet high and 736 feet wide.[[3]] UNESCO notes that the monuments are laid out on geometric and symbolic principles.[[4]] The layout is an example of the Mesoamerican tradition of planning cities as reflections of a view of the Universe.[[3]] The common people lived in multi-floor apartment compounds."
+   },
+   {
+    "figure": {
+     "src": "teotihuacan-pyramidsun.jpg",
+     "alt": "Three 1883 photographs: the Pyramid of the Sun seen from the Pyramid of the Moon, a carved stone head, and the Charnay excavations",
+     "cap": "The Pyramid of the Sun from the Pyramid of the Moon, a carved idol and the Charnay excavations, photographed in 1883. William Henry Jackson, 1883. Library of Congress, Public domain."
+    }
+   },
+   {
+    "h2": "A Multi-Ethnic City"
+   },
+   {
+    "p": "Archaeological evidence suggests Teotihuacan was a multi-ethnic city, with distinct quarters occupied by Otomi, Totonac, Zapotec, Mixtec, Maya and Nahua peoples.[[3]] The city's prosperity was based in part on control of the valuable obsidian deposits at nearby Pachuca, which were used to make spear and dart heads and were also a basis of trade.[[2]] Britannica says the city's origins and language remain unknown, and its inhabitants were skilled in ceramics and obsidian work.[[1]] Teotihuacan is the Aztec name, meaning \"Place of the Gods,\" and the original name has not been deciphered from surviving glyphs.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "teotihuacan-heads.jpg",
+     "alt": "Photograph of sixteen terracotta heads and figurine fragments found at Teotihuacan, arranged in rows",
+     "cap": "Terracotta heads from Teotihuacan in many styles, evidence of a city that drew people from across Mesoamerica. Desire Charnay, 1880. Bibliotheque nationale de France, Public domain."
+    }
+   },
+   {
+    "h2": "Influence"
+   },
+   {
+    "p": "It is a matter of debate whether Teotihuacan was the center of a state empire, but its influence is well documented, with Teotihuacano presence at numerous sites in Veracruz and the Maya region.[[3]] World History Encyclopedia says that at its height, from 375 to 500 CE, the city controlled a large area of the central highlands and likely exacted tribute.[[2]] UNESCO describes it as one of the most powerful cultural centres in Mesoamerica.[[4]]"
+   },
+   {
+    "h2": "Decline and Memory"
+   },
+   {
+    "p": "The date and cause of the decline vary. World History Encyclopedia says that around 600 CE the major buildings were destroyed by fire, artworks were smashed and the city went into decline.[[2]] Britannica describes a significant decline around 750 CE, possibly due to internal conflict, after which much of the city fell into ruin.[[1]] An older date is about 550 CE, with climate disruption suggested as a factor. The Aztecs revered the city and made pilgrimages to the ruins.[[1]] It remains the most visited ancient site in Mexico.[[2]]"
+   }
+  ],
+  "description": "Teotihuacan (c. 100 BCE-650 CE): the planned metropolis of the Avenue of the Dead and the Pyramids of the Sun and Moon.",
+  "keywords": [
+   "teotihuacan",
+   "pyramid of the sun",
+   "pyramid of the moon",
+   "avenue of the dead",
+   "mesoamerica",
+   "obsidian",
+   "classic period",
+   "quetzalcoatl",
+   "central mexico",
+   "apartment compounds"
+  ]
  },
  {
   "filename": "theadenaandhopewellcultures",
@@ -39,7 +101,63 @@
   "source3label": "Humanities LibreTexts: 5.3: Hopewell (100 BCE &ndash; 500 CE)",
   "source3icon": "human.libretexts.org.png",
   "source4label": "Britannica: Adena culture",
-  "source4icon": "britannica.com.png"
+  "source4icon": "britannica.com.png",
+  "article": [
+   {
+    "p": "Long before Europeans arrived, the woodlands of eastern North America were home to mound-building civilizations. The Adena culture came first. Britannica describes it as a culture of ancient North American Indian communities from about 500 BCE to 100 CE, centered in southern Ohio, with similar groups in Indiana, Kentucky and West Virginia.[[4]] The term Adena derives from the home of an early Ohio governor near Chillicothe, around which Adena-type mounds were found.[[4]]"
+   },
+   {
+    "h2": "The Adena"
+   },
+   {
+    "p": "The Adena lived in villages of circular houses with conical roofs built of poles, willows and bark, and subsisted by hunting, fishing and gathering wild plants.[[4]] Their utensils included stone hoes, axes and projectiles, stone smoking pipes and simple pottery.[[4]] Their ornaments of copper, mica and seashell attest to trade with faraway peoples.[[4]] Another Britannica account puts the Adena in the middle Ohio Valley by about 800 BCE, where corn cultivation seems to have played a role in subsistence.[[1]]"
+   },
+   {
+    "h2": "The Hopewell Tradition"
+   },
+   {
+    "p": "Hopewell culture was a group of related Native American cultures that flourished in eastern North America from about 100 BCE to 500 CE and are known for trade networks, earthworks and burial mounds.[[3]] Britannica dates the Hopewell peoples from 400 BCE to 400 CE, and says their success seems to have come from combining elements of the Archaic cultures with elements of the Adena culture.[[1]] It describes a well-organized village-based society in which surplus resources went into elaborate earthworks and wealth was concentrated in a restricted group of individuals.[[1]] The most outstanding feature was a burial complex: a large log tomb, later burned and covered by an earth mound.[[1]] The Hopewell Mound Group in Ohio gives the culture its name, and Ohio was its ceremonial heart."
+   },
+   {
+    "h2": "Exchange and Art"
+   },
+   {
+    "p": "The Hopewell obtained goods from widespread localities in North America.[[1]] The exchange system ran from the northern shores of Lake Ontario to the Crystal River mounds of Florida, and carried obsidian from the Rocky Mountains, copper from the Great Lakes, marine shells from the Gulf Coast and mica from the southern Appalachians. LibreTexts lists pipes, statuettes, pearls, copper ornaments, pottery and grave goods among the cultural traits of the Hopewell, and describes waterways as the means of travel and trade.[[3]] Carved steatite platform pipes traveled far and wide."
+   },
+   {
+    "figure": {
+     "src": "theadenaandhopewellcultures-spider.jpg",
+     "alt": "Drawing of a cut copper sheet in the shape of a stylised spider, excavated from the Hopewell Mound",
+     "cap": "A copper spider ornament from the Hopewell Mound, cut by craftsmen whose materials came from across the continent. From The Hopewell Mound Group of Ohio, 1922. Public domain."
+    }
+   },
+   {
+    "h2": "Serpent Mound and Legacy"
+   },
+   {
+    "p": "Serpent Mound in Peebles, Ohio, is an effigy mound 1348 feet (411 m) long in the shape of a serpent, the largest effigy mound of a serpent in the world.[[2]] Its dating is debated. It was first attributed to the Adena culture, but later excavations suggested the Fort Ancient culture, most likely around 1070 CE, and one reasonable conclusion is that it was started by one culture and completed by the other.[[2]] In 1846 Edwin Hamilton Davis and E. G. Squier surveyed it for the Smithsonian Institution, and it was included in their Ancient Monuments of the Mississippi Valley, published in 1848.[[2]] The Hopewell network faded around 500 CE, but the mound-builder tradition continued, and centuries later the Mississippian culture raised Cahokia."
+   },
+   {
+    "figure": {
+     "src": "theadenaandhopewellcultures-serpent.jpg",
+     "alt": "Survey plate of the Great Serpent Mound in Adams County Ohio, the winding embankment with its coiled tail and oval head",
+     "cap": "The first accurate survey of the Great Serpent Mound in Ohio, over four hundred metres of coiled earthwork. Squier and Davis, 1848. Public domain."
+    }
+   }
+  ],
+  "description": "The Adena & Hopewell Cultures (c. 800 BCE-500 CE): mound builders, trade networks and burial earthworks of the Ohio Valley.",
+  "keywords": [
+   "adena",
+   "hopewell",
+   "mound builders",
+   "ohio valley",
+   "earthworks",
+   "serpent mound",
+   "trade network",
+   "burial mounds",
+   "woodland",
+   "steatite pipes"
+  ]
  },
  {
   "filename": "theancestralpuebloans",
@@ -60,7 +178,63 @@
   "source3label": "Humanities LibreTexts: 8.2: Ancestral Puebloans (700 CE &ndash; 1300 CE)",
   "source3icon": "human.libretexts.org.png",
   "source4label": "UNESCO World Heritage Centre: Mesa&#x20;Verde&#x20;National&#x20;Park",
-  "source4icon": "whc.unesco.org.png"
+  "source4icon": "whc.unesco.org.png",
+  "article": [
+   {
+    "p": "The Ancestral Puebloans were the great civilization of the American Southwest and the ancestors of today's Pueblo peoples. Britannica describes them as ancestors of the modern Pueblo Indians, with Chaco Canyon as their administrative, economic and ceremonial center from AD 850 to 1250.[[1]] LibreTexts describes them as Indigenous people of the American Southwest known for cliff dwellings and pottery.[[3]]"
+   },
+   {
+    "h2": "Chaco Canyon"
+   },
+   {
+    "p": "Chaco Canyon was the center of a civilization in the San Juan Basin from the ninth to the twelfth century CE.[[2]] Around 850 CE, Chacoans began to construct great houses, colossal sandstone masonry structures with thick walls supporting multiple stories and hundreds of rooms.[[2]] Their buildings were without precedent in the prehistoric North American world and remained unparalleled in size and complexity until historic times.[[2]] The buildings are connected by straight, wide roadways, and some 400 miles (650 km) of engineered roads once linked them to dozens of other settlements.[[1]] Precise alignment of the buildings with the cardinal directions and with the cyclical positions of the sun and moon, along with exotic trade items, show that Chaco was an advanced society with deep spiritual connections to the landscape.[[2]] This was achieved without a written language.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "theancestralpuebloans-pueblobonito.jpg",
+     "alt": "Lithograph of the ruins of Pueblo Bonito seen across the canyon floor under the cliffs of Chaco Canyon",
+     "cap": "The first published view of Pueblo Bonito, drawn during the Simpson expedition of 1849. Richard H. Kern, 1850. Public domain."
+    }
+   },
+   {
+    "h2": "Mesa Verde"
+   },
+   {
+    "p": "UNESCO describes a great concentration of ancestral Pueblo dwellings on the Mesa Verde plateau in southwest Colorado, built from the sixth to the twelfth century, at an altitude of more than 2,600 m.[[4]] Some 4,400 sites have been recorded, including villages on the mesa top and imposing cliff dwellings of stone with more than 100 rooms.[[4]] LibreTexts lists the kiva, a circular and often partly underground ceremonial room, and the clan courtyard among their key architectural features.[[3]] The kiva was the heart of every community."
+   },
+   {
+    "figure": {
+     "src": "theancestralpuebloans-cliffpalace.jpg",
+     "alt": "Photograph of the Cliff Palace dwellings under the great rock overhang at Mesa Verde, taken in 1891",
+     "cap": "Cliff Palace at Mesa Verde as Gustaf Nordenskiold found and photographed it in 1891. Gustaf Nordenskiold, 1891. Public domain."
+    }
+   },
+   {
+    "h2": "Abandonment and Descendants"
+   },
+   {
+    "p": "In the thirteenth century, the great cliff dwellings and canyon cities were abandoned, and their people migrated south and east to the pueblos along the Rio Grande, where their descendants live today. Taos Pueblo is still inhabited after a thousand years, according to the same accounts."
+   },
+   {
+    "h2": "The Name Anasazi"
+   },
+   {
+    "p": "The older name Anasazi comes from a Navajo word meaning \"ancestors of our enemies,\" and today's Pueblo peoples consider it derogatory. Britannica still lists Anasazi in parentheses.[[1]] The same accounts say that the rancher Richard Wetherill explored Mesa Verde in 1888 to 1889 and applied the Navajo term."
+   }
+  ],
+  "description": "The Ancestral Puebloans (c. 700-1300): Chaco Canyon, Mesa Verde, kivas and the migration to the Rio Grande.",
+  "keywords": [
+   "ancestral puebloans",
+   "chaco canyon",
+   "mesa verde",
+   "cliff dwellings",
+   "kiva",
+   "great houses",
+   "pueblo",
+   "anasazi",
+   "colorado plateau",
+   "rio grande"
+  ]
  },
  {
   "filename": "theclassicmaya",
@@ -81,7 +255,69 @@
   "source3label": "Humanities LibreTexts: 12.5: The Classic Period of the Maya",
   "source3icon": "human.libretexts.org.png",
   "source4label": "The Metropolitan Museum of Art: Maya Area, 500–1000 A.D.",
-  "source4icon": "metmuseum.org.png"
+  "source4icon": "metmuseum.org.png",
+  "article": [
+   {
+    "p": "The Classic Maya (c. 250-900 AD) were the most brilliant civilization of the ancient Americas. The Classic period lasted from 250 to 900 CE. It saw a peak in large-scale construction and urbanism, the recording of monumental inscriptions, and significant intellectual and artistic development, particularly in the southern lowland regions.[[3]] The Met's chronology likewise gives dynastic city-states in the central region from about 250 to 900.[[4]]"
+   },
+   {
+    "h2": "Land and Cities"
+   },
+   {
+    "p": "The Maya are an indigenous people of Mexico and Central America who have continuously inhabited the lands of modern Yucatan, Quintana Roo, Campeche, Tabasco and Chiapas in Mexico and southward through Guatemala, Belize, El Salvador and Honduras.[[2]] During the Classic period the Maya population numbered in the millions, with many cities containing 50,000 to 120,000 people.[[3]] They developed an agriculturally intensive, city-centered civilization of numerous independent city-states of varying power and influence.[[3]] They created kingdoms and small empires, built monumental palaces and temples, held elaborate ceremonies and developed an elaborate hieroglyphic writing system.[[3]] Copan boasted some of the most complex architecture of the Classic period.[[3]] Tikal, Calakmul and Palenque were among the great cities, and Tikal and Calakmul fought for supremacy for centuries, and Teotihuacan intervened in Maya dynastic politics."
+   },
+   {
+    "figure": {
+     "src": "theclassicmaya-uxmal.jpg",
+     "alt": "Lithograph panorama of the long Casa del Gobernador palace on its terrace at Uxmal, with the expedition's wagons below",
+     "cap": "The Governor's Palace at Uxmal, drawn on the spot during the Stephens expedition. Frederick Catherwood, 1842. Public domain."
+    }
+   },
+   {
+    "h2": "Kings and Rivalry"
+   },
+   {
+    "p": "In the seventh century the central and northern Maya lowlands saw substantial population growth, with hundreds of settlements from Palenque in the west to Altun Ha in the east and from Uxmal in the north to Copan in the south.[[4]] More than sixty kingdoms, each ruled by a k'uhul ajaw (\"divine lord\"), competed for land, raw materials and trade routes, and this rivalry shows in a profusion of artistic production and diversity of styles.[[4]] Stelae are carved stones depicting rulers with hieroglyphic texts describing their accomplishments.[[3]] The Maya took part in long-distance trade with other Mesoamerican cultures and established trade routes between city-states.[[3]] Kings were expected to be successful war leaders as well as mediators with the supernatural realm, and by the Late Classic a growing aristocracy had reduced their power."
+   },
+   {
+    "figure": {
+     "src": "theclassicmaya-stela.jpg",
+     "alt": "Watercolour of a tall carved Maya stela at Copan showing a king in full regalia, standing among jungle trees",
+     "cap": "A stela of the Copan king Waxaklajuun Ubaah K'awiil, carved to stand in the great plaza. Frederick Catherwood, 1843. The Metropolitan Museum of Art, CC0."
+    }
+   },
+   {
+    "h2": "Writing, Calendars and Arts"
+   },
+   {
+    "p": "The Maya used complex calendars to calculate religious, solar and lunar cycles.[[3]] Their mathematics included one of the earliest explicit uses of zero, and the Maya script is the most sophisticated writing system of the pre-Columbian Americas. The elite recorded history and ritual knowledge on stelae, ceramics and in screenfold books, of which only three uncontested examples survive, according to the same accounts. Maya artists worked in jade, obsidian, ceramics, stucco and mural painting."
+   },
+   {
+    "h2": "Collapse"
+   },
+   {
+    "p": "In the last century of the Classic period Maya civilization went into a decline from which it never recovered. Beginning about 790 at the western edge of the Central Subregion, ceremonial activity such as the erection of stelae virtually came to a standstill, and over the next 40 years this paralysis spread eastward.[[1]] The last dated monuments in the Central Subregion carry a date corresponding to 889, and soon after the close of the ninth century almost all of this region was abandoned.[[1]] The Met describes the dynasties of the central region beginning to collapse early in the ninth century, with population falling sharply and most centers abandoned by about 900.[[4]] The cause of the collapse is unknown.[[3]]"
+   },
+   {
+    "h2": "The Maya Endure"
+   },
+   {
+    "p": "The Maya did not vanish. The descendants of the builders of Chichen Itza, Bonampak, Uxmal and Altun Ha still live on the same lands and continue to practice, sometimes in modified form, rituals that would be recognized by a native of the land a thousand years ago.[[2]] Maya kingdoms resisted the Spanish into the seventeenth century, the last city, Nojpeten, falling in 1697."
+   }
+  ],
+  "description": "The Classic Maya (c. 250-900): city-states, hieroglyphic writing, calendars and the collapse of the southern lowland cities.",
+  "keywords": [
+   "classic maya",
+   "tikal",
+   "calakmul",
+   "copan",
+   "palenque",
+   "hieroglyphs",
+   "stelae",
+   "long count",
+   "divine lords",
+   "maya collapse"
+  ]
  },
  {
   "filename": "theolmecivilization",
@@ -102,7 +338,63 @@
   "source3label": "Humanities LibreTexts: 12.24: The Olmec",
   "source3icon": "human.libretexts.org.png",
   "source4label": "The Metropolitan Museum of Art: Olmec Art",
-  "source4icon": "metmuseum.org.png"
+  "source4icon": "metmuseum.org.png",
+  "article": [
+   {
+    "p": "The Olmec were the first major civilization in Mesoamerica (c. 1200-400 BCE).[[1]] World History Encyclopedia gives the same dates and says their monumental sacred complexes, massive stone sculptures, ball games, the drinking of chocolate and animal gods were passed on to the peoples who followed.[[2]] LibreTexts dates the Formative-period culture from as early as 1500 BCE, with pre-Olmec cultures in the area since about 2500 BCE.[[3]]"
+   },
+   {
+    "h2": "Land and Name"
+   },
+   {
+    "p": "The Olmec lived in the hot, humid Gulf of Mexico lowlands of southern Veracruz and Tabasco.[[1]] Britannica names San Lorenzo, La Venta, Laguna de los Cerros and Tres Zapotes as the main sites.[[1]] The name comes from the Aztec word Olmecatl, \"rubber people,\" and no one knows what the Olmec called themselves.[[1]][[2]] The first center was San Lorenzo, followed by La Venta. World History Encyclopedia says that around 900 BCE La Venta flourished as the new capital and eventually reached a population of around 18,000.[[2]]"
+   },
+   {
+    "h2": "Society and Religion"
+   },
+   {
+    "p": "Britannica describes Olmec society as complex and unequal, as shown by its constructions, monuments and sophisticated art.[[1]] People lived in small agricultural villages outside urban centers, which were mainly for ceremonial use, according to LibreTexts.[[3]] Little is known of Olmec religion, though scholars believe there were eight main deities.[[3]] The Olmec recorded their gods and religious practices using symbols, and the complexity of this record suggests an organized religion involving a priesthood.[[2]] Their practices of sacrifice, cave rituals, pilgrimages, offerings, ball courts, pyramids and an awe of mirrors were passed on to all later Mesoamerican civilizations.[[2]] The Olmec most likely originated the Mesoamerican ballgame.[[3]]"
+   },
+   {
+    "figure": {
+     "src": "theolmecivilization-tuxtlafront.jpg",
+     "alt": "Front of the Tuxtla Statuette, an Olmec greenstone figure from Veracruz with a duck-billed face and incised glyphs, photographed in 1907.",
+     "cap": "The Tuxtla Statuette, an Olmec jade figure carved around the early centuries BCE. W. H. Holmes, 1907. American Anthropologist, Public domain."
+    }
+   },
+   {
+    "h2": "Colossal Heads and Trade"
+   },
+   {
+    "p": "The colossal heads are basalt sculptures of human faces in large helmeted headdresses, standing up to 3.4 meters high, and they most likely represent important rulers.[[3]] These were the first monumental portraits in the Americas; one head from San Lorenzo stands 1.8 meters tall, and the seated figure called The Wrestler shows the same mastery in miniature. World History Encyclopedia says Olmec influence and trade spread from 1200 BCE, reaching as far south as present-day Nicaragua.[[2]] Long-distance trade in jade and obsidian also marked Olmec society."
+   },
+   {
+    "figure": {
+     "src": "theolmecivilization-tuxtla1907.jpg",
+     "alt": "Drawing of the inscribed side of the Tuxtla Statuette showing columns of early Mesoamerican glyphs, from a 1907 journal plate.",
+     "cap": "Incised glyphs on the Tuxtla Statuette, among the earliest writing in the Americas. W. H. Holmes, 1907. American Anthropologist, Public domain."
+    }
+   },
+   {
+    "h2": "Decline and Legacy"
+   },
+   {
+    "p": "Many Olmec sites suffered systematic and deliberate destruction of their monuments sometime between 400 and 300 BCE.[[2]] LibreTexts says the decline of the population from 400 to 350 BCE may have been due to environmental changes.[[3]] The heartland saw only intermittent occupation afterward. The Olmec laid many of the foundations for the civilizations that followed, such as the Maya.[[3]] Their culture influenced later societies like the Maya and Aztec.[[1]]"
+   }
+  ],
+  "description": "The Olmec Civilization (c. 1200-400 BCE): the Gulf Coast mother culture of San Lorenzo, La Venta and the colossal heads.",
+  "keywords": [
+   "olmec",
+   "san lorenzo",
+   "la venta",
+   "colossal heads",
+   "mesoamerica",
+   "gulf coast",
+   "ballgame",
+   "jade",
+   "formative period",
+   "tres zapotes"
+  ]
  },
  {
   "filename": "thezapotecivilization",
@@ -123,7 +415,63 @@
   "source3label": "Humanities LibreTexts: 12.3: The Zapotec",
   "source3icon": "human.libretexts.org.png",
   "source4label": "Smarthistory: Zapotec civilization",
-  "source4icon": "smarthistory.org.png"
+  "source4icon": "smarthistory.org.png",
+  "article": [
+   {
+    "p": "The Zapotecs, known as the \"Cloud People,\" dwelt in the southern highlands of central Mesoamerica, specifically in the Valley of Oaxaca. World History Encyclopedia dates their civilization from the late Preclassic to the end of the Classic period (500 BCE to 900 CE).[[2]] Smarthistory gives c. 600 BCE to 900 CE for a civilization and sequence of styles known for architecture and ceramics.[[4]] The Zapotec state is also dated from about 700 BCE, and the people survived the Spanish conquest of 1521."
+   },
+   {
+    "h2": "Origins"
+   },
+   {
+    "p": "The Zapotec civilization originated in the three Central Valleys of Oaxaca in the late sixth century BCE.[[3]] The valleys were divided among three societies of different sizes, separated by a no-man's-land, and archaeological evidence such as burned temples and sacrificed captives suggests they competed with one another.[[3]] The Zapotecs grew from the agricultural communities of the valleys, and in the Preclassic established trade links with the Olmec that allowed construction of the capital at Monte Alban.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "thezapotecivilization-mitlacharnay1860.jpg",
+     "alt": "Albumen photograph taken about 1860 of the ruined Second Palace at Mitla in the Central Valleys of Oaxaca, with broken columns and rubble.",
+     "cap": "The Second Palace of Mitla in the Central Valleys of Oaxaca, photographed around 1860. Desire Charnay, c. 1860. Bibliotheque nationale de France, Public domain."
+    }
+   },
+   {
+    "h2": "Monte Alban"
+   },
+   {
+    "p": "The city overlooked the three main valleys, began around 500 BCE and remained the cultural center until the demise of the civilization around 900 CE.[[2]] It was carved from a flattened mountaintop and held monumental buildings, ball courts, tombs and gold jewelry. LibreTexts counts five periods, Monte Alban 1 to 5.[[3]] The state formed at Monte Alban and began outward expansion in the late Monte Alban 1 phase (400 to 100 BCE) and through Monte Alban 2 (100 BCE to 200 CE), seizing provinces outside the valley with superior military and political clout.[[3]] By 200 CE the Zapotecs had extended their influence from Quiotepec in the north to Ocelotepec and Chiltepec.[[3]] Over 15 elite palaces have been identified in the surrounding valleys.[[2]]"
+   },
+   {
+    "h2": "Mitla, Zaachila and Culture"
+   },
+   {
+    "p": "World History Encyclopedia names Monte Alban and then Mitla as the capitals and lists Zaachila among the major sites.[[2]] LibreTexts calls Mitla the main religious city of the Zapotec, with elaborate buildings and artwork displaying the richness of the elite's religious life.[[3]] The Palace of Columns at Mitla still stands, and Zaachila remained the center until the Spanish conquest. The Zapotecs were polytheists who developed a calendar and a logosyllabic writing system.[[3]] Cocijo, the lightning and rain god, was the most important religious figure and was believed to have created the universe with his breath.[[3]] Their cities show a high level of sophistication in architecture, the arts, writing and engineering.[[2]] They profited from trade and cultural links with the Olmec, Teotihuacan and Maya.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "thezapotecivilization-mitla1857.jpg",
+     "alt": "Lithograph of the mosaic-covered palace ruins at Mitla, Oaxaca, with two men standing in the foreground, published in 1857.",
+     "cap": "The mosaic facades of Mitla, the later Zapotec capital, as the ruins stood in the 1850s. James Gay Sawkins, 1857. Smithsonian Institution, Public domain."
+    }
+   },
+   {
+    "h2": "Peoples Today"
+   },
+   {
+    "p": "Britannica describes the Zapotec as a Middle American Indian population living in eastern and southern Oaxaca, whose language varies from pueblo to pueblo, existing in several mutually unintelligible dialects, better called distinct languages.[[1]] Zapotec society is oriented around central villages or towns and has an agricultural base, with corn, beans and squash as staples.[[1]] The modern Zapotec of Oaxaca are descendants of the ancient civilization. World History Encyclopedia divides the people into Valley, Sierra and Southern Zapotec.[[2]]"
+   }
+  ],
+  "description": "The Zapotec Civilization (c. 600 BCE-900 CE): Monte Alban, Mitla, writing and the Cloud People of Oaxaca.",
+  "keywords": [
+   "zapotec",
+   "monte alban",
+   "oaxaca",
+   "mitla",
+   "cloud people",
+   "cocijo",
+   "valley of oaxaca",
+   "mesoamerica",
+   "zaachila",
+   "logosyllabic writing"
+  ]
  },
  {
   "filename": "thepovertypointculture",
@@ -146,7 +494,49 @@
   "source4": "https://en.wikipedia.org/wiki/Poverty_Point_culture",
   "source4label": "Wikipedia: Poverty Point Culture",
   "source4icon": "en.wikipedia.org.png",
-  "source2icon": "nps.gov.png"
+  "source2icon": "nps.gov.png",
+  "article": [
+   {
+    "p": "The Poverty Point culture (c. 1700-1100 BC) built the first great monumental earthworks of North America, centuries before farming transformed the continent. The site is in the Lower Mississippi Valley on a slightly elevated and narrow landform, in what is now northeastern Louisiana.[[2]] The National Park Service says it was created and used for residential and ceremonial purposes by a society of hunter fisher-gatherers between 1700 and 1100 BCE and was unsurpassed as an earthen construction for at least 2,000 years.[[2]]"
+   },
+   {
+    "h2": "The Culture and Its Dates"
+   },
+   {
+    "p": "Wikipedia defines the Poverty Point culture as the archaeological culture of prehistoric peoples of the lower Mississippi Valley and surrounding Gulf coast, dated from about 1730 to 1350 BC, in the late Archaic period.[[4]] More than 100 sites belong to this mound-builder culture, and the culture may have peaked around 1500 BC.[[4]] UNESCO dates the site by radiocarbon to between 3700 and 3100 BP.[[1]] The older Watson Brake site in Ouachita Parish, Louisiana, with eleven earthwork mounds begun about 3500 BC, preceded it.[[4]]"
+   },
+   {
+    "h2": "The Earthworks"
+   },
+   {
+    "p": "The complex comprises five mounds, six concentric semi-elliptical ridges separated by shallow depressions, and a central plaza.[[1]] The Met says earth-moving to shape the plaza began about 1500 BC, the structures were enlarged for hundreds of years, and the site reached its final plan at about 1000 BC.[[3]] The concentric ridges enclose an open plaza of about 34 acres, with aisle-like openings between the rings, and the ridges are thought to have stood over six feet high and may have served partly as living areas.[[3]] Mound A, the largest, rises to a height of over 70 feet and is thought to be birdlike in shape.[[3]] Researchers estimate that around 53 million cubic feet of soil were moved to build the site.[[2]] The work was done in basket loads by people with no agriculture, no pottery tradition to speak of and no beasts of burden, and the site's workshops produced beads, pendants and tools on a remarkable scale."
+   },
+   {
+    "h2": "Trade"
+   },
+   {
+    "p": "At its peak 3,000 years ago the site was part of an enormous trading network that stretched for hundreds of miles across the continent.[[2]] Objects excavated at Poverty Point and related sites were often made of materials from distant places, implying viable trade networks.[[3]] The site was strategically placed on numerous trade routes near the Gulf Coast and the confluence of six major rivers.[[3]] Copper from the Great Lakes, galena from Missouri, flint from the Ohio valley, shells from the Gulf and steatite from the Appalachians reached the site, along with clay cooking balls and carved beads and effigies. The people occupied villages that extended for nearly 100 miles (160 km) on either side of the Mississippi River.[[4]]"
+   },
+   {
+    "h2": "Decline and Recognition"
+   },
+   {
+    "p": "The center faded around 1100 BC for reasons still debated, and its ridge design was revealed by aerial photography in the twentieth century. Less than 1 percent of the site has been disturbed.[[2]]"
+   }
+  ],
+  "description": "The Poverty Point Culture (c. 1700-1100 BCE): hunter-gatherer builders of the great earthworks of the lower Mississippi valley.",
+  "keywords": [
+   "poverty point",
+   "earthworks",
+   "mound builders",
+   "hunter-gatherers",
+   "lower mississippi valley",
+   "louisiana",
+   "trade network",
+   "late archaic",
+   "mound a",
+   "world heritage"
+  ]
  },
  {
   "filename": "themogollonandhohokam",
@@ -169,7 +559,63 @@
   "source4label": "LibreTexts: The Southwest",
   "source1icon": "archaeologysouthwest.org.png",
   "source2icon": "nps.gov.png",
-  "source4icon": "socialsci.libretexts.org.png"
+  "source4icon": "socialsci.libretexts.org.png",
+  "article": [
+   {
+    "p": "The Hohokam and Mogollon cultures (c. AD 200-1450) were two of the great farming traditions of the ancient American Southwest. The Smarthistory introduction dates the Mogollon tradition to c. 200 to 1450 CE.[[3]] The National Park Service says the Mogollon cultural pattern began to develop about A.D. 200 and was essentially gone by A.D. 1450, like many other prehistoric cultures of the Southwest.[[2]]"
+   },
+   {
+    "h2": "The Hohokam"
+   },
+   {
+    "p": "The Hohokam lived in the desert basins of southern Arizona along the Salt and Gila rivers. They dug hundreds of miles of canals with stone tools, watering maize, beans, squash and cotton, and some of their largest towns, such as Snaketown and Casa Grande, centered on great houses and ballcourts that show ties to Mexico. They traded Gulf of California shells far into the interior, and the O'odham of the Sonoran Desert are held to be their heirs. Archaeology Southwest places them among the three main culture areas of the Southwest.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "themogollonandhohokam-casagrande1854.jpg",
+     "alt": "Lithograph of the ruined adobe walls of Casa Grande on the Gila River, with saguaro cacti and several clothed people resting in the foreground.",
+     "cap": "The ruins of Casa Grande on the Gila River, built by the Hohokam, as seen in the early 1850s. John Russell Bartlett, 1854. Public domain."
+    }
+   },
+   {
+    "h2": "The Mogollon"
+   },
+   {
+    "p": "The Mogollon might be called \"Mountain Peoples\" because they inhabited the rugged, high-elevation mountain and canyon country of eastern Arizona and western New Mexico, far northwestern Texas, northern Chihuahua and perhaps the northeastern corner of Sonora.[[2]] Archaeologists named the group after a mountain range in New Mexico centuries later, and distinct features appear in six local regions: Mimbres, Black River, San Simon, Jornada, Pine Lawn and Forestdale.[[3]] Although similar in many ways to both the Ancestral Puebloans and the Hohokam, the Mogollon kept a distinct cultural identity, with their own traditions in architecture, ceramics, religion and burial.[[2]] People in the Southwest from about 200 BC to AD 700 lived in farming villages of pithouses, growing maize, squash and beans, and ceramics appear around AD 200.[[4]] Later villages included stone pueblos."
+   },
+   {
+    "h2": "Mimbres Pottery and Paquime"
+   },
+   {
+    "p": "The Mogollon are probably best known for the distinctive black-on-white pottery of the Mimbres Mogollon.[[2]] These bowls show geometric designs and lively figures of animals and people, and were buried with the dead with a hole ritually punched through the base. Paquime (Casas Grandes) in northern Mexico was a large city of several thousand people that flourished from c. 1150 to about 1350 CE. Finds there include shell ornaments, copper bells, rubber balls and macaws, which traveled on long-distance trade networks running from southern Mesoamerica to the southwestern United States and west to the Gulf of California.[[3]]"
+   },
+   {
+    "figure": {
+     "src": "themogollonandhohokam-casasgrandes1854.jpg",
+     "alt": "Lithograph of the standing and fallen adobe walls of the ruins at Casas Grandes, Chihuahua, with a small group of men in the foreground.",
+     "cap": "The ruins at Casas Grandes, Chihuahua, the site of Paquime, as drawn in the early 1850s. John Russell Bartlett, 1854. Public domain."
+    }
+   },
+   {
+    "h2": "Decline and Descendants"
+   },
+   {
+    "p": "The reasons the Mogollon disappear from the archaeological record are still debated.[[3]] We do not know where they went, but they probably contributed population to later cultures including the Zuni, the people of Acoma and the Hopi, and possibly the Raramuri in Chihuahua.[[2]] The great centers of the Southwest were abandoned in the fourteenth and fifteenth centuries amid drought, canal-wrecking floods and social upheaval."
+   }
+  ],
+  "description": "The Hohokam and Mogollon Cultures (c. 200-1450): desert irrigators of Arizona and mountain peoples of the Mimbres.",
+  "keywords": [
+   "hohokam",
+   "mogollon",
+   "mimbres",
+   "pottery",
+   "irrigation canals",
+   "casa grande",
+   "paquime",
+   "southwest",
+   "pithouses",
+   "o'odham"
+  ]
  },
  {
   "filename": "theclassicveracruz",
@@ -192,7 +638,56 @@
   "source3icon": "worldhistory.org.png",
   "source4": "https://en.wikipedia.org/wiki/Classic_Veracruz_culture",
   "source4label": "Wikipedia: Classic Veracruz Culture",
-  "source4icon": "en.wikipedia.org.png"
+  "source4icon": "en.wikipedia.org.png",
+  "article": [
+   {
+    "p": "The Classic Veracruz culture flourished along the Gulf coast of Mexico. Wikipedia describes it as a cultural area in the north and central parts of the present-day state of Veracruz that existed from roughly 100 to 1000 CE, during the Classic era.[[4]] Smarthistory dates the culture and style from c. 1 to 1200 CE and names El Tajin as its major center.[[1]] Some accounts give AD 600 to 1200."
+   },
+   {
+    "h2": "Territory and Society"
+   },
+   {
+    "p": "El Tajin was the major center, and other notable settlements include Higueras, Zapotal, Cerro de las Mesas, Nopiloa and Remojadas, the last two important ceramics centers. The culture spanned the Gulf Coast between the Panuco River in the north and the Papaloapan River in the south.[[4]] Burials, sculpture, relief carvings and the distribution of architecture all point to a stratified society with an elite and craft specialization. Elite hereditary rulers held sway over small- to medium-sized regional centers, maintaining their rule through control of far-flung trade networks.[[4]] The culture is sometimes associated with the Totonacs, but there is little or no evidence that the Totonacs were its originators, and the Huastecs are another candidate.[[4]]"
+   },
+   {
+    "h2": "El Tajin"
+   },
+   {
+    "p": "UNESCO says El Tajin was at its height from the early ninth to the early thirteenth century and became the most important centre in north-east Mesoamerica after the fall of the Teotihuacan Empire.[[2]] Its cultural influence extended along the Gulf and into the Maya region and the central highlands.[[2]] World History Encyclopedia says it flourished between 900 and 1100 CE, was first settled in the first century CE, and passed through twelve building phases up to the twelfth century.[[3]] Early centuries show influence from Teotihuacan, with the first stepped pyramids, and the first ballcourts appear around 500 CE.[[3]] From the early seventh century El Tajin began to conquer smaller neighbors, and in the eighth century the Pyramid of the Niches was completed and the Tajin Chico platform built.[[3]] The site has several pyramids, monumental platforms and 17 ballcourts.[[3]] The Pyramid of the Niches is a masterpiece of ancient Mexican architecture, and reveals astronomical and symbolic significance.[[2]] Its 365 niches are linked to the solar year."
+   },
+   {
+    "figure": {
+     "src": "theclassicveracruz-tajin1836.jpg",
+     "alt": "Lithograph of the Pyramid of the Niches at El Tajin rising out of dense forest, with two small seated figures at its foot, published in 1836.",
+     "cap": "The Pyramid of the Niches at El Tajin, called the Pyramid of Papantla, in the forest. Carl Nebel, 1836. Public domain."
+    }
+   },
+   {
+    "h2": "The Ballgame"
+   },
+   {
+    "p": "The ritual ballgame, played with a heavy rubber ball, had deep religious meaning across Mesoamerica, and Veracruz artists carved palmas, yokes and hachas, stone objects connected with the game that show players, deities and scenes of sacrifice. A stela from the Classic Veracruz site of Aparicio, dated 400 to 700 CE, shows a sacrificed ballplayer.[[4]] Smarthistory presents a Classic Veracruz yoke among its works on the Mesoamerican ballgame.[[1]]"
+   },
+   {
+    "h2": "Decline"
+   },
+   {
+    "p": "World History Encyclopedia says El Tajin was destroyed by fire and abandoned around 1100 CE or even earlier.[[3]] The ruins stayed hidden until the eighteenth century."
+   }
+  ],
+  "description": "The Classic Veracruz Culture (c. 100-1200): El Tajin, the Pyramid of the Niches and the art of the ballgame.",
+  "keywords": [
+   "classic veracruz",
+   "el tajin",
+   "pyramid of the niches",
+   "ballcourts",
+   "gulf coast",
+   "totonac",
+   "yokes",
+   "palmas",
+   "mesoamerica",
+   "teotihuacan"
+  ]
  },
  {
   "filename": "thedorsetculture",
@@ -210,7 +705,7 @@
   "source2": "https://www.thecanadianencyclopedia.ca/en/article/dorset-culture",
   "source2label": "The Canadian Encyclopedia: Dorset Culture",
   "source2icon": "thecanadianencyclopedia.ca.png",
-  "description": "The Dorset culture (Tuniit): the Paleo-Inuit people of the Canadian Arctic and Greenland, their ivory art, and their disappearance after the Thule expansion.",
+  "description": "The Dorset culture (Tuniit): the Paleo-Inuit people of the Canadian Arctic and Greenland, their ivory art, and their end after the Thule expansion.",
   "keywords": [
    "dorset culture",
    "tuniit",
@@ -229,13 +724,13 @@
     "h2": "Life on the Ice"
    },
    {
-    "p": "The Dorset were marine hunters of remarkable skill. They took seals and walrus at the breathing holes and ice edges with heavy harpoons, drove caribou along stone fences inland, and fished and fowled in season - yet they never used the bow and arrow, and unlike the Inuit who followed them they did not hunt the great whales. They pulled hand sleds, cut snow blocks with snow knives for winter houses, and lit and warmed their homes with carved soapstone lamps. In the Late Dorset period they even cold-hammered metal - copper gathered from the Coppermine River and iron pried from the Cape York meteorite in Greenland - and a few objects of smelted metal hint at encounters with the Norse then settling in southern Greenland."
+    "p": "The Dorset were marine hunters of remarkable skill. They took seals and walrus at the breathing holes and ice edges with heavy harpoons, drove caribou along stone fences inland, and fished and fowled in season - yet they never used the bow and arrow, and unlike the Inuit who followed them they did not hunt the great whales. They pulled hand sleds, cut snow blocks with snow knives for winter houses, and lit and warmed their homes with carved soapstone lamps. In the Late Dorset period they even cold-hammered metal - copper gathered from the Coppermine River and iron pried from the Cape York meteorite in Greenland - and a few objects of smelted metal hint at encounters with the Norse then settling in southern Greenland.[[2]]"
    },
    {
     "h2": "A World in Miniature"
    },
    {
-    "p": "Dorset life left few grand monuments, but it produced one of the most striking small-scale art traditions in the ancient Americas. Dorset carvers shaped walrus ivory, antler, bone, and driftwood into miniature bears, seals, falcons, human figures, and masks, many of them probably used in hunting ritual or by spiritual specialists. The famous swimming bears, only a few centimeters long, show bears gliding through the water with an economy of line that modern artists envy. At Qajartalik in Nunavik they carved faces into the bedrock itself - the only known rock art of the eastern Arctic from this age."
+    "p": "Dorset life left few grand monuments, but it produced one of the most striking small-scale art traditions in the ancient Americas. Dorset carvers shaped walrus ivory, antler, bone, and driftwood into miniature bears, seals, falcons, human figures, and masks, many of them probably used in hunting ritual or by spiritual specialists. The famous swimming bears, only a few centimeters long, show bears gliding through the water with an economy of line that modern artists envy. At Qajartalik in Nunavik they carved faces into the bedrock itself - the only known rock art of the eastern Arctic from this age.[[2]]"
    },
    {
     "figure": {
@@ -261,7 +756,7 @@
     "h2": "Rediscovery"
    },
    {
-    "p": "The Dorset were recognized as a distinct culture only in 1925, when the archaeologist Diamond Jenness separated their strange artifacts from those of other Arctic peoples and named the culture for Cape Dorset. Genetic studies have since confirmed that they were a separate population, largely replaced rather than absorbed by the Thule. Their tiny carvings, now held in museums across the world, remain the most eloquent testimony of a hardy people who made the Arctic their own for two thousand years."
+    "p": "The Dorset were recognized as a distinct culture only in 1925, when the archaeologist Diamond Jenness separated their strange artifacts from those of other Arctic peoples and named the culture for Cape Dorset.[[2]] Genetic studies have since confirmed that they were a separate population, largely replaced rather than absorbed by the Thule. Their tiny carvings, now held in museums across the world, remain the most eloquent testimony of a hardy people who made the Arctic their own for two thousand years."
    }
   ]
  },
@@ -284,6 +779,56 @@
   "source2icon": "nps.gov.png",
   "source3": "https://openstax.org/books/us-history/pages/1-1-the-americas",
   "source3label": "OpenStax U.S. History: The Americas",
-  "source3icon": "openstax.org.png"
+  "source3icon": "openstax.org.png",
+  "article": [
+   {
+    "p": "Archaic cultures were ancient cultures of North and South America that developed from Paleo-Indian traditions and led to the adoption of agriculture. Britannica says they are defined by shared characteristics rather than a particular date or place.[[1]] Their Paleo-Indian predecessors were highly nomadic, specialized hunters and gatherers. Archaic peoples lived in larger groups, stayed in one place for part of the year, and ate a highly varied diet.[[1]] In the Southwest, the National Park Service dates the Archaic from the end of the Paleoindian period, with the earliest dates around 8,500 BC, to the adoption of agriculture in the north and pottery in the south, as late as the first few centuries AD in some places.[[2]]"
+   },
+   {
+    "h2": "Food and Tools"
+   },
+   {
+    "p": "Archaic peoples were generalists.[[2]] Their food remains include rabbits, antelope, deer, elk, moose and bison, water birds and land birds, fish and shellfish, and plant foods such as tubers, roots, seeds, fruits and nuts, chosen according to the season.[[1]] They made tools not seen before in the Americas. Basketry and netting helped collect and store new plant foods, and grinding stones, including manos and metates, made hard seeds edible.[[1]][[2]] Hunting kit included tanged and side-notched projectile points, atlatl weights, nets for birds and small game, and fishhooks. Britannica suggests that new foods and new tools probably developed together.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "archaicnorthamerica-flintblades.jpg",
+     "alt": "Engraved plate of five large chipped flint blades and spearheads from the southeastern United States.",
+     "cap": "Large chipped flint blades and spearheads from Georgia. Charles C. Jones, 1873. Antiquities of the Southern Indians, Internet Archive Book Images, Public domain."
+    }
+   },
+   {
+    "h2": "Settling Down"
+   },
+   {
+    "p": "A more reliable food supply let larger groups gather, and people became more settled and more socially complex. In the late Archaic, people began to tend plants to a limited degree. East of the Mississippi River they focused on pigweed and related species, while groups in Mesoamerica worked with wild maize. Even then they depended mostly on hunting and gathering.[[1]] The National Park Service divides the Southwest Archaic into Early (8,500 to 4,000 BC), Middle (4,000 to 2,000 BC) and Late (2,000 BC to as late as AD 500) phases, and notes a large increase in human presence and in settled life in the Late Archaic, tied to growing use of plant foods.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "archaicnorthamerica-grooved-axes.jpg",
+     "alt": "Engraved plate of eight grooved stone axe heads of different sizes.",
+     "cap": "Grooved stone axes from Georgia. Charles C. Jones, 1873. Antiquities of the Southern Indians, Internet Archive Book Images, Public domain."
+    }
+   },
+   {
+    "h2": "Toward Farming and Mound Building"
+   },
+   {
+    "p": "When a population puts more weight on producing food, Britannica says it is generally classed as a Woodland culture in the Eastern Woodlands, Southeast and Plains, or as an early Puebloan culture in the Southwest.[[1]] The National Park Service reports farming in the Southwest as early as 2,000 BC and irrigation by 1,000 BC even in the north.[[2]] The picture on this page is an 1882 engraving of Monks Mound at Cahokia. It belongs to a much later society. OpenStax describes Cahokia at its height, about AD 1100, as a city of more than ten thousand people with about 120 earthen mounds, which declined after AD 1300.[[3]] It is shown here as a later example of mound building, not as an Archaic site."
+   }
+  ],
+  "description": "Archaic North America and the Shift to Settled Communities: foraging, new tools and the first plant tending.",
+  "keywords": [
+   "archaic",
+   "paleo-indian",
+   "hunter-gatherers",
+   "manos and metates",
+   "atlatl",
+   "settled communities",
+   "woodland",
+   "late archaic",
+   "southwest",
+   "cahokia"
+  ]
  }
 ]

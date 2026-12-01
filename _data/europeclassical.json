@@ -20,7 +20,80 @@
   "source3label": "BBC: History: British Prehistory",
   "source3icon": "bbc.co.uk.png",
   "source4label": "British Museum: Ancient Britain",
-  "source4icon": "britishmuseum.org.png"
+  "source4icon": "britishmuseum.org.png",
+  "article": [
+   {
+    "p": "Ancient Britain's story is written in the ground, not in books. No pre-Roman Briton left a written word, so what we know comes from archaeology and, more and more, from ancient DNA.[[2]] The daily lives of the early people are known only through archaeological evidence.[[2]]"
+   },
+   {
+    "h2": "An Island Is Made"
+   },
+   {
+    "p": "Humans were in the area very early, and the earliest evidence is dated to between 800,000 and 700,000 years ago.[[2]] Britain became an island around 6000 BCE, when flooding separated it from the mainland. The drowned land in between is called Doggerland by modern scholars.[[2]] Hunter-gatherers such as Cheddar Man (c. 8300 BC) held the land for thousands of years."
+   },
+   {
+    "h2": "Farmers and Monuments"
+   },
+   {
+    "p": "Agriculture began to develop c. 4200 BCE, and with it permanent settlements.[[2]] Farming arrived with migrants whose ancestors came from Anatolia. The Neolithic period saw megalithic monuments, tombs and sites that have been read as temples, with Stonehenge the best known, dated to between c. 3000 and 2400 BCE.[[2]] The BBC's guides to British prehistory describe the Stonehenge bluestones as carried about 250 km from Wales by Neolithic people.[[3]]"
+   },
+   {
+    "figure": {
+     "src": "ancientbritain-stonehengeplans1806.jpg",
+     "alt": "Engraved view of Stonehenge with ground plans by early antiquaries",
+     "cap": "Stonehenge and ground plans drawn by early antiquaries Wood, Jones, Smith and Stukeley. Engraving, 1806. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "The Bell Beaker Wave"
+   },
+   {
+    "p": "The Bronze Age began in Britain c. 2500-2100 BCE, when bronze objects start appearing in the archaeological record. At about the same time the Bell Beaker people appeared, named after their pottery.[[2]] They came by sea from Europe, and no one knows why.[[2]] Their pottery decoration and grave goods, which included the dead person's weapons, suggest more emphasis on the individual.[[2]] Ancient DNA shows that they replaced over 90% of the earlier population, one of the most complete population turnovers known, and brought metalworking and steppe ancestry with them."
+   },
+   {
+    "h2": "Trade and Contact"
+   },
+   {
+    "p": "Britain was never cut off. The Phoenicians traded with the coastal peoples and in about 450 BCE an expedition led by Himilco came for tin, which was needed to make bronze.[[2]] In 325 BCE the Greek explorer Pytheas of Massalia explored the coast, and the first written mention of Britain comes from his voyage.[[2]] Cornish tin, hunting dogs and animal skins went out to Europe, and ideas came back."
+   },
+   {
+    "h2": "Hillforts and the Iron Age"
+   },
+   {
+    "p": "The Iron Age began c. 750 BC. Iron ploughs opened new land, wheat farming did well, and about 3,300 hillforts crowned the hilltops. Hillforts point to tribal or at least regional identity, and to conflict between settlements, most likely over natural resources.[[2]] The BBC's guide to the Iron Age looks at roundhouses, chariots like the one found at Wetwang, and the tribes of Britain as the Romans described them.[[3]] Most Britons spoke Brythonic, the ancestor of Welsh. Whether they should be called Celts is debated, but their gold work, chariots and tribal kingdoms belonged to the La Tene world. In the last centuries BC, Belgic tribes from Gaul crossed the Channel and settled the south."
+   },
+   {
+    "h2": "Caesar and the Roman Conquest"
+   },
+   {
+    "p": "The Romans had known of Britain since the 4th century BCE through Phoenician and Greek traders, but had no direct contact until Julius Caesar crossed the Channel from Gaul in 55 BCE.[[2]] He had no siege engines and his ships were damaged in the crossing, so he was not ready for any major fight and withdrew.[[2]] He returned in 54 BCE. Roman rule did not come until the conquest by Claudius in 43 CE, and it lasted until 410 CE.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "ancientbritain-caratacus1906.jpg",
+     "alt": "Engraving of a statue of Caratacus in armour and cloak leaning on a shield",
+     "cap": "Caratacus (Caradog), the British leader against Rome. Statue by Thomas Prytherch, 1906. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "What Survived"
+   },
+   {
+    "p": "The ancient Britons did not disappear. Their language lives on in Welsh, Cornish and Breton, and their greatest monument, Stonehenge, still stands where its builders raised it five thousand years ago."
+   }
+  ],
+  "description": "Ancient Britain: farmers, Stonehenge, Bell Beaker migrants, Iron Age hillforts and Caesar's expeditions, all known from archaeology and ancient DNA.",
+  "keywords": [
+   "ancient britain",
+   "prehistoric britain",
+   "stonehenge",
+   "bell beaker",
+   "iron age hillforts",
+   "brythonic",
+   "julius caesar britain",
+   "neolithic britain",
+   "pytheas"
+  ]
  },
  {
   "filename": "archaicandclassicalgreece",
@@ -43,7 +116,70 @@
   "source3label": "Humanities LibreTexts: 4.3: The Greek Dark Ages, Classical Greece, and the Rise of Athens",
   "source3icon": "human.libretexts.org.png",
   "source4label": "The Metropolitan Museum of Art: Greek Art in the Archaic Period",
-  "source4icon": "metmuseum.org.png"
+  "source4icon": "metmuseum.org.png",
+  "article": [
+   {
+    "p": "Between the fall of Mycenae and the conquests of Alexander, Greece passed through its two formative ages. The Archaic period (c. 800-480 BC) built the world of the polis, the self-governing city-state. The Classical period (c. 480-323 BC) was the age of Athens' golden century, the Persian wars, and the long war between Athens and Sparta. Historians admit that the evidence for the early part is thin. Britannica says plainly that for Archaic Greece \"the evidence is unsatisfactory\", and that only for Athens is anything like a proper political tradition known.[[1]]"
+   },
+   {
+    "h2": "Out of the Dark Age"
+   },
+   {
+    "p": "The Archaic Period follows the Greek Dark Age (c. 1200-800 BCE), about which little is known for sure. It is followed by the Classical Period, which is much better documented, with tragedies, comedies, histories and legal cases still surviving.[[2]] The period names are modern. They try to frame changes that did not happen in one year or all at once.[[2]] In the Archaic Period there were vast changes in Greek language, society, art, architecture and politics. They came from a growing population and more trade, which led to colonization and a new age of ideas, the most important of which, for the modern West, was democracy.[[2]] The Greeks also adopted and perfected the alphabet, founded colonies until Greek cities ringed the Mediterranean and the Black Sea, fought as citizen hoplites, and founded the Olympic Games in 776 BC."
+   },
+   {
+    "h2": "Law and Reform in Athens"
+   },
+   {
+    "p": "Athens changed politically in a series of steps. The first was the laws of Draco, around 622 or 621 BCE. They were famously harsh, which is why we still say \"draconian\", but they were written down for all to see for the first time in Athens.[[2]] Solon (c. 594 BCE) did more. His reforms gave the lower classes a fairer chance, though high office stayed with the wealthy. His best known measure was the seisachtheia, or \"shaking-off of burdens\", which cancelled debts, banned loans secured on a person's own body, and recalled those who had been sold into slavery or fled to avoid it.[[2]]"
+   },
+   {
+    "p": "Solon certainly existed in the 6th century and large fragments of his poetry survive, but later reformers projected a lot onto him, claiming him as a founding father. Britannica calls him in some ways a \"culture hero\".[[1]] Later in the 6th century Athens switched from a four-tribe hereditary system of citizenship to a ten-tribe one based on residence as well as descent, the change usually linked with Cleisthenes.[[1]] Athens' rapid move toward democracy was also unusual. Many other states never became democratic at all.[[1]]"
+   },
+   {
+    "h2": "Sparta and the Other Model"
+   },
+   {
+    "p": "Sparta went the other way. It hardened into a military society that ruled the helots of Messenia, and its citizens lived as soldiers. The contrast between the two cities, one experimenting with the rule of citizens and the other drilling its own, shaped most of what followed."
+   },
+   {
+    "h2": "Persia and the Golden Age"
+   },
+   {
+    "p": "The Classical period opened in glory. The small Greek cities twice turned back the Persian Empire, at Marathon in 490 BC and in the great invasion of 481-479 BC, which took Thermopylae but broke against the Greek alliance at Plataea and Mykale in 479.[[2]] The fifty years after were Athens' golden age. Under Pericles a radical democracy governed an empire of tribute-paying allies, the Parthenon rose on the Acropolis, and Aeschylus, Sophocles, Herodotus, Thucydides and Socrates produced much of what the West still calls civilization."
+   },
+   {
+    "figure": {
+     "src": "archaicandclassicalgreece-parthenon1819.jpg",
+     "alt": "Engraving of the ruined interior of the Parthenon looking west, with broken columns and rubble",
+     "cap": "The Parthenon, built in the age of Pericles, as it looked in the early 1800s. Edward Dodwell, engraving, 1819. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "The Greeks Break Themselves"
+   },
+   {
+    "p": "The Peloponnesian War (431-404 BC) between Athens and Sparta bled the Greek world white. Spartan and Theban dominance followed, each shorter and weaker than the last. Even as the city-states tore each other apart, Greek thought reached its peak in the schools of Plato and Aristotle."
+   },
+   {
+    "h2": "The Macedonian End"
+   },
+   {
+    "p": "The end came from the north. Philip II of Macedon subdued the divided cities, and his son Alexander conquered Persia and carried Greek culture as far as India. When Alexander died in 323 BC the Classical age closed. But Hellenistic Greek became the common culture of the eastern Mediterranean, and through Rome, of much of the world."
+   }
+  ],
+  "description": "Archaic and Classical Greece (c. 800-323 BC): the polis, Athenian democracy, the Persian and Peloponnesian wars, and the rise of Macedon.",
+  "keywords": [
+   "archaic greece",
+   "classical greece",
+   "athenian democracy",
+   "solon",
+   "draco",
+   "polis",
+   "persian wars",
+   "peloponnesian war",
+   "pericles"
+  ]
  },
  {
   "filename": "celtiberianiberia",
@@ -66,7 +202,65 @@
   "source3label": "National Geographic: The 2,400-year-old Lady of Baza statue reveals insights into ancient Spain",
   "source3icon": "nationalgeographic.com.png",
   "source4label": "BBC: Irish - Tionchar na gCeilteach",
-  "source4icon": "bbc.co.uk.png"
+  "source4icon": "bbc.co.uk.png",
+  "article": [
+   {
+    "p": "The Celtiberians were the Celtic peoples of ancient Spain. They were tribes of the central plateau who blended Celtic and native Iberian stock into a culture of their own. Britannica describes them as a people living in north-central Spain from the 3rd century BCE, a mix of Iberian and Celtic stock in the hill country between the Tagus and Ebro rivers.[[1]]"
+   },
+   {
+    "h2": "Celts and Iberians"
+   },
+   {
+    "p": "Ancient writers called the people across much of Spain \"Iberians\". Archaeologists use the word more strictly for the original Bronze Age peoples of the region, descended from the hierarchical Argar culture, which collapsed around 1500 BCE.[[3]] Starting around 1000 BCE a new Iberian society grew up, skilled in metalworking and rich from trade with merchants from the eastern Mediterranean.[[3]] Celtic newcomers pushed into the north, west and central parts of Spain from the 8th century BCE and mingled with the local population, creating the hybrid Celtiberian culture. The Celts did not reach the dry hillsides of the southeastern coast, which kept the highest share of the original Iberian population.[[3]]"
+   },
+   {
+    "figure": {
+     "src": "celtiberianiberia-spain1685.jpg",
+     "alt": "Engraved map of ancient Spain with regions and rivers labelled in Latin",
+     "cap": "Map of ancient Spain. Alain Manesson Mallet, 1683-1719. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "p": "Classical writers like Strabo called the Celtiberians Celts outright. Their language, written in an adapted Iberian script, is now classified as a Celtic language, and hundreds of their inscriptions survive. They lived in walled hilltop towns (castros and oppida) across the upper valleys of the Tagus, Douro and Ebro, ruled by a hereditary warrior aristocracy."
+   },
+   {
+    "h2": "Warriors"
+   },
+   {
+    "p": "Key tribes included the Arevaci, Belli, Titti and Lusones.[[1]] The Celtiberians were known as fighters. They are credited with inventing the two-edged Spanish sword, which the Romans adopted.[[1]] Their cavalry and swordsmen served as mercenaries across the Mediterranean, and the Romans also took up the Spanish throwing spear, the lancea. Britannica adds a more unusual detail: by the time of the Punic Wars they knew the habits of the wild cattle in their forests, developed hunting them into a game, and herded the animals as an auxiliary in war, using their ferocity.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "celtiberianiberia-tarraconensis.jpg",
+     "alt": "Colour map of Roman Spain showing the peoples of the Iberian Peninsula",
+     "cap": "Peoples of ancient Spain, Hispania Tarraconensis, Lusitania and Baetica. Putzger Historischer Schul-Atlas, c. 1900. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "The Long Resistance"
+   },
+   {
+    "p": "Rome first brought the Celtiberians to submit in 195 BCE, but they rose again and again, and full conquest came only in 133 BCE after the destruction of their stronghold, Numantia.[[1]] Appian's history of the Spanish Wars, which Livius publishes in translation, covers the First and Second Celtiberian Wars, with Roman defeats close to the walls of Numantia, and ends with Scipio Aemilianus restoring discipline in the Roman army and building a wall around the city.[[2]] The wars cost Rome generations of soldiers. The Arevaci, led from the stronghold of Okilis, became the rallying point of resistance. In 105 BC Celtiberian warriors even drove the Germanic Cimbri out of Spain. The whole region was not pacified until 72 BC, after the Sertorian War, as part of the Roman province of Hispania Citerior."
+   },
+   {
+    "h2": "Under Rome and After"
+   },
+   {
+    "p": "Under Rome, Celtiberia changed. Its towns became Roman cities and its language faded into Latin, but the independence of the mountain tribes never quite died. Their art survives too. The Iberian funeral statue known as the Lady of Baza, found in 1971 and dated to around 380 BC, shows how rich and Mediterranean-connected the neighboring Iberian world was.[[3]] The Celtiberians left Spain two lasting inheritances: a tradition of guerrilla resistance to empires, and place names and inscriptions that still mark the high meseta where they held out for over a century."
+   }
+  ],
+  "description": "Celtiberian Iberia: the Celtic-Iberian hill peoples of ancient Spain and their long resistance to Rome, ending with Numantia in 133 BC.",
+  "keywords": [
+   "celtiberians",
+   "celtiberian iberia",
+   "numantia",
+   "arevaci",
+   "ancient spain",
+   "roman conquest of hispania",
+   "celts in spain",
+   "iberians",
+   "celtiberian sword"
+  ]
  },
  {
   "filename": "celticgaul",
@@ -89,7 +283,71 @@
   "source3label": "Livius: Gaius Julius Caesar: Conquest of Gaul - Livius",
   "source3icon": "livius.org.png",
   "source4label": "National Geographic: Who were the Celts?",
-  "source4icon": "nationalgeographic.com.png"
+  "source4icon": "nationalgeographic.com.png",
+  "article": [
+   {
+    "p": "Celtic Gaul was the land of the Gauls, the Celtic peoples who dominated western Europe from the Atlantic to the Rhine before Rome. The Romans called the territory Gaul (Gallia). It covered present France, Belgium, Luxembourg and parts of the Netherlands, Switzerland and Germany on the west bank of the Rhine, and also the Po Valley in Italy.[[2]]"
+   },
+   {
+    "h2": "One Name, Many Peoples"
+   },
+   {
+    "p": "Gaul was never one state. Before Caesar's conquest the name described a cultural and military area built on a common religion and on federations of peoples who believed they shared an origin.[[2]] That origin probably goes back to the 8th century BCE, when groups from the Bronze Age Urnfield culture spread slowly over the future territory of Gaul.[[2]] The Gauls emerged with the La Tene culture around the 5th century BC. They were a patchwork of dozens of tribes, each with its own chiefs, fortified towns (oppida like Bibracte) and coinage, sharing a language, a religion overseen by druids and a warrior culture."
+   },
+   {
+    "figure": {
+     "src": "celticgaul-latenescabbards.jpg",
+     "alt": "Printed plate of four decorated Celtic bronze sword scabbards",
+     "cap": "Late Celtic bronze sword sheaths decorated in the La Tene style. Ernest Parkyn, 1915. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "p": "Our best description of pre-Roman Gaul is the first chapter of Caesar's Commentaries on the Gallic War. It opens by saying all Gaul is divided into three parts, inhabited by the Belgae, the Aquitani and those who call themselves Celts and whom the Romans called Gauls, and it notes that they differ in language, customs and laws. It is clearly a Roman view of Gallic realities, as World History Encyclopedia notes.[[2]]"
+   },
+   {
+    "h2": "The Gauls Go Out"
+   },
+   {
+    "p": "At their peak in the 4th and 3rd centuries BC the Gauls spread outward. About 390 BCE they invaded and sacked Rome, a humiliation Rome never forgot.[[2]] Tradition names the war leader Brennus. Others crossed into the Balkans, threatened Delphi in 278 BC, and settled in central Anatolia, where they became the Galatians. Rome conquered Cisalpine Gaul, the land between the Alps and the Po, in 222 BCE.[[2]] The Gaulish tide had turned after Telamon in 225 BC."
+   },
+   {
+    "h2": "Rome Moves North"
+   },
+   {
+    "p": "The Romans first went into the land beyond the Alps in 121 BCE to subdue the Celtic tribes along the Mediterranean coast.[[1]] The rest of Gaul fell to Julius Caesar in the Gallic Wars (58 to 50 BCE).[[1]] Caesar took the tribes one by one in eight campaigns. The great coalition raised by the Arvernian chief Vercingetorix nearly stopped him but broke at the siege of Alesia in 52 BC. Roman accounts say the conquest cost a million Gallic lives, though that number comes from the conquerors themselves."
+   },
+   {
+    "figure": {
+     "src": "celticgaul-gaulmap1886.jpg",
+     "alt": "Colour map of Gaul at the time of Caesar showing Belgica, Celtica, Aquitania and the Roman province",
+     "cap": "Gaul in the time of Caesar. Gustav Droysen, 1886. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Organizing the Province"
+   },
+   {
+    "p": "After Caesar, the emperor Augustus organized Gaul between 27 and 12 BC. The old Roman province in the south was renamed Gallia Narbonensis, and the rest was divided into three provinces: Gallia Belgica, Gallia Lugdunensis and Aquitania.[[2]] Narbonensis became a senatorial province with stronger ties to Italy than the rest of Gaul, and the land along the Rhine was put under military command, which under Domitian became Upper and Lower Germania.[[1]][[2]] For about two hundred years the Roman peace held.[[2]]"
+   },
+   {
+    "h2": "A Gallo-Roman World"
+   },
+   {
+    "p": "Gaul did not vanish. It fused. Out of Roman rule grew the Gallo-Roman world, with cities, roads, Latin and law laid over Celtic tradition, and finally the identity of France. The Gaulish language died out centuries ago, but the name \"Gaul\" and the memory of fierce independence still shape how France remembers its origins."
+   }
+  ],
+  "description": "Celtic Gaul: the Gauls of the La Tene world, their tribes and druids, the sack of Rome in 390 BC, and Caesar's conquest ending at Alesia in 52 BC.",
+  "keywords": [
+   "celtic gaul",
+   "gauls",
+   "la tene culture",
+   "vercingetorix",
+   "alesia",
+   "gallic wars",
+   "julius caesar",
+   "brennus",
+   "druids"
+  ]
  },
  {
   "filename": "mycenaeangreece",
@@ -112,7 +370,71 @@
   "source3label": "Humanities LibreTexts: 8.4: Mycenaean",
   "source3icon": "human.libretexts.org.png",
   "source4label": "The Metropolitan Museum of Art: Mycenaean Civilization",
-  "source4icon": "metmuseum.org.png"
+  "source4icon": "metmuseum.org.png",
+  "article": [
+   {
+    "p": "Mycenaean Greece was the first great civilization of the Greek mainland, the Greece of Agamemnon, Achilles and the Trojan War, or at least of the real Bronze Age kings behind the legends. It flourished in the Late Bronze Age (c. 1700-1100 BCE) and peaked from the 15th to the 13th century BCE. The Mycenaeans are named after their chief city, Mycenae, in the Argolid in the northeast Peloponnese.[[2]]"
+   },
+   {
+    "h2": "Palaces and Citadels"
+   },
+   {
+    "p": "Britannica describes a society built around fortified palace centers, ruled by kings or princes.[[1]] The major centers included Mycenae, Tiryns, Pylos, Thebes, Midea, Gla, Orchomenos, Argos, Sparta, and probably Athens.[[2]] A warrior elite of kings (the wanax) ruled these palace states, which had rigid hierarchies, massive \"Cyclopean\" walls and tombs full of gold. Mycenae itself stands on a citadel hill over 278 metres above sea level, with the remains of palace buildings, hundreds of tombs and shaft graves, nine large stone tholos tombs (1600-1300 BCE) and the Lion Gate (c. 1250 BCE).[[2]]"
+   },
+   {
+    "figure": {
+     "src": "mycenaeangreece-cyclopeanwalls1810.jpg",
+     "alt": "Engraving of massive stone walls at Mycenae and Tiryns with a gateway loophole",
+     "cap": "Cyclopean walls of Mycenae and Tiryns. William Gell, 1810. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "p": "The exact political relationship between the more than 100 Mycenaean centers is not clear. Even how a palace related to its surrounding population is unknown.[[2]] Still, they shared architecture, frescoes, pottery, jewelry, weapons, the Greek language and writing in Linear B, so \"Mycenaean culture\" is a useful term.[[2]]"
+   },
+   {
+    "h2": "Learning from Minoan Crete"
+   },
+   {
+    "p": "The Mycenaeans learned much from the Minoans. Their architecture, art and religion borrowed from Crete and adapted it to a more militaristic and austere culture.[[2]] Britannica dates the Mycenaean takeover of Minoan dominance to around 1400 BCE, after which they led the Aegean.[[1]] They came to dominate most of mainland Greece and several islands and traded with Cyprus, the Levant and Egypt.[[2]] They were also engineers, with roads, bridges, drainage works and the Lion Gate to their name."
+   },
+   {
+    "h2": "Linear B and the First Greek Religion"
+   },
+   {
+    "p": "Their language, written in Linear B, is the earliest form of Greek.[[1]] Linear B was an adaptation of the Minoan Linear A.[[2]] The tablets were deciphered in 1952, and they name several gods later found in the Olympic pantheon, the first written evidence of Greek religion. The tablets mostly record palace storage and accounts rather than stories."
+   },
+   {
+    "h2": "Collapse"
+   },
+   {
+    "p": "Around 1200 to 1050 BC the world of the palaces collapsed. Within a generation the great citadels burned and Linear B vanished. Britannica puts the decline at around 1150 BCE and blames invasions and internal factors.[[1]] Greece entered a four-century Dark Age. Nobody knows exactly why. Invading Sea Peoples, Dorian migrants, internal revolt, drought and a wider systems collapse have all been blamed, probably in combination."
+   },
+   {
+    "figure": {
+     "src": "mycenaeangreece-putzgertroia.jpg",
+     "alt": "Atlas map of the area around Troy and the Hellespont",
+     "cap": "The land around Troy, a Bronze Age neighbour of the Mycenaean world. Putzger Historischer Schul-Atlas, 1901. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Memory and Legacy"
+   },
+   {
+    "p": "The Mycenaeans were forgotten, but not completely. Their myths and legends, including Agamemnon and the Trojan War, were handed down and became the basis of later Greek epic poetry and tragedy.[[1]] They left a lasting impression on the later Greeks, most clearly in myths of Bronze Age heroes like Achilles and Odysseus.[[2]] When Schliemann dug at Mycenae and Troy in the 1870s and found the gold, it showed that a real and splendid civilization stood behind the legends. Greek history starts here."
+   }
+  ],
+  "description": "Mycenaean Greece (c. 1750-1050 BC): palace kings, Linear B, Lion Gate and Trojan War legends, and the collapse of the palaces around 1200 BC.",
+  "keywords": [
+   "mycenaean greece",
+   "mycenae",
+   "linear b",
+   "lion gate",
+   "agamemnon",
+   "trojan war",
+   "bronze age greece",
+   "tiryns",
+   "pylos"
+  ]
  },
  {
   "filename": "romangaulbritainandhispania",
@@ -135,7 +457,71 @@
   "source3label": "Livius: Gallic Empire - Livius",
   "source3icon": "livius.org.png",
   "source4label": "BBC: History - Overview: Roman Britain, 43 - 410 AD",
-  "source4icon": "bbc.co.uk.png"
+  "source4icon": "bbc.co.uk.png",
+  "article": [
+   {
+    "p": "Rome's western provinces, Gaul, Britain and Hispania, were where the Roman Empire met the Celtic world, and where Romanization did its deepest work. \"Roman Gaul\" is an umbrella term for several provinces in western Europe.[[2]] Hispania came first, conquered piece by piece from 218 BC during the Second Punic War against Carthage. It took Rome two centuries of hard fighting to subdue. Gaul followed, then Britain."
+   },
+   {
+    "h2": "Gaul"
+   },
+   {
+    "p": "Rome held the Mediterranean south of Gaul from 121 BCE, when the province later called Gallia Transalpina was formed. In 58 BCE Julius Caesar marched into Transalpine Gaul and took the whole territory after a decade of campaigning.[[2]] Augustus later reorganized it into the provinces of Aquitania, Belgica and Lugdunensis, with the old southern province renamed Narbonensis. Many Roman citizens viewed the Celtic lands with fear and wonder. They saw them as a land of barbarians.[[2]] Within a few generations that changed. Gaul gave Rome emperors (Claudius was born at Lugdunum, modern Lyon) and writers like Tacitus. The Pont du Gard aqueduct still shows what Roman engineering did there.[[2]]"
+   },
+   {
+    "h2": "Britain"
+   },
+   {
+    "p": "Britannica gives the dates of Roman Britain as 43 to 410 CE. The conquest of northern Gaul (58 to 50 BCE) had brought Britain into contact with the Mediterranean, and British coins began to carry Latin legends.[[1]] Emperor Claudius started the conquest in 43 CE, wanting political prestige, with the sons of Cunobelinus, hostile to Rome, now ruling in Britain.[[1]] Aulus Plautius landed in Kent with about 40,000 men and advanced on the Thames, and Claudius himself arrived to take Camulodunum (Colchester).[[1]] By 47 CE a frontier ran from Exeter to the Humber.[[1]] It then took the Romans decades to push to the edge of Scotland."
+   },
+   {
+    "figure": {
+     "src": "romangaulbritainandhispania-romanbritainmap.jpg",
+     "alt": "Colour map of Roman Britain with roads, forts and tribal areas",
+     "cap": "Map of Roman Britain. W. and A. K. Johnston, 1888-97. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "p": "British tribal leaders took up Roman culture eagerly, speaking Latin and using Roman resources.[[1]] Towns such as Colchester were founded for Roman citizens, St. Albans and London grew, and Silchester was laid out in Roman style. The hot springs of Bath were also used.[[1]] Hadrian's Wall was built to guard the northwestern frontier.[[1]] The 4th century was a period of great prosperity.[[1]]"
+   },
+   {
+    "h2": "The End of Roman Britain"
+   },
+   {
+    "p": "In 407 Constantine III took troops to Gaul, and the forces left in Britain could not protect it against Pictish and Saxon raids. In 410 Emperor Honorius authorized the cities to provide for their own defense, which marks the end of Roman Britain.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "romangaulbritainandhispania-butlerhispania.jpg",
+     "alt": "Printed map of ancient Hispania with provinces and cities",
+     "cap": "Map of Roman Hispania. Samuel Butler, 1907. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Hispania"
+   },
+   {
+    "p": "Hispania gave Rome Trajan, Hadrian and Theodosius, plus the gold, silver, grain and olive oil that fed the western empire. Rome had gained Spain in the Punic Wars.[[2]]"
+   },
+   {
+    "h2": "What Remained"
+   },
+   {
+    "p": "For four centuries these were among the empire's most prosperous provinces. Roman Britain was poorer and more militarized, but it too got cities, baths, villas and roads. Celtic hillforts gave way to Roman towns, Latin displaced the old languages in Gaul and Spain, and local elites became Roman senators. When the western empire crumbled in the 5th century, Gaul and Hispania were overrun by Franks, Goths and others. The Roman imprint stayed. Spanish, Portuguese and French are Latin's daughters, and London, Lyon and Cordoba are Roman foundations."
+   }
+  ],
+  "description": "Roman Gaul, Britain and Hispania: how Rome conquered its western provinces, Romanized them, and left the Latin language and cities of western Europe.",
+  "keywords": [
+   "roman gaul",
+   "roman britain",
+   "roman hispania",
+   "caesar gallic wars",
+   "claudius conquest of britain",
+   "hadrian's wall",
+   "romanization",
+   "gallia narbonensis",
+   "roman spain"
+  ]
  },
  {
   "filename": "thebosporankingdom",
@@ -158,7 +544,68 @@
   "source3label": "Encyclopaedia Iranica: SCYTHIANS",
   "source3icon": "iranicaonline.org.png",
   "source4label": "Britannica: Kingdom of the Bosporus",
-  "source4icon": "britannica.com.png"
+  "source4icon": "britannica.com.png",
+  "article": [
+   {
+    "p": "The Bosporan Kingdom was the ancient world's northern frontier. It was a Greek state on the Kerch Strait in what is now southern Ukraine, and it reached its peak of power in the 4th century BC.[[1]] It grew out of Greek colonies like Panticapaeum that settled on the Black Sea to tap the wealth of the steppe, and it lasted longer than almost any state of classical antiquity."
+   },
+   {
+    "h2": "The Cities and Their Rulers"
+   },
+   {
+    "p": "Its major city was Panticapaeum (modern Kerch). It was ruled first by the Archaeanactid dynasty (480-438 BC) and then by the Spartocid dynasty (438-110 BC).[[1]] The Spartocids added other Greek colonies to Panticapaeum, among them Nymphaeum, which had been founded in the 7th and 6th centuries.[[1]] Rich Greek cities such as Phanagoria and Gorgippia also ringed the straits."
+   },
+   {
+    "figure": {
+     "src": "thebosporankingdom-kertchantiquities1855.jpg",
+     "alt": "Page of engravings of jewellery, coins, combs and a carved horn found at Kerch",
+     "cap": "Antiquities found at Kerch, the old Bosporan capital, and sent to the British Museum. Illustrated London News, 16 June 1855. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Grain, Fish and Athens"
+   },
+   {
+    "p": "After the second half of the 5th century, Athenian influence was strong in the Bosporan cities. Athens controlled local trade until 404 BC and stayed the chief buyer of the kingdom's food and other exports through the 4th century.[[1]] The Spartocids suppressed piracy in the Black Sea, and the state grew rich by managing the trade in grain, fish and slaves.[[1]] Bosporan grain fed the cities of Greece, and the kingdom was sometimes called the jewel of the Black Sea."
+   },
+   {
+    "h2": "Greek and Scythian Together"
+   },
+   {
+    "p": "Under the Spartocids the kingdom took on a double character. Its rulers called themselves archons to their Greek citizens and kings to their Scythian subjects, which some historians count as the first truly Hellenistic state. The kurgans, the burial mounds of its Greco-Sarmatian elite, have produced some of the most spectacular goldwork of the ancient world, now in the Hermitage Museum. Greek vases and Scythian gold in the same graves show how fully Greek and steppe cultures had merged on this frontier."
+   },
+   {
+    "h2": "Decline and Rome"
+   },
+   {
+    "p": "The kingdom's dynastic and financial decline began in the middle of the 3rd century BC, and after 110 BC the kings of Pontus controlled the region.[[1]] From 63 BC it survived as a client kingdom of Rome. A new dynasty, set up in the 1st century AD, ruled for 300 years under Roman protection.[[1]] This was a second golden age, and King Sauromates II crushed the Scythians and took all of Crimea."
+   },
+   {
+    "figure": {
+     "src": "thebosporankingdom-mithridatestomb1810.jpg",
+     "alt": "Engraving of a ruined mound of large stone blocks near Kerch with two tiny figures",
+     "cap": "The so-called tomb of Mithridates near Kerch, in the old Bosporan lands. Edward Daniel Clarke, engraved 1810. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "The Last Centuries"
+   },
+   {
+    "p": "After AD 342 the country was alternately under barbarian and Byzantine control.[[1]] It lasted through the age of the Goths and outlived the Western Empire before fading in the age of the Huns, a Greek city-world that held the edge of the steppe for about a thousand years."
+   }
+  ],
+  "description": "The Bosporan Kingdom (c. 438 BC to the 6th century AD): a Greek and steppe state on the Kerch Strait that traded Black Sea grain and fish.",
+  "keywords": [
+   "bosporan kingdom",
+   "kingdom of the bosporus",
+   "panticapaeum",
+   "spartocid dynasty",
+   "kerch strait",
+   "black sea grain trade",
+   "scythians",
+   "greek colonies black sea",
+   "hermitage kurgans"
+  ]
  },
  {
   "filename": "thedacians",
@@ -181,7 +628,71 @@
   "source3label": "National Geographic: Ancient Transylvanians Rich in Gold, Treasure Shows",
   "source3icon": "nationalgeographic.com.png",
   "source4label": "Livius: Roman Dacia - Livius",
-  "source4icon": "livius.org.png"
+  "source4icon": "livius.org.png",
+  "article": [
+   {
+    "p": "The Dacians, whom Greek writers called the Getae, were the people of the Carpathians and the ancient inhabitants of modern Romania. They were close kin of the Thracians, and they were the most formidable opponents Rome faced on the lower Danube. Dacia was a region north of the Danube, in what is now Romania.[[2]]"
+   },
+   {
+    "h2": "The Land and the People"
+   },
+   {
+    "p": "Britannica says the Carpathian-Danube region was settled about 2000 BCE by migrating Indo-Europeans who mixed with native Neolithic peoples to form the Thracians.[[1]] The Dacians suffered invasions by a number of peoples, among them the Scythians, probably of Iranian origin, who were absorbed into the resident population. In the 3rd century BCE they managed to hold back Macedonian pressure from the south.[[1]] They lived in fortified hill settlements around their mountain capital of Sarmizegetusa, rich in gold, silver and iron. Alexander the Great attacked the Getae on the lower Danube in 335 BC."
+   },
+   {
+    "figure": {
+     "src": "thedacians-atlas1867.jpg",
+     "alt": "Colour atlas map of Pannonia, Dacia, Illyricum, Moesia, Macedonia and Thracia",
+     "cap": "Dacia and its neighbours in Roman times. Alexander Keith Johnston, school atlas, 1867. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Burebista Builds a State"
+   },
+   {
+    "p": "The kingdom of Dacia was the creation of Burebista (c. 80-44 BCE), who conquered and united several Dacian principalities. He practically destroyed the Celtic tribes of the Scordisci and subjected or allied with the Greek cities of the western Black Sea coast, from Odessus (today's Varna) to Olbia.[[2]] He was killed in the same year as Julius Caesar, who is said to have been planning an expedition against the Dacians and the Parthians.[[2]]"
+   },
+   {
+    "h2": "Decebalus and Rome"
+   },
+   {
+    "p": "The Dacian kingdom crumbled into four or five principalities, only to rise again under Decebalus (c. 87-106 CE). He beat Domitian's general Cornelius Fuscus, but was later defeated and forced into a peace that made Dacia a client of Rome, receiving Roman money and technical support.[[2]] That lasted until Trajan fought two long wars (101-102 and 105-106 CE) to destroy the Dacian kingdom and raze its strongholds.[[2]] The conquest is shown scene by scene on Trajan's Column in Rome, and it brought Rome the Dacian gold."
+   },
+   {
+    "figure": {
+     "src": "thedacians-dacianambassadors.jpg",
+     "alt": "Sculpted relief of Dacian envoys with long robes appealing to the emperor Trajan",
+     "cap": "Dacian ambassadors appeal to Trajan, from Trajan's Column in Rome. Relief of 113 AD, print c. 1895. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "A Roman Province"
+   },
+   {
+    "p": "Dacia Traiana was a Roman province for nearly 170 years, until the reigns of Gallienus and Aurelian, when it was given up around 271 CE.[[2]] The Romans settled colonists from across the empire, though they held only about half of the wider Dacian region. The Dacians revolted more than once, and the \"Free Dacians\" beyond the frontier, later known as the Carpi, kept fighting Rome for another century. After 275 CE, Dacia north of the Danube was overrun by Goths, Huns and Avars during the Migration Age.[[2]] The administration moved south of the Danube into what is now Serbia, as Dacia Aureliana, later split into Dacia Mediterranea and Dacia Ripensis.[[2]]"
+   },
+   {
+    "p": "Roman ways did not vanish at once. Excavations show that later Dacian material culture kept a strong sense of \"Romanness\", with Roman-style brooches, pottery and public buildings still in use after the Roman withdrawal.[[2]]"
+   },
+   {
+    "h2": "Legacy"
+   },
+   {
+    "p": "Romanians trace their name and language to Rome's Dacian province and their roots to the people Rome conquered there. Sarmizegetusa still stands high in the Carpathians, and the wolf-headed dragon standard of Dacian warriors, carved on Trajan's Column, remains a national emblem."
+   }
+  ],
+  "description": "The Dacians: the Carpathian kingdom of Burebista and Decebalus, Trajan's two Dacian Wars (AD 101-106), and the Roman province that shaped Romania.",
+  "keywords": [
+   "dacians",
+   "dacia",
+   "burebista",
+   "decebalus",
+   "trajan dacian wars",
+   "sarmizegetusa",
+   "roman dacia",
+   "getae",
+   "trajan's column"
+  ]
  },
  {
   "filename": "theetruscans",
@@ -204,7 +715,61 @@
   "source3label": "Humanities LibreTexts: 2.1: The Etruscans, an introduction",
   "source3icon": "human.libretexts.org.png",
   "source4label": "Livius: Etruscans - Livius",
-  "source4icon": "livius.org.png"
+  "source4icon": "livius.org.png",
+  "article": [
+   {
+    "p": "The Etruscans were ancient Italy's first great civilization. Their culture flourished in central Italy between the 8th and 3rd centuries BCE. They were known in antiquity for their rich mineral resources and as a major Mediterranean trading power.[[2]] Britannica calls them the most powerful pre-Roman civilization in Italy, and says they greatly influenced the Romans with their alphabet, numerals, architecture, art, religion and dress.[[1]]"
+   },
+   {
+    "h2": "From Villanovans to Etruscans"
+   },
+   {
+    "p": "The Villanovan culture developed in the Iron Age in central Italy from around 1100 BCE. The name is misleading, because the Villanovans were in fact the Etruscans in an early form. There is no evidence of migration or warfare to suggest two different peoples, and DNA studies have confirmed that the Etruscans were native to Italy.[[2]] Better use of natural resources allowed villages to form. The importance of horses shows in the bronze horse bits in large Villanovan cemeteries.[[2]] By around 750 BCE the Villanovan culture had become Etruscan culture proper, and many Villanovan sites grew into major Etruscan cities.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "theetruscans-villanovanhelmets.jpg",
+     "alt": "Printed plate of many pointed and rounded bronze helmets of Villanovan and related cultures",
+     "cap": "Villanovan and related bronze helmets. Printed plate, 1902. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "A League of Rival Cities"
+   },
+   {
+    "p": "Etruria was never an empire. The Etruscan cities were independent city-states linked only by a common religion, language and culture.[[2]] They stretched from the Tiber in the south to parts of the Po Valley in the north. The major cities were Cerveteri, Chiusi, Populonia, Tarquinia, Veii, Vetulonia and Vulci.[[2]] Coastal cities, with more contact with other cultures, changed faster, and passed new ideas on to the interior.[[2]] Their wealth rested on fertile land, better farming tools, rich mineral resources, especially iron, and the manufacture of metal tools, pottery and luxury goods.[[2]] Modern Tuscany takes its name from them."
+   },
+   {
+    "h2": "Power and Trade"
+   },
+   {
+    "p": "At their height around 500 BC the Etruscans dominated Italy from the Po Valley to Campania and even ruled Rome. Rome's last kings, the Tarquins, were Etruscan. Their merchants traded with Greeks and Celts, and their sailors commanded the Tyrrhenian Sea, which still bears the Greek name for them. Their elites filled painted family tombs with imported luxuries. They wrote in an alphabet borrowed from the Greeks, but their language is unrelated to any other in Europe and is still only partly understood. Because their own literature is lost, we know them mostly through their tombs and through hostile Roman sources."
+   },
+   {
+    "h2": "What Rome Took"
+   },
+   {
+    "p": "Much of Etruscan culture and history was destroyed or absorbed by Rome. What survives, such as the tombs, their contents and wall paintings, and the Roman adoption of Etruscan clothing, religious practices and architecture, shows the great prosperity and influence of Italy's first great civilization.[[2]] Rome took the arch, gladiatorial games, divination and the symbols of magistrates' power from them."
+   },
+   {
+    "h2": "Rome Wins"
+   },
+   {
+    "p": "Starting in the late 4th century BC, in the long Roman-Etruscan wars, the cities fell one by one. By 90 BCE Rome had given citizenship to all Italic peoples, the Etruscans included.[[1]] Under Augustus their language was dying. The Etruscans disappeared into Rome so completely that their literature is lost, but their influence stands behind Roman religion, engineering and statecraft, and so behind the whole empire."
+   }
+  ],
+  "description": "The Etruscans: Italy's first great civilization (8th to 3rd century BC), a league of rich city-states whose tombs, religion and engineering shaped Rome.",
+  "keywords": [
+   "etruscans",
+   "etruscan civilization",
+   "etruria",
+   "villanovan culture",
+   "tarquinia",
+   "veii",
+   "cerveteri",
+   "etruscan tombs",
+   "tarquin kings"
+  ]
  },
  {
   "filename": "thehellenistickingdoms",
@@ -227,7 +792,67 @@
   "source3label": "Humanities LibreTexts: 7.4: The Hellenistic Monarchies",
   "source3icon": "human.libretexts.org.png",
   "source4label": "The Metropolitan Museum of Art: Pergamon and the Hellenistic Kingdoms of the Ancient World: Three Centuries of Greek Art from Alexander the Great to Cleopatra",
-  "source4icon": "metmuseum.org.png"
+  "source4icon": "metmuseum.org.png",
+  "article": [
+   {
+    "p": "When Alexander the Great died at Babylon in 323 BC, his generals divided his empire. Out of decades of wars between these successors, the Diadochi, came the Hellenistic kingdoms, Greek-ruled states stretching from Greece to India. The Hellenistic Period is usually dated from Alexander's death in 323 BCE to 31 BCE, when Rome took the last Hellenistic kingdom, Egypt.[[2]]"
+   },
+   {
+    "h2": "The Successors Divide the World"
+   },
+   {
+    "p": "Politically, the period was marked by endless wars between the Diadochi and their successors. The kingdoms weakened one another, which left room for rivals like Pontus and Bactria.[[2]] The main powers were the Ptolemies in Egypt, the Seleucids in Asia and the Antigonids in Macedon, with Pergamon, Greco-Bactria and an Indo-Greek kingdom on the Indus joining later."
+   },
+   {
+    "h2": "The Seleucid Empire"
+   },
+   {
+    "p": "The Seleucid Empire existed from 312 to 64 BCE and stretched from Thrace to the border of India. It was founded by Seleucus I Nicator, a Macedonian army officer, out of what was left of Alexander's empire.[[1]] After Alexander's death in 323 BCE, Seleucus was given command of the hetairoi cavalry and in 321, governorship of Babylon. He sided with Ptolemy I against Antigonus I, and in 312 defeated Demetrius at Gaza and seized Babylonia, founding his kingdom.[[1]] Its key cities were Seleucia on the Tigris, which replaced Babylon as Mesopotamia's leading city, and Antioch on the Orontes, which became the main capital.[[1]] It was a major center of Hellenistic culture, with Greek customs dominating the cities, though there was resistance.[[1]] The Seleucids lost large territories beginning in the 3rd century BCE, and the Romans took what was left by 64 BCE.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "thehellenistickingdoms-antiochus3.jpg",
+     "alt": "Photograph of a marble head of Antiochus III with short hair",
+     "cap": "Antiochus III, the Seleucid king. Marble portrait head, photograph published 1911. Wikimedia Commons, CC0."
+    }
+   },
+   {
+    "h2": "A New Kind of State"
+   },
+   {
+    "p": "The Hellenistic kingdoms replaced the city-state with more centralized kingdoms. Government stopped being the management of civic affairs for the community and became administration in the name of one personal authority.[[2]] Mercenaries were used more, because the rising cost of equipment made citizen armies too expensive.[[2]] Greeks went east in large numbers to new cities named for kings, such as Alexandria, Antioch and Seleucia, and a common Greek dialect, Koine, became the shared language from Sicily to India. Local cultures fused with Greek ones. Egyptian gods became the Greco-Egyptian Serapis, and in Bactria Greek art met Buddhism."
+   },
+   {
+    "h2": "Science, Art and Philosophy"
+   },
+   {
+    "p": "This was not a dull middle age between Classical and Roman times. WHE lists Aristotle, Menander, Epicurus, Eratosthenes, Euclid, Archimedes and Polybius among those who lived and worked in this period.[[2]] Alexandria's Library and Museum drew the world's scholars. Hellenistic art, including the Dying Gaul and the Pergamon Altar, valued drama and emotion over classical calm, and the new philosophies, Stoicism and Epicureanism, taught individuals how to live in a world too big for the old city-state."
+   },
+   {
+    "h2": "Rome Takes Over"
+   },
+   {
+    "p": "While the kingdoms fought each other, Roman power was expanding fast, ending Carthage's hold on the Mediterranean in the three Punic Wars.[[2]] At the end of the period the Roman state reached from Lusitania to Syria.[[2]] Macedon and Greece fell by 146 BC, the Seleucid remnant soon after, and finally Cleopatra's Egypt after Actium in 31-30 BC."
+   },
+   {
+    "h2": "The Long Afterlife"
+   },
+   {
+    "p": "Greek culture did not fall with its kings. The Roman Empire itself ran partly in Greek, and the eastern half of Rome's world stayed Greek for another thousand years."
+   }
+  ],
+  "description": "The Hellenistic Kingdoms (323-31 BC): the Ptolemies, Seleucids and Antigonids that spread Greek culture from Greece to India until Rome absorbed them.",
+  "keywords": [
+   "hellenistic kingdoms",
+   "hellenistic period",
+   "seleucid empire",
+   "ptolemaic egypt",
+   "antigonid macedon",
+   "pergamon",
+   "diadochi",
+   "alexandria library",
+   "seleucus i nicator"
+  ]
  },
  {
   "filename": "theromankingdomrepublicandempire",
@@ -250,7 +875,68 @@
   "source3label": "Humanities LibreTexts: 17.6.6: Basic Chronology and Periods of Roman History",
   "source3icon": "human.libretexts.org.png",
   "source4label": "PBS: The Roman Empire: in the First Century. The Roman Empire. Republic to Empire",
-  "source4icon": "pbs.org.png"
+  "source4icon": "pbs.org.png",
+  "article": [
+   {
+    "p": "Rome's story runs through three constitutions over about twelve centuries: a small kingdom, a conquering republic and a world empire. Britannica sums up the main difference between the last two this way. The Republic was a society where citizens elected their leaders, and the Empire was run by one man. The Republic was also in an almost constant state of war, while the Empire's first 200 years were relatively peaceful.[[1]]"
+   },
+   {
+    "h2": "The Kingdom"
+   },
+   {
+    "p": "According to legend, Rome was founded by the twin brothers Romulus and Remus on 21 April 753 BCE, and Romulus killed Remus in an argument over who would rule. There are other founding stories too. One makes Aeneas of Troy the ancestor of Romulus and Remus, as in Virgil's Aeneid.[[2]] Rome began as a small town on the Tiber that grew through trade, since the river was an easy route for merchants.[[2]] It was ruled by seven kings, from Romulus to Tarquin.[[2]] Greek culture, which came through Greek colonies in the south, gave the early Romans literacy, religion and the basics of architecture. The Etruscans to the north were a model for trade and city luxury. How much Rome owed them is debated, but they had a significant impact early on.[[2]] The Kingdom grew rapidly from a trading town to a prosperous city between the 8th and 6th centuries BCE. When the last king, Tarquin the Proud, was deposed in 509 BCE, his rival Lucius Junius Brutus reformed the government and set up the Republic.[[2]] Modern scholars see a more complicated story behind the legend, but the Romans' hatred of kings was real, and it shaped everything that followed."
+   },
+   {
+    "h2": "The Republic"
+   },
+   {
+    "p": "The Republic (509-27 BC) made Rome master of the Mediterranean. It was governed by annually elected consuls, the Senate and citizen assemblies. The wars with Carthage, known as the Punic Wars (264-146 BCE), strengthened Rome's power and brought wealth and prestige.[[2]] By 146 BC Rome stood dominant from Spain to Greece. But conquest broke the Republic. Wealth and slaves poured in, generals raised personal armies, and a century of civil strife followed, with reformers against the oligarchy, Marius against Sulla, and slave revolts against the legions."
+   },
+   {
+    "figure": {
+     "src": "theromankingdomrepublicandempire-cicero1889.jpg",
+     "alt": "Painting of Cicero speaking in the Roman Senate while senators in white togas listen and Catiline sits apart",
+     "cap": "Cicero denouncing Catiline in the Senate, 63 BC. Cesare Maccari, 1889. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "From Republic to Empire"
+   },
+   {
+    "p": "PBS describes how the senators fought among themselves until order gave way to anarchy. Julius Caesar, who had gained wealth and respect as governor of Gaul, saw that something had to change.[[4]] When he was charged, he did not return to Rome in humility. He crossed the Rubicon with his army in 49 BCE and entered Rome at its head.[[2]] Caesar was murdered by senators in 44 BC after a short rule.[[4]] His nephew and heir Augustus (Octavian) then defeated Antony and Cleopatra at Actium in 31 BCE, and in 27 BCE the Senate gave him extraordinary powers and the name Augustus, as the first Emperor of Rome.[[2]]"
+   },
+   {
+    "h2": "The Empire"
+   },
+   {
+    "p": "The Empire Augustus founded lasted five hundred years in the West, and as Byzantium about fifteen hundred in the East. Its first two centuries, the Pax Romana, brought the Mediterranean world a long peace.[[1]] Across Europe, North Africa and western Asia, tens of millions of people shared Roman roads, law and cities. Under Trajan the empire reached its greatest extent, some 5 million square kilometers."
+   },
+   {
+    "figure": {
+     "src": "theromankingdomrepublicandempire-legion.jpg",
+     "alt": "Engraving of Roman legionaries with shields and standards, copied from Trajan's Column",
+     "cap": "Roman legionaries with standards, copied from Trajan's Column. Marco Dente and Antonio Salamanca, c. 1550. The Metropolitan Museum of Art, CC0."
+    }
+   },
+   {
+    "h2": "Crisis and Fall"
+   },
+   {
+    "p": "The 3rd century brought civil wars, plagues and invasions. Diocletian reorganized the empire, and Constantine made it Christian and moved the capital to Constantinople. The Western Empire fell to Germanic kings in 476. The Eastern, Byzantine Empire lasted until 1453. Rome's legacy is the foundation of the West: its law, languages, roads and calendar, and the idea of a world ruled from one city."
+   }
+  ],
+  "description": "Rome: Kingdom, Republic and Empire. From Romulus and the seven kings to the conquering Republic, Augustus, the Pax Romana and the West's fall in 476.",
+  "keywords": [
+   "roman republic",
+   "roman empire",
+   "roman kingdom",
+   "romulus and remus",
+   "punic wars",
+   "julius caesar",
+   "augustus",
+   "pax romana",
+   "actium"
+  ]
  },
  {
   "filename": "thesarmatians",
@@ -273,7 +959,70 @@
   "source3label": "Livius: Sarmatians - Livius",
   "source3icon": "livius.org.png",
   "source4label": "Encyclopedia.com: Sarmatians",
-  "source4icon": "encyclopedia.com.png"
+  "source4icon": "encyclopedia.com.png",
+  "article": [
+   {
+    "p": "The Sarmatians were an Iranian people who moved from Central Asia to the Ural Mountains between the 6th and 4th centuries BCE and eventually settled in southern European Russia and the eastern Balkans. Like the Scythians, they were skilled horsemen and warriors.[[1]] They are the successors of the Scythians and ruled the Pontic steppe for centuries."
+   },
+   {
+    "h2": "From Sauromatae to Sarmatians"
+   },
+   {
+    "p": "The Greek historian Herodotus describes the Sauromatae as the descendants of Scythian fathers and Amazon mothers. The legend is not real history, but the nomadic tribe did exist, on the plains between the Black Sea and the Caspian, north of the Caucasus, with the River Don dividing them from the Scythians.[[3]] By the 5th century BCE the Sarmatians controlled the land between the Urals and the Don.[[1]] Over the centuries after Herodotus, they slowly moved west.[[3]]"
+   },
+   {
+    "h2": "Taking the Steppe"
+   },
+   {
+    "p": "In the 4th century BCE the Sarmatians crossed the Don and conquered the Scythians, and by the 2nd century they ruled almost all of southern Russia.[[1]] Livius says that by the mid-3rd century BCE they controlled large parts of Scythia, and that Greek sources call the conquered country a desert, which may be exaggerated but shows how violent the Sarmatians were.[[3]] They were strong enough to demand tribute from the Greek towns on the northern shore of the Black Sea. The Greeks still traded with them and sometimes allied with them against the Scythians.[[3]] The Scythians more or less disappear from history after these wars, and their land was now called Sarmatia.[[3]]"
+   },
+   {
+    "p": "Sarmatians appear as allies of Mithridates VI of Pontus, one of Rome's most dangerous enemies, in the early 1st century BCE. They kept the anti-Roman alliance going with his son Pharnaces, who was beaten by Julius Caesar at Zela in 47.[[3]]"
+   },
+   {
+    "h2": "A Federation of Tribes"
+   },
+   {
+    "p": "Tribes are loosely organized, and the Sarmatians were no exception. They assimilated other peoples as they moved west, and are best described as a federation of tribes. Strabo names four groups between the Dnepr and the Danube.[[3]] The great tribes of the confederation included the Aorsi, the Roxolani, the Iazyges and above all the Alans. The Iazyges settled on the Tisza plain in modern Hungary, and the Roxolani on the lower Danube."
+   },
+   {
+    "h2": "How They Lived"
+   },
+   {
+    "p": "Early Sarmatian society resembled the Scythians', since both were nomadic and from Central Asia. But the Sarmatians revered a god of fire and sacrificed horses to him. Their women took an active part in warfare, unlike the secluded Scythian women, and this may have inspired Greek stories about the Amazons.[[1]] An early matriarchal society gave way to male chieftains and finally monarchy, perhaps helped by cavalry advances like the metal stirrup and spur.[[1]]"
+   },
+   {
+    "h2": "Pressing on Rome"
+   },
+   {
+    "p": "The Sarmatians pushed into the Roman province of Lower Moesia (Bulgaria) during Nero's reign.[[1]] In their last centuries they invaded Dacia (Romania) and the lower Danube region, but were overwhelmed by the Goths during the 3rd century CE.[[1]] The Hunnic invasions of the 4th century finished what the Goths started. Many Sarmatians then rode west with the Goths and other Germanic peoples into the falling Roman Empire."
+   },
+   {
+    "figure": {
+     "src": "thesarmatians-trajancolumn.jpg",
+     "alt": "Stone relief of Sarmatian horsemen in scale armour on scaled horses",
+     "cap": "Sarmatian armoured cavalry on Trajan's Column. Relief of 113 AD, plate by Conrad Cichorius, 1896. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "What Survived"
+   },
+   {
+    "p": "The Sarmatians vanished as a people, absorbed by Goths, Huns, Slavs and the peoples of the Caucasus. One branch, the Alans, held out in the North Caucasus into the Middle Ages and gave rise to the Ossetians, who still speak a descendant of the Sarmatians' Iranian language."
+   }
+  ],
+  "description": "The Sarmatians: Iranian horse nomads who replaced the Scythians on the Pontic steppe, pressed on Rome's Danube frontier, and fell to the Goths and Huns.",
+  "keywords": [
+   "sarmatians",
+   "sarmatia",
+   "roxolani",
+   "iazyges",
+   "alans",
+   "scythians",
+   "steppe nomads",
+   "sauromatae",
+   "pontic steppe"
+  ]
  },
  {
   "filename": "thescythians",
@@ -296,7 +1045,68 @@
   "source3label": "Encyclopaedia Iranica: SCYTHIANS",
   "source3icon": "iranicaonline.org.png",
   "source4label": "British Museum: Introducing the Scythians",
-  "source4icon": "britishmuseum.org.png"
+  "source4icon": "britishmuseum.org.png",
+  "article": [
+   {
+    "p": "The Scythians were the first great nation of the steppe. They were a nomadic people of Iranian stock, known from as early as the 9th century BCE, who moved west from Central Asia to southern Russia and Ukraine in the 8th and 7th centuries BCE. They founded a rich and powerful empire centered on what is now Crimea.[[1]] Their culture flourished between the 7th and 3rd centuries BCE over a territory some 4,000 kilometers long, from Thrace in the west across the Central Asian steppe to the Altai Mountains in the east.[[2]]"
+   },
+   {
+    "h2": "Riders of the Steppe"
+   },
+   {
+    "p": "The Scythians were feared and admired for their skill in war and above all for horsemanship. They were among the first people to master riding, and their mobility astonished their neighbors.[[1]] The steppe suited herding more than farming, so they had few urban centers and lived as nomads, riding horses, tending herds and living in covered wagons.[[2]] Besides shooting arrows from horseback, they used battle axes, maces, lances, swords and shields, and wore scale armor and helmets for protection.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "thescythians-scythiamap.jpg",
+     "alt": "Map of Scythia as described by Herodotus, showing rivers and peoples north of the Black Sea",
+     "cap": "Scythia as Herodotus described it. Edward Bunbury, 1879. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Conquering an Empire"
+   },
+   {
+    "p": "Their move west brought the Scythians into the land of the Cimmerians. After a war of 30 years the Scythians destroyed the Cimmerians and set up an empire stretching from west Persia through Syria and Judaea to the borders of Egypt. The Medes drove them out of Anatolia, leaving them with lands from the Persian border north through the Kuban and into southern Russia.[[1]] Their power was enough to beat back an invasion by the Persian king Darius I about 513 BCE.[[1]] The Scythians did it by retreating into the steppe, drawing the Persians after them until hunger forced them to turn back. It was a lesson no empire forgot: you cannot conquer people who have no cities to take."
+   },
+   {
+    "h2": "Kurgans and Gold"
+   },
+   {
+    "p": "The Scythians produced a rich culture. A class of wealthy aristocrats left elaborate graves, such as the kurgans in the Valley of the Tsars near Arzhan in Tyva, full of richly worked gold and beads of turquoise, carnelian and amber.[[1]] The Royal Scyths, headed by a sovereign whose authority passed to his son, ruled the southern Russian and Crimean lands, where the richest and most numerous Scythian relics have been found.[[1]] Their animal-style gold, with stags, griffins and fighting scenes, is among the most spectacular art of the ancient world. For most of the history of the field, what we knew about the Scythians came from Herodotus, who visited their territory. Excavations of kurgans in places such as Tyva and Kazakhstan have since added a lot.[[1]] The royal burials with sacrificed horses and the warrior women who may lie behind the Amazon legends come from Greek writers and from these graves."
+   },
+   {
+    "figure": {
+     "src": "thescythians-chertomlykamphora.jpg",
+     "alt": "Colour drawing of a gold-coloured Scythian vase from two sides, with bird and plant relief and a band of small animals",
+     "cap": "A silver and gold Scythian vase from the Chertomlyk kurgan on the Dnieper, 4th century BC. V. A. Prokhorov, 1881. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Where They Came From"
+   },
+   {
+    "p": "Their origin is debated. Herodotus says they came from Asia by the steppe corridor, and most modern scholars agree, while Diodorus Siculus claimed they first moved north from the Araxes in Armenia. Finds at Tuva that date Scythian settlement to the late 9th century BCE suggest early origins in the east.[[2]] Scholars generally identify four main groups: Pontic Scythians around the Black Sea, Sarmatians, Massagetae and Sakas, with a common identity in warrior nomadism, government, art and dress.[[2]]"
+   },
+   {
+    "h2": "The End"
+   },
+   {
+    "p": "The Scythian empire survived for centuries before falling to the Sarmatians between the 4th century BCE and the 2nd century CE.[[1]] The remnants dwindled into small kingdoms in Crimea and on the lower Danube. But their way of war, mounted archery on open grassland, outlived them for two thousand years. Every steppe horde that followed, down to the Mongols, rode in the Scythians' path."
+   }
+  ],
+  "description": "The Scythians (9th-3rd century BC): Iranian horse nomads of the Pontic steppe who faced Darius I, left gold kurgans, and fell to the Sarmatians.",
+  "keywords": [
+   "scythians",
+   "scythian gold",
+   "kurgans",
+   "pontic steppe",
+   "herodotus scythians",
+   "darius scythian campaign",
+   "cimmerians",
+   "horse nomads",
+   "arzhan"
+  ]
  },
  {
   "filename": "thethracians",
@@ -319,7 +1129,64 @@
   "source3label": "Livius: Thracians - Livius",
   "source3icon": "livius.org.png",
   "source4label": "National Geographic: This 2,400-year-old royal tomb was found by accident during WWII",
-  "source4icon": "nationalgeographic.com.png"
+  "source4icon": "nationalgeographic.com.png",
+  "article": [
+   {
+    "p": "The Thracians were an ancient Indo-European people of the southeastern Balkans, in lands that now belong to Bulgaria, Greece and Turkey. Britannica describes them as known for advanced metalworking and horsemanship, and says their culture influenced the Greeks, contributing the Dionysian and Orphean cults.[[1]] They were famed as fierce warriors and horsemen, but were never united enough to found a lasting empire."
+   },
+   {
+    "h2": "A People Without Writing"
+   },
+   {
+    "p": "The Thracians were among the oldest inhabitants of eastern and southeastern Europe, living there from the late second and the first millennium BCE until the Roman Empire conquered them gradually in the 1st and 2nd centuries CE.[[2]] They never developed their own literacy and left no written history. Most of what we know comes from Greek and Roman sources, many of questionable accuracy, and from archaeology.[[2]] Their language is believed to be Indo-European and is known from inscriptions and names.[[1]] Only four Thracian inscriptions are known to survive."
+   },
+   {
+    "h2": "Tribes and Unity"
+   },
+   {
+    "p": "Thracian society was tribal. Unity usually came only under outside pressure, such as the Persian invasions, which led to the Odrysian kingdom.[[1]] King Teres I founded the kingdom in the early 5th century BC, in the gap left by Persia's failed invasion of Greece. Under Teres and his son Sitalces it became one of the most powerful states of its day and was allied with Athens in the Peloponnesian War. After 400 BC it weakened, and around 340 BC Philip of Macedon absorbed it."
+   },
+   {
+    "figure": {
+     "src": "thethracians-thracemap1590.jpg",
+     "alt": "Hand-coloured map of Thrace with mountains, rivers and place names",
+     "cap": "Map of Thrace. Abraham Ortelius, 1590. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Horses, Tombs and Gold"
+   },
+   {
+    "p": "Thracian horsemen were famous from Homer onward, and the Iliad gives them King Rhesus and his snow-white horses. Thracian nobles were buried with their horses and chariots, to serve them in the afterlife. Thracians held strong beliefs about the afterlife, and the insides of their tombs were arranged as a link between this life and the next, with everything the dead person would need.[[2]] The dead were buried or cremated in structures that ranged from simple pits to sarcophagi and monumental chamber tombs under mounds.[[2]]"
+   },
+   {
+    "p": "Typical features of Thracian art include brightly colored wall paintings in tombs, widespread use of metal vessels, finely made jewelry in precious metals, and a special taste for Greek black-figure pottery.[[2]] The art was a mix of local ideas and foreign influence, as Thrace sat at a crossroads between Europe and Asia.[[2]] Goldwork found in Bulgarian soil shows a rich aristocratic culture that traded with both Greece and Persia."
+   },
+   {
+    "h2": "Under Rome"
+   },
+   {
+    "p": "Rome took Thrace slowly. From the mid-2nd century BC the region came under Roman power, and in AD 45-46 the last client kingdom became the Roman province of Thracia. The Thracians were absorbed or displaced by Greek, Persian and Roman influence.[[1]] Britannica notes remnants of their culture in traditions like horse worship and the Bulgarian kuker custom.[[1]]"
+   },
+   {
+    "h2": "Legacy"
+   },
+   {
+    "p": "The Thracians Romanized and disappeared as a distinct people, but they had already given the ancient world two of its most famous rebels and heroes, and the Bulgarians, Greeks and Turks of today live on top of their tombs."
+   }
+  ],
+  "description": "The Thracians: horsemen, metalworkers and tomb-builders of the southeastern Balkans, who formed the Odrysian kingdom before Macedon and Rome absorbed them.",
+  "keywords": [
+   "thracians",
+   "thrace",
+   "odrysian kingdom",
+   "teres",
+   "sitalces",
+   "thracian gold",
+   "thracian tombs",
+   "orpheus",
+   "thracian horsemen"
+  ]
  },
  {
   "filename": "theminoancivilization",
@@ -339,7 +1206,71 @@
   "source2icon": "worldhistory.org.png",
   "source3": "https://www.worldhistory.org/Minoan_Art/",
   "source3label": "World History Encyclopedia: Minoan Art",
-  "source3icon": "worldhistory.org.png"
+  "source3icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "The Minoan civilization was the Bronze Age civilization of Crete. Britannica dates it from about 3000 to about 1100 BCE. Crete sat at a maritime crossroads between Greece, Anatolia and Egypt, and became the first center of high civilization in the Aegean, beginning at the end of the 3rd millennium BCE.[[1]]"
+   },
+   {
+    "h2": "Finding the Minoans"
+   },
+   {
+    "p": "The name comes from Minos, either a dynastic title or the name of a particular ruler of Crete in Greek legend. It was given by the British archaeologist Arthur Evans, who dug at Knossos in 1900 and found the ruins of a Bronze Age city.[[1]] Evans had first been alerted to an ancient civilization on Crete by carved seal stones that Cretans wore as charms.[[2]] He excavated at Knossos from 1900 to 1905 and found remains that fit the ancient stories of a sophisticated Cretan culture and a possible site of the labyrinth and palace of King Minos.[[2]] Other major centers were Phaistos, Malia and Zakros.[[1]] Because the main script, Linear A, has not been fully deciphered, our knowledge comes mostly from archaeology.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "theminoancivilization-cretemap1818.jpg",
+     "alt": "Engraved map of ancient Crete with Latin place names",
+     "cap": "Map of ancient Crete. Christian Gottlieb Reichard, 1818. Wikimedia Commons, CC0."
+    }
+   },
+   {
+    "h2": "Phases of Minoan History"
+   },
+   {
+    "p": "Evans divided the Cretan Bronze Age into three phases based on pottery: Early Minoan (3000-2100 BCE), Middle Minoan (2100-1600 BCE) and Late Minoan (1600-1100 BCE). Later scholars refined this with carbon dating and tree-ring calibration, and Platon's scheme, based on the palaces, splits it into Prepalatial, Protopalatial, Neopalatial and Postpalatial periods.[[2]] Modern archaeology has challenged both schemes, preferring a more complex picture with conflicts and inequalities between settlements.[[2]] The first great palaces appeared around 1900 BCE, and palace society peaked between about 1700 and 1450 BCE."
+   },
+   {
+    "h2": "Palaces and Art"
+   },
+   {
+    "p": "Minoan Crete was remarkable for its great cities and palace complexes, which worked as political and economic centers.[[1]] The WHE page lists labyrinth-like palaces, vivid frescoes of bull-leaping and processions, fine gold jewelry, elegant stone vases and pottery with marine designs as particular features.[[2]] The rebuilt palaces were large multi-storey complexes with storage magazines, workshops, ceremonial courts and good drainage. Their scribes recorded harvests, herds and craft production."
+   },
+   {
+    "figure": {
+     "src": "theminoancivilization-putzgercreta.jpg",
+     "alt": "Historical atlas map of Crete with ancient sites marked",
+     "cap": "Crete and its ancient sites. Putzger Historischer Schul-Atlas, 1901. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "p": "Minoan religion centered on a goddess or goddesses linked to nature and animals, worshipped at peak sanctuaries, sacred caves and palace shrines. The double axe and the bull were central symbols. Minoan towns had no heavy fortifications, and art stresses ceremony, sport and seafaring over war, so the society seems to have been comparatively peaceful. Minoan traders worked across the eastern Mediterranean, exchanging pottery, textiles and metals with Egypt, Syria, Cyprus and the Greek mainland."
+   },
+   {
+    "h2": "Decline"
+   },
+   {
+    "p": "Britannica says Minoan civilization began to decline by the middle of the 15th century BCE through a mix of natural disasters, such as the eruption of Thera, internal disruptions and growing Mycenaean influence from the mainland.[[1]] Around 1450 BCE most palaces and towns were destroyed, a catastrophe scholars still debate. The Thera eruption may have weakened the palaces but did not end the civilization on its own. After 1450 the Greek-speaking Mycenaeans took over Knossos and much of the island and kept palace records in Linear B, an early form of Greek. Knossos finally collapsed around 1200 to 1100 BCE in the wider Bronze Age crisis."
+   },
+   {
+    "h2": "Legacy"
+   },
+   {
+    "p": "The Minoans made a significant contribution to the development of Western civilization.[[2]] Minoan craftsmanship, religion and seafaring strongly shaped later Greek culture."
+   }
+  ],
+  "description": "The Minoan Civilization (c. 3000-1100 BC): Crete's Bronze Age palaces at Knossos, Linear A, bull-leaping frescoes and the decline after Thera.",
+  "keywords": [
+   "minoan civilization",
+   "minoans",
+   "knossos",
+   "crete bronze age",
+   "arthur evans",
+   "linear a",
+   "bull-leaping fresco",
+   "thera eruption",
+   "phaistos"
+  ]
  },
  {
   "filename": "thegreekdarkages",
@@ -359,7 +1290,68 @@
   "source2icon": "worldhistory.org.png",
   "source3": "https://www.britannica.com/place/ancient-Greece",
   "source3label": "Britannica: Ancient Greek civilization",
-  "source3icon": "britannica.com.png"
+  "source3icon": "britannica.com.png",
+  "article": [
+   {
+    "p": "The Greek Dark Age (c. 1200 to c. 800 BCE) is the modern name for the period after the Bronze Age Collapse, when Mycenaean civilization fell and the Linear B writing system was lost. It is called \"dark\" because no contemporary written accounts survive.[[1]]"
+   },
+   {
+    "h2": "The Collapse"
+   },
+   {
+    "p": "The Mycenaean civilization (c. 1700-1100 BCE) and the earlier Minoans raised large palaces in urban centers such as Tiryns, Pylos, Mycenae and Knossos, which regulated trade and supported scribes. When the Mycenaean world collapsed, the literate upper class vanished along with the system it ran.[[1]] Scarre and Fagan, quoted by WHE, describe current theories not as a wholesale replacement of the Greek population but as a \"decapitation\" of Mycenaean society, leaving villagers and farmers with oral traditions and a village economy.[[1]]"
+   },
+   {
+    "h2": "How Dark Was It?"
+   },
+   {
+    "p": "The Dark Age is marked by political fragmentation, collapsed trade networks, economic decline, loss of material culture, population decline, and decline in art, wealth and writing. The writing system vanished completely.[[1]] Since the 19th century, scholars blamed a \"Dorian Invasion\", but that view has been rejected and the Dorians are now thought to be more of a migration.[[1]] The period is no longer thought to be as dark as once believed, since Greek culture and commerce continued at a lower level. Unlike the Hittites, the Greeks survived the collapse and came out of the dark age into the Archaic Period and an alphabetic script, and the rise of the city-states. It is now seen as a fallow period before a rich harvest.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "thegreekdarkages-droysen.jpg",
+     "alt": "Colour map of Greece and the Aegean Sea with islands and Crete inset",
+     "cap": "Greece and the Aegean. Gustav Droysen, Allgemeiner historischer Handatlas, 1886. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "p": "Life slowly recovered. Iron replaced bronze for tools and weapons, and painted pottery in the Protogeometric and then Geometric styles shows growing skill and contact between regions. By the 9th century BCE some communities, Athens and the Euboean towns above all, were wealthy enough again to trade with Cyprus and the Levant, as finds from the cemetery at Lefkandi show."
+   },
+   {
+    "h2": "The Colonies"
+   },
+   {
+    "p": "From around 800 BCE, Greek city-states, most of them seafaring powers, began to look beyond Greece for land and resources and founded colonies across the Mediterranean.[[2]] Trade usually came first, and cities followed, once local peoples were subdued or included.[[2]] Trade centers and free markets (emporia) were forerunners of colonies proper, and from the mid-8th to mid-6th century BCE the poleis began expanding with more deliberate, longer-term aims.[[2]] The process was probably more gradual and less organized than ancient sources suggest.[[2]] The first colony in the Adriatic was Corcyra (Corfu), founded by Corinth in 733 BCE by the traditional date.[[2]] Euboeans settled Pithekoussai and Cumae, Corinthians founded Syracuse, Megarians planted towns on the Bosporus, and Miletus and Phocaea sent settlers to the Black Sea and the far west."
+   },
+   {
+    "figure": {
+     "src": "thegreekdarkages-delphi1913.jpg",
+     "alt": "Black and white photograph of the rocky slope at Delphi with terraces and two figures with a donkey in the foreground",
+     "cap": "The slopes of Delphi, whose oracle guided many Greek colonists. Photograph, 1913. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "p": "Overall, the Greeks founded some 500 colonies involving up to 60,000 citizen colonists, and by 500 BCE these territories held 40% of all Greeks in the Hellenic world.[[2]] Most became fully independent city-states, not possessions, though they kept cult and kinship ties with their mother cities.[[2]] Greek goods, ideas and the alphabet, adapted from the Phoenician script, spread through them to Spain, France, Italy, the Adriatic, the Black Sea and North Africa.[[2]]"
+   },
+   {
+    "h2": "Birth of the Polis World"
+   },
+   {
+    "p": "The recovery of the 8th century BCE created the classical polis. Population grew, villages merged into city-states, and shared sanctuaries such as Olympia and Delphi linked scattered communities through festivals, games and oracles. The same era gave the Homeric epics and the hoplite style of fighting that underpinned citizen armies. Colonization and trade enriched new classes who challenged the old aristocracies, setting up the lawgivers and tyrants of the Archaic age."
+   }
+  ],
+  "description": "The Greek Dark Ages (c. 1200-800 BC) and Archaic colonization: the Mycenaean collapse, a poorer Greece, and colonies that spread Greek culture.",
+  "keywords": [
+   "greek dark age",
+   "bronze age collapse",
+   "greek colonization",
+   "magna graecia",
+   "lefkandi",
+   "dorian invasion",
+   "archaic greece",
+   "greek colonies",
+   "polis origins"
+  ]
  },
  {
   "filename": "theathenianempire",
@@ -379,7 +1371,68 @@
   "source2icon": "britannica.com.png",
   "source3": "https://www.worldhistory.org/Peloponnesian_War/",
   "source3label": "World History Encyclopedia: Peloponnesian War",
-  "source3icon": "worldhistory.org.png"
+  "source3icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "The Athenian Empire (478-404 BCE) grew out of the Delian League, a confederacy of Greek states led by Athens. It was founded in 478 BCE during the Greco-Persian wars to protect against Persia, and all Greeks were invited to join. Sparta hesitated to commit overseas.[[1]]"
+   },
+   {
+    "h2": "From League to Empire"
+   },
+   {
+    "p": "The league's treasury was first kept in the temple of Apollo on Delos, where representatives of the member states met every year with equal votes. The choice of Delos, with its link to Ionian Apollo, was mainly religious. Oaths and ceremonies sealed the act of liberation.[[1]] Original members included most of the Aegean islands (except Aegina, Melos and Thera), most cities of Chalcidice, the shores of the Hellespont and Bosporus, some of Aeolia, most of Ionia, and some eastern Dorian and Carian cities.[[1]] Athens supplied the chief commanders and decided which states provided ships and which provided money.[[1]] Allies increasingly paid annual silver, called phoros, instead of ships. Early campaigns under Cimon drove the Persians out of the Aegean and won a big victory at the Eurymedon River around 466 BCE, but Athens soon used league power against members who tried to leave."
+   },
+   {
+    "figure": {
+     "src": "theathenianempire-acropolis1804.jpg",
+     "alt": "Painting of the Parthenon and a ruined colonnade on the Acropolis under a blue sky, with a few figures among fallen stones",
+     "cap": "The Parthenon, the great building of Athens at the height of its empire, as it stood in 1804. Lancelot Turpin de Crisse, 1804. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "p": "The change became clear in 454 BCE, when the treasury moved from Delos to Athens. That marked the shift to an Athenian empire.[[1]] Britannica notes that the Delian League was in fact an empire including most of the island and coastal states around the northern and eastern Aegean.[[2]] Under Pericles, Athens spent the tribute on its fleet, on pay for jurors and rowers, and on the building program of the Acropolis, including the Parthenon. It installed garrisons and democratic governments, took land for Athenian settlers, and required major legal cases from allies to be heard in Athenian courts. Control of the sea also meant control of the Black Sea grain routes that Athens' large population needed."
+   },
+   {
+    "h2": "Road to War"
+   },
+   {
+    "p": "In the 5th century BCE Sparta and Athens were the two major Greek powers, and their spheres of influence were bound to overlap. Sparta was alarmed by Athens' growing fleet, built on tribute from its allies, and by its plan to rebuild the Long Walls protecting Piraeus.[[3]] A first, less intense conflict (c. 460-446 BCE) was fought mostly between Athens and Corinth, and ended with the Thirty Years' Peace, though in practice hostilities never fully stopped.[[3]] A flashpoint came at Poteidaia in 432 BCE, and the Megarian Decrees imposed a trade embargo on Megara. Athens, urged on by Pericles, refused to repeal them.[[3]]"
+   },
+   {
+    "figure": {
+     "src": "theathenianempire-klenze1846.jpg",
+     "alt": "Painting of the Acropolis at dusk with the Parthenon and a tall statue above the city",
+     "cap": "The Acropolis of Athens in an imagined view of its ancient state. Leo von Klenze, 1846. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "The Peloponnesian War"
+   },
+   {
+    "p": "The war of 431 to 404 BCE was fought between the two leading city-states in Greece. Each led an alliance that between them covered almost every Greek city-state: Athens headed the Delian League and Sparta the Peloponnesian League.[[2]] Athens had the stronger navy and Sparta the stronger army, and Athens was better prepared financially thanks to the war chest built from imperial tribute.[[2]] Thucydides, whose account is regarded as among the finest works of history, called it the most momentous war up to that time.[[2]]"
+   },
+   {
+    "p": "Pericles' plan avoided land battles with Sparta's hoplites and relied on the Long Walls and the fleet. But a plague in 430 BCE killed a large share of the crowded city, Pericles included. The Peace of Nicias (421 BCE) gave only a pause. In 415 BCE Athens launched a huge expedition against Syracuse in Sicily, which ended in 413 BCE with the loss of the entire armada."
+   },
+   {
+    "h2": "Defeat"
+   },
+   {
+    "p": "Persian money rebuilt Sparta's fleet. Sparta, with Persian financial help, won the war by destroying the Athenian fleet at Aegospotami in 405 BCE.[[3]] Athens was starved into surrender in 404. The league collapsed after the defeat and was officially dissolved in 404 BCE.[[1]] The Long Walls were pulled down and a Spartan-backed oligarchy, the Thirty Tyrants, briefly ruled. Democracy returned within a year, and Athens later rebuilt much of its naval power in the Second Athenian League of 377 BCE, but never again dominated Greece. The war weakened all the city-states and opened the way to Spartan, then Theban, and finally Macedonian leadership."
+   }
+  ],
+  "description": "The Athenian Empire and the Peloponnesian War (478-404 BC): how the Delian League became an empire, and how war with Sparta ended it.",
+  "keywords": [
+   "athenian empire",
+   "delian league",
+   "peloponnesian war",
+   "pericles",
+   "sicilian expedition",
+   "aegospotami",
+   "sparta vs athens",
+   "thirty tyrants",
+   "thucydides"
+  ]
  },
  {
   "filename": "thekingdomofmacedon",
@@ -399,7 +1452,68 @@
   "source2icon": "britannica.com.png",
   "source3": "https://www.worldhistory.org/Wars_of_the_Diadochi/",
   "source3label": "World History Encyclopedia: Wars of the Diadochi",
-  "source3icon": "worldhistory.org.png"
+  "source3icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "The Kingdom of Macedon lay in the northeastern corner of the Greek peninsula, on the plain at the head of the Gulf of Thermai. Around 700 BCE the Macedonians moved east from their home on the Haliacmon River.[[1]] Long a frontier kingdom of herders and warriors, it was ruled by the Argead dynasty."
+   },
+   {
+    "h2": "Becoming a Greek Power"
+   },
+   {
+    "p": "Amyntas III (reigned c. 393-370/369 BCE) unified the Macedonian uplands and plains. His son Philip II (reigned 359-336 BCE) raised Macedon to prominence in Greece through military and diplomatic skill.[[1]] Philip was the 18th king of Macedonia. He restored internal peace, united the princes, nobles and gentry into one Macedonian people, and built the finest army the world had seen at that time.[[1]] He gained domination over Greece by 339 BCE.[[1]] His army was built around the sarissa phalanx and companion cavalry, and he took the gold-rich Mount Pangaeum. After beating Athens and Thebes at Chaeronea in 338 BCE he organized the League of Corinth, a Greek alliance under Macedonian leadership, and prepared to invade Persia."
+   },
+   {
+    "figure": {
+     "src": "thekingdomofmacedon-alexandermosaic.jpg",
+     "alt": "Ancient mosaic detail of Alexander the Great in armour on a rearing horse",
+     "cap": "Alexander the Great, son of Philip II of Macedon, at the Battle of Issus, detail of a Roman mosaic copying a Greek painting. c. 100 BC. National Archaeological Museum, Naples, via Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Alexander"
+   },
+   {
+    "p": "Philip's son Alexander the Great (reigned 336-323 BCE) overthrew the Persian Empire and extended Macedonian rule to the Nile and the Indus, opening the Hellenistic Age.[[1]] Philip was assassinated in 336, and Alexander, then twenty, took over the project. In 334 BCE he left Macedonia and Greece under the capable Antipater and crossed the Hellespont.[[3]]"
+   },
+   {
+    "figure": {
+     "src": "thekingdomofmacedon-issus1602.jpg",
+     "alt": "Painting of a vast battle on a plain at the foot of mountains, with banners and tents and thousands of tiny horsemen",
+     "cap": "Alexander the Great's victory over Persia at Issus, as imagined by a Flemish painter. Jan Brueghel the Elder, 1602. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "The Wars of the Diadochi"
+   },
+   {
+    "p": "Alexander died in Babylon on June 10, 323 BCE. The empire he had built had no clear heir, and his commanders fought over it. These were the Wars of Succession, or of the Diadochi, and they brought more than three decades of intense rivalry.[[3]] Athens and Aetolia rebelled at the news of his death in the Lamian War (323-322 BCE), which ended after Antipater and Craterus beat the Athenians at Crannon.[[3]] In the end three dynasties emerged and held power until the Romans came.[[3]] The Hellenistic age is dated from Alexander's death in 323 BCE to Rome's conquest of Egypt in 30 BCE.[[2]] After the battle of Ipsus in 301 BCE, the three kingdoms were the Antigonids in Macedon and Greece, the Ptolemies in Egypt and the Seleucids in Asia. Greek became the language of government and culture from the Nile to Central Asia, and Alexandria, Antioch and Pergamon became centers of learning and trade."
+   },
+   {
+    "h2": "The Antigonids"
+   },
+   {
+    "p": "Antigonus II Gonatas secured the throne in 276 BCE and gave Macedon a stable dynasty, founding the Antigonid line.[[1]] The Antigonid kings ruled through alliances and garrisons in Greece while fending off Celtic invasions and Illyrian raiders."
+   },
+   {
+    "h2": "Rome Ends the Kingdom"
+   },
+   {
+    "p": "The conflict with expanding Rome proved fatal. Philip V was defeated at Cynoscephalae in 197 BCE, and his son Perseus lost the kingdom at Pydna in 168 BCE. Under Roman control Macedonia was divided into four independent republics in 168-146 BCE, and in 146 BCE it became a Roman province.[[1]] The Macedonian legacy lived on in the Hellenistic kingdoms, whose Greek-speaking courts shaped the eastern Mediterranean for centuries."
+   }
+  ],
+  "description": "The Kingdom of Macedon (c. 700-168 BC): Philip II, Alexander's conquests, the Diadochi and the Antigonid kings until Rome ended the monarchy.",
+  "keywords": [
+   "kingdom of macedon",
+   "philip ii of macedon",
+   "alexander the great",
+   "diadochi",
+   "antigonid dynasty",
+   "battle of chaeronea",
+   "battle of pydna",
+   "antigonus gonatas",
+   "wars of the successors"
+  ]
  },
  {
   "filename": "theromanconquestofgreece",
@@ -422,7 +1536,54 @@
   "source3icon": "britannica.com.png",
   "source4": "https://www.worldhistory.org/Titus_Quinctius_Flamininus/",
   "source4label": "World History Encyclopedia: Titus Quinctius Flamininus",
-  "source4icon": "worldhistory.org.png"
+  "source4icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "Rome's entanglement with the Greek world (280-31 BCE) began in Italy itself, where Greek colonies of Magna Graecia had flourished for centuries. When Rome pressured the city of Tarentum, its people called in King Pyrrhus of Epirus, who beat Roman armies at Heraclea (280 BCE) and Asculum (279 BCE) at such cost that his victories became proverbial. Pyrrhus withdrew in 275 BCE, and by 272 BCE Tarentum had fallen, giving Rome the Greek south of Italy. The Punic Wars then made Rome master of Sicily, its first province, and Syracuse was captured in 212 BCE despite the defenses devised by Archimedes."
+   },
+   {
+    "h2": "Across the Adriatic"
+   },
+   {
+    "p": "Rome next turned east, where the Antigonid kings of Macedon and the leagues of Greece struggled for advantage. Philip V of Macedon had allied with Hannibal, and Rome answered with the Second Macedonian War. When Pergamon and Rhodes asked Rome for help against Philip's attacks, Rome sent an ultimatum, which Philip ignored.[[4]] In 198 BCE Titus Quinctius Flamininus became consul at the age of 30, skipping the usual ladder of offices, which earned him enemies at home.[[4]] He wanted a war and wanted to win it.[[4]] His strategy was to convince the Greek cities to stop supporting Philip.[[4]] At Cynoscephalae in 197 BCE the Roman legion broke the Macedonian phalanx. Flamininus declared the \"freedom of the Greeks\" at the Isthmian Games of 196 BCE, and in 189 BCE Rome beat the Seleucid king Antiochus III at Magnesia and forced him out of Asia Minor. Rome's role as protector hardened into domination as Greek states kept appealing to it in their quarrels."
+   },
+   {
+    "h2": "The Achaean League"
+   },
+   {
+    "p": "The Achaean League was a federation of Greek city-states in the northern and central Peloponnese in the 3rd and 2nd centuries BCE. Its early success brought it into conflict with Sparta, Macedon and then Rome, and defeat by Rome in 146 BCE ended the confederacy dramatically.[[2]] It was formed around 281 BCE by twelve cities of Achaea, and Sicyon joined in 251 BCE. Membership later grew to cover the whole Peloponnese.[[2]] Members kept their independence and had to supply warriors to the common army, and the league also offered a common judicial process and common currency.[[2]]"
+   },
+   {
+    "h2": "The End of Macedon and of Greek Freedom"
+   },
+   {
+    "p": "War resumed in 171 BCE against Philip's son Perseus, whose defeat at Pydna in 168 BCE ended the monarchy. Macedonia was divided into four republics in 168-146 BCE and became a Roman province in 146 BCE.[[3]] Rome deported a thousand leading Achaeans, including the historian Polybius. When the Achaean League fought Sparta and defied Roman orders, a Roman army under Lucius Mummius crushed it and destroyed Corinth in 146 BCE, the same year Carthage fell. Greece was placed under the oversight of the governor of Macedonia. The kingdom of Pergamon was willed to Rome in 133 BCE and became the province of Asia, and by the 1st century BCE the whole Aegean paid Roman taxes."
+   },
+   {
+    "h2": "Greece in the Roman Civil Wars"
+   },
+   {
+    "p": "Greece also suffered as a battlefield. Sulla sacked Athens in 86 BCE after it sided with Mithridates VI of Pontus. The battles of Pharsalus (48 BCE), Philippi (42 BCE) and Actium (31 BCE) were fought in or off Greece and decided the fate of the Republic."
+   },
+   {
+    "h2": "Captive Greece"
+   },
+   {
+    "p": "Conquest went the other way in culture. Greek language, literature, philosophy, art and education captivated the Roman elite, who studied in Athens and kept Greek teachers and doctors in their households. The poet Horace said that captive Greece captured her savage conqueror. Under the Empire, Greece became the peaceful province of Achaea, and its cities were honored as the sources of classical culture."
+   }
+  ],
+  "description": "Rome and the Greek World (280-31 BC): from Pyrrhus and Magna Graecia to Pydna, the fall of Corinth in 146 BC, and Greece's cultural conquest of Rome.",
+  "keywords": [
+   "roman conquest of greece",
+   "achaean league",
+   "flamininus",
+   "battle of cynoscephalae",
+   "battle of pydna",
+   "sack of corinth 146 bc",
+   "pyrrhus",
+   "magna graecia",
+   "mummius"
+  ]
  },
  {
   "filename": "theillyrians",
@@ -439,7 +1600,68 @@
   "source1icon": "britannica.com.png",
   "source2": "https://www.worldhistory.org/article/1522/illyria---exploring-ancient-albania/",
   "source2label": "World History Encyclopedia: Illyria - Exploring Ancient Albania",
-  "source2icon": "worldhistory.org.png"
+  "source2icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "Illyria was a region in the northwestern Balkans inhabited from about the 10th century BCE by the Illyrians, an Indo-European people. At the height of their power their frontiers ran from the Danube south to the Adriatic and east to the Sar Mountains.[[1]]"
+   },
+   {
+    "h2": "Many Tribes, No Nation"
+   },
+   {
+    "p": "The Illyrians were not one group but a collection of tribes in the western Balkans. Ancient writers used the name loosely for tribes like the Ardiaei, Dardani, Taulantii, Liburni, Dalmatae and Pannonii. Illyrian society was organized in tribal groups, each with a council of elders and a leader, and they were known as daring and brave in war.[[1]] They lived in hilltop settlements, raised livestock, mined silver and iron, and were famed as warriors and sailors."
+   },
+   {
+    "h2": "Greeks on the Coast"
+   },
+   {
+    "p": "Durres, on the eastern Adriatic coast, was the first Greek settlement in Illyria. It was founded at the end of the 7th century BCE by people from Corinth and Corcyra, and as the polis of Epidamnos it flourished from the 4th to the 2nd centuries BCE and became a very important port.[[2]] It also played a part in the origins of the Peloponnesian War in the 430s BCE, and later saw fighting in the civil war between Caesar and Pompey.[[2]] Through such coastal towns, including Apollonia, Greek goods, coins and ideas entered the interior. The sites of ancient Albania, Illyria and Epirus show how the area was a point of contact between Illyrian, Greek and Roman civilizations.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "theillyrians-dalmatia.jpg",
+     "alt": "Black and white map of Illyricum and Thrace in antiquity",
+     "cap": "Illyricum and Thrace in antiquity. Heinrich Kiepert, 19th century. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Kingdoms and Raiders"
+   },
+   {
+    "p": "From the 5th century BCE some tribes formed short-lived kingdoms. Bardylis of the Dardani beat the Macedonians and Molossians around 393 BCE before Philip II crushed the Illyrians in 358 BCE. In the 3rd century BCE King Agron of the Ardiaei built the strongest Illyrian state, with a fleet of light, fast galleys called lembi that raided and traded across the Adriatic. His widow Queen Teuta kept up attacks on Italian shipping, which brought her into direct collision with Rome."
+   },
+   {
+    "h2": "Rome Steps In"
+   },
+   {
+    "p": "Rome's First Illyrian War (229-228 BCE) broke Teuta's power, and the Second (219 BCE) drove out her successor Demetrius of Pharos, giving Rome a protectorate over the coast. The kingdom revived under Genthius, who allied with Macedon in the Third Macedonian War. In 168 BCE a Roman praetor captured him at Scodra, and Rome split the kingdom into three client republics. After repeated rebellions, hard campaigns in 35-33 BCE and the Great Illyrian Revolt of 6-9 CE, the whole region became the Roman provinces of Dalmatia and Pannonia. Britannica notes the Roman province of Illyricum stretched from the Drin in the south to Istria in the north and the Sava in the east.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "theillyrians-illyricummap1886.jpg",
+     "alt": "Colour map of the lower Danube lands in Roman times with Illyricum, Dacia, Moesia and Macedonia marked",
+     "cap": "The Roman provinces of the Balkans and lower Danube. Gustav Droysen, 1886. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Illyrians in the Roman World"
+   },
+   {
+    "p": "Under Rome the Illyrians were heavily Romanized. Soldiers recruited in the Balkans rose to command armies, and several late Roman emperors were of Illyrian origin, including Claudius II Gothicus, Aurelian, Diocletian and Constantine the Great.[[1]] Diocletian retired to a vast palace at Split. Latin displaced native speech along the coast and in the towns, while older languages lasted longer in the mountains. Linguists have long linked the Illyrians to the later Albanians, though the exact relationship is debated. Hillforts, tumulus graves, silver coinage and distinctive helmets still mark the archaeology of the western Balkans."
+   }
+  ],
+  "description": "The Illyrians (c. 1000-168 BC): the tribes and kingdoms of the western Balkans, their queen Teuta, the wars with Rome, and the Illyrian emperors.",
+  "keywords": [
+   "illyrians",
+   "illyria",
+   "queen teuta",
+   "illyrian wars",
+   "bardylis",
+   "agron",
+   "dalmatae",
+   "epidamnus durres",
+   "illyricum"
+  ]
  },
  {
   "filename": "thelusitanianwars",
@@ -456,7 +1678,68 @@
   "source1icon": "britannica.com.png",
   "source2": "https://www.worldhistory.org/Viriathus/",
   "source2label": "World History Encyclopedia: Viriathus",
-  "source2icon": "worldhistory.org.png"
+  "source2icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "The Lusitanian Wars (155-139 BCE) were a series of hard campaigns between the Roman Republic and the Lusitani, a group of tribes living west of the Tagus, in what is now Portugal. The Lusitani were one of the large Celt-Iberian tribal groups of Hispania, and their lands roughly match today's Portugal.[[2]]"
+   },
+   {
+    "h2": "Rome in Iberia"
+   },
+   {
+    "p": "Rome had been in Iberia since the Second Punic War, and its governors squeezed the mountain peoples with raids, tribute demands and land seizures. In 206 BCE, after Rome took over the Carthaginian lands in southern Spain, the native Iberians rose in revolt, and the conflicts eventually spread to the free Celt-Iberian tribes of central Spain.[[2]] The Lusitani began fighting the Romans in 194 BCE, raiding Hispania Ulterior. Fighting stopped in 179 BCE, largely because of the respect they gained for the Roman governor Tiberius Sempronius Gracchus the Elder.[[2]] His successors were greedy men who oppressed the neighboring tribes, and when Lusitani complaints to the Senate got nowhere, they went to war again in 154 BCE.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "thelusitanianwars-baeticamap1886.jpg",
+     "alt": "Colour map of Roman Spain with Baetica, Lusitania and Tarraconensis and their roads",
+     "cap": "Roman Hispania, with Lusitania in the west. Gustav Droysen, 1886. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Galba's Massacre"
+   },
+   {
+    "p": "Open war began in 155 BCE, when the Lusitani beat two Roman armies and crossed into Baetica. In 150 BCE came a famous crime. The praetor Galba massacred Lusitani who had surrendered peacefully and sold others into slavery.[[2]] One survivor was Viriathus."
+   },
+   {
+    "h2": "Viriathus"
+   },
+   {
+    "p": "Viriathus (c. 180-140 BCE) escaped the massacre of 150 and kept fighting. He rose to become leader of the tribesmen.[[2]] He had spent his childhood tending sheep in the hills, and like other young Celt-Iberian warriors had probably joined local raids.[[2]] Britannica calls him an exceptional strategist who united several Celtiberian tribes against Rome. From his camp he beat Roman troops several times between about 147 and 139 BC.[[1]] WHE dates his run of victories from 147 to 142 BCE.[[2]] The Lusitani were cattle-herders and fighters organized in war bands who used ambushes in the passes, sudden attacks on Roman columns, and quick dispersal into rough country where heavy legions could not follow. At Tribola he trapped a consular army, and Rome was forced to recognize him in 141 BCE as \"a friend and ally of the Roman people\"."
+   },
+   {
+    "figure": {
+     "src": "thelusitanianwars-viriathus.jpg",
+     "alt": "Engraving of Lusitanian horsemen and foot soldiers in armour gathered around a leader",
+     "cap": "The Lusitanian rising led by Viriathus after Galba's massacre, 150 BC. Josep Serra i Porson, c. 1870. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Betrayal"
+   },
+   {
+    "p": "The 141 peace was the work of the consul Fabius Maximus Servilianus, whom Viriathus had trapped and then released on agreed terms. The Senate would not accept an equal treaty with a guerrilla leader. Viriathus could not match Rome's resources and was worn down. When he reopened peace talks, he was betrayed and murdered by close friends.[[2]] Britannica says Rome instigated the assassination, after which the Lusitani were subdued.[[1]] Most accounts give the year as 139 BCE, though WHE gives 140.[[2]] Quintus Servilius Caepio had resumed the war, and bribed three of Viriathus' own companions, Audax, Ditalcus and Minurus, to kill him in his sleep. The story goes that when they claimed their reward, they were told that Rome did not pay traitors."
+   },
+   {
+    "h2": "Aftermath"
+   },
+   {
+    "p": "Leaderless, the Lusitani surrendered, and Caepio deported survivors to settled communities where they could be watched. The Celtiberian resistance lasted until Numantia fell in 133 BCE, and the far northwest was not subdued until Augustus' Cantabrian Wars ended in 19 BCE. Rome then organized the province of Lusitania, with its capital at Emerita Augusta (Merida).[[1]] Viriathus became one of Rome's most successful and charismatic enemies, and Portugal's first national hero.[[2]]"
+   }
+  ],
+  "description": "The Lusitanian Wars (155-139 BC): how the Lusitani and their leader Viriathus fought Rome in Iberia until a Roman-bought murder ended the war.",
+  "keywords": [
+   "lusitanian war",
+   "viriathus",
+   "lusitani",
+   "roman conquest of hispania",
+   "galba massacre",
+   "servilianus",
+   "caepio",
+   "lusitania province",
+   "portugal ancient history"
+  ]
  },
  {
   "filename": "thehuns",
@@ -476,7 +1759,70 @@
   "source2icon": "worldhistory.org.png",
   "source3": "https://www.worldhistory.org/Attila_the_Hun/",
   "source3label": "World History Encyclopedia: Attila the Hun",
-  "source3icon": "worldhistory.org.png"
+  "source3icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "The Huns were a nomadic people who around 370 CE crossed the Volga and invaded southeastern Europe. They were pastoralists and skilled mounted archers who scared all of Europe with their horsemanship, their charges and their unpredictable retreats.[[1]]"
+   },
+   {
+    "h2": "Where They Came From"
+   },
+   {
+    "p": "Their origin is unknown. WHE says the most likely region is somewhere between the eastern Altai Mountains and the Caspian Sea, roughly modern Kazakhstan.[[2]] Since the 18th century scholars have wondered whether they were the Xiongnu who harassed northern China under the Han, since both were nomadic mounted archers who struck without warning.[[2]] Britannica says the link to the Xiongnu is uncertain, and most experts think the Huns spoke a Turkic language.[[1]] The Roman historian Tacitus mentions them around 91 CE, together with the Alans and the Goths, as a people defeated in the past and no bigger a threat than any other barbarian tribe.[[2]]"
+   },
+   {
+    "h2": "Pushing the Goths"
+   },
+   {
+    "p": "The Huns first overran the Alani between the Volga and the Don, then beat the Ostrogoths, and by 376 CE they had reached the Danube frontier after defeating the Visigoths in what is now Romania.[[1]] The Visigoths under Fritigern were driven into Roman territory in 376, were abused by Roman officials, and rose in revolt, which began the Gothic War of 376-382. The Romans lost, and the emperor Valens was killed at Adrianople in 378.[[2]] In this way the Huns set the age of migrations in motion."
+   },
+   {
+    "figure": {
+     "src": "thehuns-hunnen1873.jpg",
+     "alt": "Colour print of Hunnic horsemen in furs and Gothic soldiers in mail in a close fight",
+     "cap": "Hunnic horsemen clashing with their enemies. Peter Johann Nepomuk Geiger, c. 1873. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "A Way of Life"
+   },
+   {
+    "p": "The Huns had no settled homes and apparently knew nothing about agriculture. Each group was led by chiefs, and by 432 leadership had become centralized under one king.[[1]] They got wealth through treaties, plunder and selling prisoners.[[1]] For two generations they worked as raiders and as mercenaries for both Romans and their enemies. Under King Rua they began to extract regular tribute from the Eastern Roman Empire."
+   },
+   {
+    "h2": "Attila"
+   },
+   {
+    "p": "By 432 the Huns were united under King Rua, and after his death his nephews Bleda and Attila ruled together. Attila killed Bleda in 445 and became sole ruler.[[1]] Under Attila (r. 434-453) the Huns became the most powerful and most feared military force in Europe.[[2]] His name means \"Little Father\".[[3]] He held a multi-tribal army of Alans, Alemanni, Ostrogoths and others together with the strength of his personality, and built a vast empire in under ten years.[[3]] He treated treaties like the Treaty of Margus (439) as optional, because Roman weakness meant little or no resistance.[[3]] His armies ravaged the Balkans in 441-443 and 447 and reached the walls of Constantinople, which they never stormed."
+   },
+   {
+    "p": "Priscus of Panium, who dined with Attila and stayed in the Hun settlement, gives a better picture than writers such as Jordanes and Ammianus Marcellinus, who made them savage and bestial.[[2]]"
+   },
+   {
+    "h2": "Gaul and Italy"
+   },
+   {
+    "p": "The Huns invaded Gaul in 451 but were beaten.[[1]] A coalition under the Roman general Aetius and the Visigothic king Theodoric I met them on the Catalaunian Fields, and after enormous slaughter on both sides the Huns withdrew. In 452 they invaded Italy, sacked Aquileia and Milan, and withdrew when famine and disease struck.[[1]] An embassy led by Pope Leo I is said to have helped."
+   },
+   {
+    "h2": "The Collapse"
+   },
+   {
+    "p": "Attila died suddenly in 453, and his empire fell apart through infighting and revolts of subject peoples.[[1]] His sons fought each other for supremacy and wasted their resources, and the empire fell apart by 469.[[2]] The remnants were absorbed or pushed back onto the Pontic steppe, and by the late 5th century the Huns had largely disappeared as a distinct group.[[1]] They left few monuments and no writings. But they upset the balance of power on Rome's frontiers and sped up the end of the Western Empire. They entered legend, from the Nibelungenlied to Hungarian tradition, as the archetype of the steppe conqueror."
+   }
+  ],
+  "description": "The Huns (c. 370-469 AD): steppe horse archers who pushed the Goths into Rome, built Attila's empire, and fell apart after his death in 453.",
+  "keywords": [
+   "huns",
+   "attila the hun",
+   "hunnic empire",
+   "battle of the catalaunian fields",
+   "bleda",
+   "adrianople 378",
+   "xiongnu",
+   "migration period",
+   "pope leo i"
+  ]
  },
  {
   "filename": "thelateromanempire",
@@ -496,7 +1842,71 @@
   "source2icon": "britannica.com.png",
   "source3": "https://www.britannica.com/place/ancient-Rome",
   "source3label": "Britannica: Ancient Rome",
-  "source3icon": "britannica.com.png"
+  "source3icon": "britannica.com.png",
+  "article": [
+   {
+    "p": "The Late Roman Empire began with Diocletian (reigned 284-305 CE), who pulled the state out of the crisis of the third century by reorganizing the army, provinces and taxation, and sharing power in the tetrarchy of two senior and two junior emperors. Constantine I (306-337) reunited the empire, granted Christians legal toleration in 313, and founded Constantinople in 330 as a new capital on the Bosporus. The empire was still populous and wealthy, but it faced constant pressure on the Rhine, Danube and Persian frontiers."
+   },
+   {
+    "h2": "The Barbarian Invasions"
+   },
+   {
+    "p": "Britannica defines the \"barbarian invasions\" as migrations of Germanic peoples lasting from before 200 BCE to the early Middle Ages, which resulted in the destruction of the Western Roman Empire. Overpopulation and worsening climate pushed the tribes south in search of new lands.[[1]] They were gradual expansions of land-hungry people, not nomadic invasions. Migrating tribes did not always move all together, and some stayed behind or settled along the way. The migrations needed strong leaders, which led to the rise of a noble class.[[1]] The groups involved included the Goths, Vandals, Franks, Alemanni and Saxons. The Huns arrived from Central Asia in the 4th century and pushed Germanic tribes west, which further destabilized the empire. From the 6th century Slavic groups also moved in.[[1]]"
+   },
+   {
+    "p": "The influx put pressure on Rome's borders and changed how it was governed. The empire was divided, and the eastern emperors tried to steer potential threats toward the West.[[1]]"
+   },
+   {
+    "h2": "Adrianople and the Split"
+   },
+   {
+    "p": "In 376 the Goths, fleeing the Huns, were admitted across the Danube by the eastern emperor Valens. Mistreated by Roman officials, they revolted and destroyed Valens and his army at Adrianople in 378, a blow to Roman prestige from which it never fully recovered. From 395 the empire was permanently administered in eastern and western halves. Britannica dates the Byzantine Empire from about 395, when the Roman Empire was split, to 1453.[[2]]"
+   },
+   {
+    "h2": "The Sack of Rome"
+   },
+   {
+    "p": "On the last night of 406 Vandals, Suebi and Alans crossed the frozen Rhine and devastated Gaul. Germanic commanders rose to dominate western politics. The Visigoths sacked Rome in 410, which signaled the beginning of the end for the Western Empire.[[1]] The western court at Ravenna survived largely by bargaining with the warlords who commanded its armies."
+   },
+   {
+    "figure": {
+     "src": "thelateromanempire-alaricattalus.jpg",
+     "alt": "Engraving of Alaric and Gothic warriors deposing the emperor Attalus, who sits on a platform",
+     "cap": "Alaric the Goth deposing Attalus, the emperor he had set up in Rome, 410. Eduard Bendemann, c. 1862. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Successor Kingdoms"
+   },
+   {
+    "p": "During the fifth century the western provinces were carved into kingdoms. The Visigoths settled in Aquitaine and then took most of Spain. The Vandals under Genseric crossed to Africa in 429, took Carthage in 439, and sacked Rome in 455. The Burgundians and Franks divided Gaul, and Angles, Saxons and Jutes occupied a Britain abandoned by the legions. Attila's Huns collected tribute from both halves of the empire until his death in 453. Western emperors became puppets of generals like Ricimer, while the richer, better defended east held its own."
+   },
+   {
+    "figure": {
+     "src": "thelateromanempire-italylombards1886.jpg",
+     "alt": "Colour map of Italy in the time of the Lombards, after the fall of the western empire",
+     "cap": "Italy in the post-Roman age. Gustav Droysen, 1886. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "476 and After"
+   },
+   {
+    "p": "Several barbarian kingdoms were set up in the Western Empire. In 476 the Western Roman Empire fell when Odoacer, a barbarian general, occupied Rome.[[1]] He deposed the young emperor Romulus Augustulus and sent the imperial regalia to Constantinople, ruling Italy in the eastern emperor's name. Contemporaries saw the new kingdoms as still part of a Roman world. The Eastern Roman or Byzantine Empire survived over a thousand years after the western half dissolved.[[2]] At its largest, in the 6th century under Justinian I, it covered much of the lands around the Mediterranean, including Italy, Greece and Turkey, with parts of North Africa and the Middle East.[[2]] The successor kingdoms kept much Roman law, administration and Christian culture, and became the foundations of medieval Europe."
+   }
+  ],
+  "description": "The Late Roman Empire and the barbarian invasions: Diocletian and Constantine, Adrianople in 378, the sack of Rome in 410 and the fall of the West in 476.",
+  "keywords": [
+   "late roman empire",
+   "barbarian invasions",
+   "diocletian",
+   "constantine",
+   "battle of adrianople",
+   "sack of rome 410",
+   "odoacer",
+   "romulus augustulus",
+   "fall of western roman empire"
+  ]
  },
  {
   "filename": "theslavicearly",
@@ -513,7 +1923,65 @@
   "source1icon": "britannica.com.png",
   "source2": "https://www.worldhistory.org/Slavs/",
   "source2label": "World History Encyclopedia: Slavs",
-  "source2icon": "worldhistory.org.png"
+  "source2icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "The Early Slavs (c. 500-1000 CE) come into written history in the 6th century, when Byzantine authors describe peoples they call Sclaveni raiding across the Danube.[[2]] Little is known about the Slavs before that, and most of what we know about earlier times comes from archaeology and linguistics.[[2]]"
+   },
+   {
+    "h2": "An Obscure Beginning"
+   },
+   {
+    "p": "The Slavs are the least documented of the so-called barbarian enemies of Rome in late antiquity, so scholars do not agree on their origin.[[2]] Ancient writers disagree on whether they were nomads or lived in permanent settlements in forests and swamps, and whether they lived under kings or some form of democracy. Most accounts are also colored by Roman bias, which saw barbarians as primitive and violent.[[2]] Archaeology shows Proto-Slavic people active by 1500 BCE in an area from western Poland to the Dnieper in Belarus. Some authors trace their origin to Iron Age tribes in the valleys of the Oder and Vistula around the 1st century CE, though this is still debated.[[2]] It seems more reasonable to think of a wide territory sharing a common cultural trait than a single center of origin.[[2]] Slavic languages share many words with Iranian languages, which suggests that early Slavic territory reached the western Russian and southern steppes, where Slavs met Iranian speakers.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "theslavicearly-droysen526.jpg",
+     "alt": "Colour map of Europe around 526 with the Germanic kingdoms and Slavic lands to the east",
+     "cap": "Europe around 526, with the lands later settled by the Slavs. Droysen and Andree, 1886. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "p": "Most scholars place their homeland between the Vistula and the Dnieper, in the forest and marsh country of present Poland, Ukraine and Belarus. They lived in small villages, farmed with simple plows, kept livestock, and lived in kin groups and tribal assemblies without kings. Their handmade pottery and sunken-floor huts were so plain that early Slavic settlements are hard to trace."
+   },
+   {
+    "h2": "Expansion"
+   },
+   {
+    "p": "From the later 6th century Slavic groups spread in every direction, often in the shadow of the Avar khaganate, whose horsemen dominated the Danube plain. They poured into the Balkans, besieged Thessalonica and settled permanently in Greece. They moved west to the Elbe and the Baltic and east into the Russian forests, mixing with Baltic and Finnic peoples. By the 7th century Slavs were the majority population in most of eastern and central Europe. The Samo realm (c. 623-658), the first known Slavic \"kingdom\", resisted both Avars and Franks, and Carantania and Great Moravia followed. Britannica also lists the Slavs among the groups that moved into the old Roman world from the 6th century.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "theslavicearly-roerichslavs.jpg",
+     "alt": "Painting of Slavic boats with red sails moored below a wooden stockade and thatched huts, with people on the bank",
+     "cap": "Slavic boats and a riverside stockade, imagined by the artist. Nicholas Roerich, 1905. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Religion and Conversion"
+   },
+   {
+    "p": "Slavic religion was polytheistic, centered on gods of sky, storm and fertility such as Perun and Veles, with sacred groves, springs and carved idols, not temples. Conversion came gradually. In 863 the brothers Cyril and Methodius from Thessalonica started preaching to Great Moravia in the Slavic vernacular, devising the Glagolitic alphabet, ancestor of Cyrillic, to translate scripture and law. Frankish clergy opposed the mission, but it planted Slavic literacy that later thrived in Bulgaria, Serbia and Rus'. Bulgaria accepted Christianity in 864, the Bohemian and Polish dukes took Latin Christianity in the 10th century, and the Rus' of Kiev under Vladimir followed in 988."
+   },
+   {
+    "h2": "Peoples and Languages Today"
+   },
+   {
+    "p": "Slavs are the most numerous ethnic and linguistic group in Europe, living in eastern and southeastern Europe and across northern Asia to the Pacific. Slavic languages belong to the Indo-European family and are spoken by about 315 million people.[[1]] Slavs are divided into East Slavs (Russians, Ukrainians, Belarusians), West Slavs (Poles, Czechs, Slovaks and Wends) and South Slavs (Serbs, Croats, Bosnians, Slovenes, Macedonians and Montenegrins), and Bulgarians speak a Slavic language and are often counted as South Slavs.[[1]] The Slavic world has long been split between the Eastern Orthodox Church and the Roman Catholic Church, a division shown by the Cyrillic alphabet in the first case and the Latin alphabet in the second.[[1]] The first Slavic states, Moravia, Bohemia, Poland, Bulgaria and Kievan Rus', became the lasting nations of eastern Europe."
+   }
+  ],
+  "description": "The Early Slavs (c. 500-1000 AD): where the Slavs came from, how they spread across the Balkans and eastern Europe, and how they were Christianized.",
+  "keywords": [
+   "early slavs",
+   "sclaveni",
+   "antes",
+   "proto-slavic",
+   "great moravia",
+   "cyril and methodius",
+   "glagolitic alphabet",
+   "samo",
+   "slavic migration"
+  ]
  },
  {
   "filename": "thekingdomofepirus",
@@ -533,7 +2001,61 @@
   "source2icon": "britannica.com.png",
   "source3": "https://www.worldhistory.org/pyrrhus/",
   "source3label": "World History Encyclopedia: Pyrrhus",
-  "source3icon": "worldhistory.org.png"
+  "source3icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "The Kingdom of Epirus occupied the mountainous northwest of Greece, facing Italy across the narrowest part of the Adriatic. Britannica describes Epirus as a coastal region in northwestern Greece and southern Albania, running from Valona Bay to the Gulf of Arta, with its inland edge at the watershed of the Pindus Mountains, which separates it from Macedonia and Thessaly.[[1]] It is mostly limestone ridges, and it gets more rain than any other part of mainland Greece.[[1]]"
+   },
+   {
+    "h2": "Tribes, Oracle and Kings"
+   },
+   {
+    "p": "Its tribes, including the Molossians, Thesprotians and Chaonians, spoke Greek and worshipped at Dodona, home of the famous oracle of Zeus, whose priests read the rustling of a sacred oak. Epirus was long organized in loose tribal leagues, and was unified as a kingdom around 430-370 BCE under the Molossian dynasty, which traced its descent from Achilles. King Alexander I (342-331 BCE) expanded his power and died campaigning in Italy. His sister Olympias married Philip II of Macedon and became the mother of Alexander the Great."
+   },
+   {
+    "h2": "Pyrrhus"
+   },
+   {
+    "p": "Epirus' most famous ruler was Pyrrhus (c. 319-272 BCE), king between 306 and 302 BCE and again from 297 to 272 BCE.[[3]] WHE counts him among the finest military commanders in history, and says that great generals like Hannibal compared him favorably with Alexander the Great.[[3]] His position as heir was in danger almost from his birth, when Cassander of Macedon overthrew his father Aeacides, and Pyrrhus had to seek refuge in Illyria.[[3]] He came to the throne in 306, but fled again in 302.[[3]] Britannica says he fought alongside Demetrius, was sent to Alexandria as a hostage under a treaty between Ptolemy I and Demetrius, and was restored to his kingdom by Ptolemy in 297. He then had his co-ruler Neoptolemus killed.[[2]][[3]]"
+   },
+   {
+    "figure": {
+     "src": "thekingdomofepirus-map.jpg",
+     "alt": "Detail of a 1902 map of ancient Epirus showing Dodona, Ambracia and Corcyra",
+     "cap": "Ancient Epirus, with Dodona and Ambracia. Heinrich Kiepert, Epirus antiquus, 1902. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "The War with Rome"
+   },
+   {
+    "p": "In 281 Tarentum in southern Italy asked Pyrrhus for help against Rome. He crossed to Italy with about 25,000 men, and in 280 won a complete but costly victory over a Roman army at Heraclea. In 279 he again beat the Romans at Ausculum, again with heavy casualties.[[2]] Those losses gave the world the phrase \"Pyrrhic victory\".[[2]] The story goes that he said, \"another such victory and we are undone.\" In 278 he crossed to Sicily and as \"king of Sicily\" conquered most of the Carthaginian province except Lilybaeum. But his despotic methods provoked a revolt by the Greek Sicilians, and in 276 or early 275 he returned to Italy, where he suffered heavy losses against Rome at Beneventum in 275.[[2]] The next year he beat the new Macedonian ruler Antigonus II Gonatas, but then suddenly left Macedonia for an unsuccessful attack on Sparta (272). He died in a night skirmish in the streets of Argos.[[2]] The old story says a roof tile thrown by an old woman struck him down."
+   },
+   {
+    "h2": "Decline"
+   },
+   {
+    "p": "His wars exhausted Epirus, and the monarchy declined through the 3rd century. Around 232 BCE the Epirotes abolished the kingship and reorganized as a federal republic, the Epirote League, with elected officials. Caught between Rome and Macedon, the league fatally sided with Perseus of Macedon."
+   },
+   {
+    "h2": "Rome's Revenge"
+   },
+   {
+    "p": "When Rome destroyed the Macedonian kingdom at Pydna in 168 BCE, the Senate punished Epirus savagely. Aemilius Paullus' troops sacked seventy towns and, by the ancient account, carried off 150,000 people into slavery. The region never regained its old importance. Under the Empire it was a quiet province, though Octavian founded the city of Nicopolis near Actium to mark his victory of 31 BCE. Pyrrhus stayed the model of a general whose victories cost more than his defeats."
+   }
+  ],
+  "description": "The Kingdom of Epirus: the Molossian kings, Olympias and Pyrrhus, whose costly wins over Rome gave us \"Pyrrhic victory\", and Rome's sack in 167 BC.",
+  "keywords": [
+   "kingdom of epirus",
+   "pyrrhus of epirus",
+   "pyrrhic victory",
+   "molossians",
+   "dodona oracle",
+   "battle of heraclea",
+   "battle of asculum",
+   "olympias",
+   "epirote league"
+  ]
  },
  {
   "filename": "syracuseandmagnagraecia",
@@ -553,6 +2075,73 @@
   "source2icon": "britannica.com.png",
   "source3": "https://www.worldhistory.org/syracuse/",
   "source3label": "World History Encyclopedia: Syracuse",
-  "source3icon": "worldhistory.org.png"
+  "source3icon": "worldhistory.org.png",
+  "article": [
+   {
+    "p": "Magna Graecia, \"Greater Greece\", was a group of ancient Greek cities along the coast of southern Italy. The Greeks knew its people as Italiotai and the Romans as Graeci. It was a center of trade and commerce and the home of the Pythagorean and Eleatic schools of philosophy.[[1]]"
+   },
+   {
+    "h2": "The Colonies"
+   },
+   {
+    "p": "Euboeans founded the first colonies, Pithecussae and Cumae, about 750 BC. Spartans later settled Tarentum, Achaeans Metapontum, Sybaris and Croton, Locrians Locri Epizephyrii and Chalcidians Rhegium, and later Greek cities in Italy were offshoots of these colonies.[[1]] Sybaris became a byword for wealth and luxury. Croton was reputed to have the finest physicians in the Greek world and was the home of the 6th-century athlete Milo, who won six times in wrestling at both the Olympic and Pythian games.[[1]] Pythagoras taught at Croton and Parmenides at Elea. The colonies warred constantly with one another and with the Italic neighbors, Etruscans and Carthage. After the 5th century, attacks by Italic peoples, quarrels between cities and malaria made most of the cities decline.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "syracuseandmagnagraecia-magnagraeciamap.jpg",
+     "alt": "Engraved map of southern Italy and Sicily with an inset of the Tremiti islands",
+     "cap": "Magna Graecia, the Greek colonies of southern Italy and Sicily. Abraham Ortelius, c. 1608. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Syracuse"
+   },
+   {
+    "p": "Syracuse, on the east coast of Sicily, was the chief Greek city of ancient Sicily.[[2]] It was settled about 734 BCE by Corinthians led by the aristocrat Archias, and the city soon dominated the coastal plain and the hills beyond.[[2]] The first settlement was on the small island of Ortygia, chosen for its natural harbors and spring water, and the community soon spread to the main island, linked by a causeway.[[3]] The original settlers formed an elite, the gamoroi, while the native Sicels worked the land as an oppressed class.[[2]]"
+   },
+   {
+    "h2": "Gelon and Hieron"
+   },
+   {
+    "p": "After a democratic revolution ended the gamoroi's power, Gelon took Syracuse and moved his government there. He ruled from 485 to 478. His defeat of a great Carthaginian invasion at Himera in 480 confirmed his supremacy, and under him and his brother Hieron, Syracuse reached a high point of power and culture.[[2]] The city gained a reputation as a cultural center, and Aeschylus, Simonides and Pindar all spent time there.[[3]] A revolution in 466 overthrew Hieron's successor, and under a democratic constitution Syracuse had to give up the territorial empire Gelon had won.[[2]]"
+   },
+   {
+    "h2": "The Athenian Disaster"
+   },
+   {
+    "p": "Syracuse survived a long siege by the Athenians (415-413) during the Peloponnesian War, destroying the Athenian invasion force and weakening Athenian power in Greece itself.[[2]] The expedition ended in catastrophe in the city's harbor and quarries."
+   },
+   {
+    "figure": {
+     "src": "syracuseandmagnagraecia-syracusebesieged1648.jpg",
+     "alt": "Engraved plan of Syracuse besieged by the Athenians with ships, walls and lettered key",
+     "cap": "Plan of Syracuse besieged by the Athenians, 415-413 BC. Engraving, London, 1648. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Dionysius and After"
+   },
+   {
+    "p": "Syracuse was saved from the fate of Acragas and other Sicilian cities by its general Dionysius I, who took autocratic power in 405 and ruled as tyrant until 367. He fought three wars against the Carthaginians, confined them to the west of Sicily, and extended Syracusan control over most of the \"foot\" of Italy.[[2]] He made Syracuse the most splendid and best fortified Greek city and walled the heights of Epipolae. After his death the city swung between tyranny, civil war and brief liberations. Timoleon restored its freedom and crushed Carthage at the Crimisus in 341. Agathocles seized power in 317, took the title of king and carried the war to Africa. Under Hieron II (269-215 BCE) the city had a long prosperous peace and was a center of science and letters, home to the mathematician Archimedes and the poet Theocritus."
+   },
+   {
+    "h2": "Rome Takes the City"
+   },
+   {
+    "p": "In the Second Punic War Hieron's young grandson Hieronymus switched Syracuse to the Carthaginian side, and Rome sent Marcus Claudius Marcellus. The siege of 214-212 BCE became famous for Archimedes' war machines, cranes that lifted ships and, in the story, mirrors that set them on fire. Hunger and treachery finally opened the gates. Archimedes was killed in the sack, against Marcellus' orders. Syracuse became the capital of the Roman province of Sicily, and the cities of Magna Graecia slowly turned Latin, though Greek speech survived in remote corners of southern Italy into the Middle Ages."
+   }
+  ],
+  "description": "Syracuse and Magna Graecia: Greek colonies in Italy and Sicily, Syracuse's tyrants, the Athenian disaster of 413 BC and the fall to Rome in 212 BC.",
+  "keywords": [
+   "syracuse",
+   "magna graecia",
+   "gelon",
+   "dionysius i",
+   "battle of himera",
+   "athenian sicilian expedition",
+   "archimedes",
+   "hieron ii",
+   "sybaris"
+  ]
  }
 ]

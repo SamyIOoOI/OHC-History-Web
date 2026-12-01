@@ -18,7 +18,57 @@
   "source3label": "Humanities LibreTexts: 12.6: The Decline of the Maya",
   "source3icon": "human.libretexts.org.png",
   "source4label": "The Metropolitan Museum of Art: Maya Area, 1000–1400 A.D.",
-  "source4icon": "metmuseum.org.png"
+  "source4icon": "metmuseum.org.png",
+  "article": [
+   {
+    "p": "When the Classic Maya cities of the south collapsed, Maya civilization did not die. It moved north. The Postclassic period, after the second collapse of the Maya (about 900 CE to 1600 CE), saw the center of power shift from the central lowlands to the northern peninsula as populations most likely searched for reliable water and greater social stability.[[3]] The Maya cities of the northern lowlands in Yucatan continued to flourish, among them Chichen Itza, Uxmal, Edzna and Coba.[[3]] The Metropolitan Museum notes that the collapse of the dynastic Maya city-states in the central region during the tenth century created a political vacuum.[[4]]"
+   },
+   {
+    "h2": "Chichen Itza"
+   },
+   {
+    "p": "Chichen Itza, at the northern tip of the Yucatan Peninsula, was a Maya city later significantly influenced by the Toltec civilization. It flourished between about 750 and 1200 CE, and the site is rich in monumental architecture and sculpture with themes of militarism and imagery of jaguars, eagles and feathered serpents. It was probably a capital city ruling over a confederacy of neighboring states.[[2]] The name probably derives from the Sacred Cenote, or \"mouth of the well of the Itza,\" a sinkhole into which the Maya threw offerings of jade and gold and, as the presence of bones testifies, human sacrifices.[[2]] Dominating the city is the huge Pyramid of Kukulcan, also known as the Castillo.[[2]] The city was a thriving trade center, with a port at Isla Cerritos and goods such as turquoise, gold disks and obsidian from elsewhere in Mesoamerica, and it may have controlled the salt beds on the northern coast.[[2]] Edward Thompson dredged the Sacred Cenote from 1904 to 1910, and the city sits on the rim of the Chicxulub impact crater."
+   },
+   {
+    "figure": {
+     "src": "postclassicmayachichenitzaandmayapan-castillo1860.jpg",
+     "alt": "Photograph taken in 1860 of the Castillo pyramid at Chichen Itza, still buried under dense vegetation with only its temple visible at the top.",
+     "cap": "The Castillo at Chichen Itza, still covered in jungle when photographed in 1860. Desire Charnay, 1860. Public domain."
+    }
+   },
+   {
+    "h2": "Mayapan"
+   },
+   {
+    "p": "Around 1100, according to the Metropolitan Museum, construction at Chichen Itza ceased, the population decreased and the city fell into decline, and Mayapan was founded by members of an Itza lineage.[[4]] Mayapan, about 35 miles southeast of modern Merida, became one of the most important cities of the region in the early Postclassic period. It was walled and built around a large cenote, and about 3,600 buildings have been uncovered, most of them dwellings.[[1]] Its art and architecture were imitative of, but inferior to, those of Chichen Itza.[[1]] Mayapan belonged to a league with Uxmal and Chichen Itza, and after the latter's decline became the dominant political power and religious center of Yucatan from about 1200 to 1450. The despotic Cocom rulers were finally overthrown about 1450, when the city was abandoned.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "postclassicmayachichenitzaandmayapan-monjas1860.jpg",
+     "alt": "Photograph from 1860 of the mask-covered facade of the Nunnery palace at Chichen Itza, with a workman in white standing at its base.",
+     "cap": "The Nunnery palace at Chichen Itza, whose building ceased around 1100 as power shifted to Mayapan. Desire Charnay, 1860. J. Paul Getty Museum, Public domain."
+    }
+   },
+   {
+    "h2": "Fragmentation and Resistance"
+   },
+   {
+    "p": "After Mayapan the peninsula fragmented into rival provinces, a divided political landscape the Spanish would later exploit. In the south, the K'iche' and neighboring states lasted from about 1200 to 1530.[[4]] The Postclassic period generally saw the widespread abandonment of once-thriving sites as populations gathered closer to water sources, and warfare most likely led populations to abandon long-inhabited cities in favor of smaller hilltop settlements.[[3]] The Spanish conquest of the Maya began in the sixteenth century but lasted close to 150 years.[[3]] The last independent Maya city, Nojpeten in the Peten lakes, fell in 1697."
+   }
+  ],
+  "description": "Postclassic Maya (Chichen Itza and Mayapan, c. 900-1500): the northern Yucatan cities, the Sacred Cenote and the fragmented Maya world.",
+  "keywords": [
+   "postclassic maya",
+   "chichen itza",
+   "mayapan",
+   "yucatan",
+   "sacred cenote",
+   "kukulkan",
+   "toltec",
+   "k'iche'",
+   "maya collapse",
+   "nojpeten"
+  ]
  },
  {
   "filename": "theaztecempiretripelalliance",
@@ -61,7 +111,7 @@
     "h2": "The Island City"
    },
    {
-    "p": "At its height Tenochtitlan, on the western shore of Lake Texcoco where Mexico City now stands, held at least 200,000 inhabitants - the largest city in the pre-Columbian Americas, fed by causeways and canoe-borne markets that dazzled the first Europeans to see it. The empire's order reached into every neighborhood: Moctezuma issued laws separating nobles from commoners, and every district had a religiously supervised school - the telpochcalli for commoners, where boys learned war, and the prestigious calmecac for the nobility and future priests. A merchant class, the pochteca, spied and traded as far as the Maya lowlands, while tribute lists recorded in painted books tracked what every subject town owed."
+    "p": "At its height Tenochtitlan, on the western shore of Lake Texcoco where Mexico City now stands, held at least 200,000 inhabitants - the largest city in the pre-Columbian Americas, fed by causeways and canoe-borne markets that dazzled the first Europeans to see it.[[2]] The empire's order reached into every neighborhood: Moctezuma issued laws separating nobles from commoners, and every district had a religiously supervised school - the telpochcalli for commoners, where boys learned war, and the prestigious calmecac for the nobility and future priests. A merchant class, the pochteca, spied and traded as far as the Maya lowlands, while tribute lists recorded in painted books tracked what every subject town owed."
    },
    {
     "figure": {
@@ -74,7 +124,7 @@
     "h2": "The Fall"
    },
    {
-    "p": "When Hernan Cortes landed in 1519, he found thousands of native allies - above all the Tlaxcalans, the empire's stubborn unconquered enemies - eager to march against Tenochtitlan. First relations with the emperor Motecuhzoma II were friendly and gifts were exchanged, but the truce curdled: with Cortes away at Veracruz, Spanish soldiers were killed in the city, and on his return the Spaniards were driven out on 30 June 1520, the Noche Triste. Ten months later Cortes came back with an army of indigenous allies and laid siege. On 13 August 1521 Tenochtitlan fell, its last ruler Cuauhtemoc captured and made a legend of resistance. The Triple Alliance had ruled the Valley of Mexico for 93 years; its fall opened all of Mesoamerica to Spain."
+    "p": "When Hernan Cortes landed in 1519, he found thousands of native allies - above all the Tlaxcalans, the empire's stubborn unconquered enemies - eager to march against Tenochtitlan. First relations with the emperor Motecuhzoma II were friendly and gifts were exchanged, but the truce curdled: with Cortes away at Veracruz, Spanish soldiers were killed in the city, and on his return the Spaniards were driven out on 30 June 1520, the Noche Triste.[[2]] Ten months later Cortes came back with an army of indigenous allies and laid siege. On 13 August 1521 Tenochtitlan fell, its last ruler Cuauhtemoc captured and made a legend of resistance.[[2]] The Triple Alliance had ruled the Valley of Mexico for 93 years; its fall opened all of Mesoamerica to Spain."
    },
    {
     "h2": "Legacy"
@@ -83,7 +133,7 @@
     "p": "The Spaniards built their own capital directly on the ruins, and Mexico City still follows the old island's street plan. The empire's words - chocolate, tomato, coyote, avocado - went round the world, its tribute system became the skeleton of Spanish colonial taxation, and the memory of the Triple Alliance, half admiring and half mournful, sits at the root of Mexico's national story: the eagle on the cactus of the Codex Mendoza is on the country's flag today."
    }
   ],
-  "description": "The Aztec Empire (Triple Alliance): how Tenochtitlan, Tetzcoco and Tlacopan built a tribute empire over central Mexico from 1428, and how it fell to Cortes and his native allies in 1521.",
+  "description": "The Aztec Empire (Triple Alliance): how Tenochtitlan, Tetzcoco and Tlacopan built a tribute empire from 1428 and fell to Cortes in 1521.",
   "keywords": [
    "aztec empire",
    "triple alliance",
@@ -130,7 +180,7 @@
     "h2": "The Peacemaker and the Five Arrows"
    },
    {
-    "p": "The nations were once at constant war with one another. Oral history tells how a Seneca man named Hiawatha, broken by the loss of his family to the violence, wandered into the country of the Mohawk and met Dekanawida, the Great Peacemaker - a prophet from the Wendat country to the north, whose mother had dreamed he would plant the Great Tree of Peace. Dekanawida performed the first condolence ceremony, drying Hiawatha's eyes, opening his ears and clearing his throat, and the two set out together to spread the vision of a Great Peace. His proof was an arrow: one arrow snaps, but a bundle of five cannot be broken. Nation after nation accepted; tradition names Jigonhsasee as the first to believe, honored as Mother of Nations. The last holdout was the Onondaga shaman Tadodaho, whose mind was twisted as his hair was knotted with snakes - Hiawatha combed the snakes from his hair, and the confederacy was complete, with the council fire kept forever at Onondaga."
+    "p": "The nations were once at constant war with one another. Oral history tells how a Seneca man named Hiawatha, broken by the loss of his family to the violence, wandered into the country of the Mohawk and met Dekanawida, the Great Peacemaker - a prophet from the Wendat country to the north, whose mother had dreamed he would plant the Great Tree of Peace. Dekanawida performed the first condolence ceremony, drying Hiawatha's eyes, opening his ears and clearing his throat, and the two set out together to spread the vision of a Great Peace.[[2]] His proof was an arrow: one arrow snaps, but a bundle of five cannot be broken. Nation after nation accepted; tradition names Jigonhsasee as the first to believe, honored as Mother of Nations.[[4]] The last holdout was the Onondaga shaman Tadodaho, whose mind was twisted as his hair was knotted with snakes - Hiawatha combed the snakes from his hair, and the confederacy was complete, with the council fire kept forever at Onondaga.[[2]]"
    },
    {
     "h2": "The Longhouse as a Constitution"
@@ -155,10 +205,10 @@
     "h2": "Split but Never Broken"
    },
    {
-    "p": "The American Revolution did what centuries of enemies could not: it split the longhouse. The Oneida and Tuscarora sided with the Patriots; the Mohawk, Onondaga, Cayuga and Seneca fought for Britain, and in 1779 the Sullivan expedition burned their towns and cornfields in retaliation. Yet the confederacy survived its own civil war. The Grand Council was reestablished after the peace, the Haudenosaunee continued to treat themselves as sovereign nations, and in 1923 they even attempted to join the League of Nations as a member state. Through every defeat the Great Law endured - the oldest living experiment in federal democracy on the continent."
+    "p": "The American Revolution did what centuries of enemies could not: it split the longhouse.[[1]] The Oneida and Tuscarora sided with the Patriots; the Mohawk, Onondaga, Cayuga and Seneca fought for Britain, and in 1779 the Sullivan expedition burned their towns and cornfields in retaliation. Yet the confederacy survived its own civil war. The Grand Council was reestablished after the peace, the Haudenosaunee continued to treat themselves as sovereign nations, and in 1923 they even attempted to join the League of Nations as a member state. Through every defeat the Great Law endured - the oldest living experiment in federal democracy on the continent."
    }
   ],
-  "description": "The Haudenosaunee (Iroquois) Confederacy: the Great Peacemaker and Hiawatha, the Great Law of Peace, the Beaver Wars, the Covenant Chain, and how the Six Nations survived the American Revolution.",
+  "description": "The Haudenosaunee (Iroquois) Confederacy: the Great Peacemaker and Hiawatha, the Great Law of Peace, the Beaver Wars, the Revolution.",
   "keywords": [
    "haudenosaunee",
    "iroquois confederacy",
@@ -188,7 +238,63 @@
   "source3label": "Humanities LibreTexts: 9.2: Mississippian Period (1000 CE &ndash; 1500 CE)",
   "source3icon": "human.libretexts.org.png",
   "source4label": "UNESCO World Heritage Centre: Cahokia&#x20;Mounds&#x20;State&#x20;Historic&#x20;Site",
-  "source4icon": "whc.unesco.org.png"
+  "source4icon": "whc.unesco.org.png",
+  "article": [
+   {
+    "p": "Mississippian culture was the last major prehistoric cultural development in North America, lasting from about 700 CE to the arrival of the first European explorers. It spread over a great area of the Southeast and the mid-continent, in the river valleys of what are now Mississippi, Alabama, Georgia, Arkansas, Missouri, Kentucky, Illinois, Indiana and Ohio, with scattered extensions northward into Wisconsin and Minnesota and westward into the Great Plains.[[1]] Other sources date its florescence from about 1000 to 1500 CE, and UNESCO dates its main occupation at Cahokia to 800 to 1400.[[3]][[4]]"
+   },
+   {
+    "h2": "Farming, Towns and Government"
+   },
+   {
+    "p": "The culture was based on intensive cultivation of corn, beans, squash and other crops, which resulted in large concentrations of population in towns along riverine bottomlands. Each large town or village dominated a satellite of lesser villages, and government was in the hands of priest-rulers, so the complexes might be called theocratic village-states. Warfare, which was apparently frequent, produced larger alliances and even confederacies.[[1]] A central ceremonial plaza provided the nucleus of a Mississippian town, and each settlement had one or more earth mounds, pyramidal or oval, surmounted by a temple or chief's house.[[1]] A chiefdom is a political system led by a hereditary chief who governed multiple communities, and platform mounds supported temples, elite residences or ceremonial buildings.[[3]]"
+   },
+   {
+    "h2": "Cahokia"
+   },
+   {
+    "p": "Cahokia, near modern Collinsville, Illinois, is the site of the largest pre-Columbian city on the continent of North America. The original name of the city has been lost; Cahokia is a modern designation taken from a tribe that lived nearby in the nineteenth century.[[2]] UNESCO describes Cahokia Mounds, some 13 km northeast of St. Louis, as the largest pre-Columbian settlement north of Mexico, occupied primarily during the Mississippian period (800 to 1400), when it covered nearly 1,600 hectares and included some 120 mounds. It was a complex chiefdom society with many satellite mound centers, and its agricultural population may have been 10,000 to 20,000 at its peak between 1050 and 1150.[[4]] Monks Mound, the largest man-made earthen structure in North America, covers some 15 acres and stands about 100 feet high.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "themississippianculturecahokia-patrickmap1876.jpg",
+     "alt": "Hand-drawn survey map of the Cahokia mounds across Madison and St. Clair counties, Illinois, with Monks Mound drawn at center and profile sketches of the mounds at lower right.",
+     "cap": "Survey map of the Cahokia mounds in Madison and St. Clair counties, Illinois, with Monks Mound at center. John J. R. Patrick, c. 1876. Digital Public Library of America, Public domain."
+    }
+   },
+   {
+    "h2": "Trade and Planning"
+   },
+   {
+    "p": "The city seems to have grown organically as people moved to the region, but the central structures, the great mounds, were carefully planned and would have required a large work force laboring daily for at least ten years to create even the smallest of them. It flourished through long-distance trade routes, and had a wide plaza for merchants, residential areas for commoners and the elite, a ball court, a playing field for the game of chunkey, fields of corn and a solar calendar of wooden poles.[[2]] Cahokia was founded around 1050 and had at least 22,400 people at its peak around 1124, a figure higher than the UNESCO estimate."
+   },
+   {
+    "figure": {
+     "src": "themississippianculturecahokia-bigmound1852.jpg",
+     "alt": "Sepia photograph of a large earthen mound with four small figures standing on its crest and a wooden fence at its base.",
+     "cap": "The Big Mound at Fifth and Mound Streets, St. Louis, a Mississippian platform mound. Emil Boehl photograph after Thomas Easterly, 1852. Wikimedia Commons, Public domain."
+    }
+   },
+   {
+    "h2": "Decline and Legacy"
+   },
+   {
+    "p": "For many years it was thought that the people of Cahokia \"mysteriously vanished,\" but excavations have established that they abandoned the city, most likely because of overpopulation and natural disasters such as earthquakes and floods, and that it was later repopulated by the tribes of the Illinois Confederacy.[[2]] Drought and political instability after 1150 sent half its people into exile, and Mississippian culture spread to Moundville, Etowah and the Yazoo basin. Later chiefdoms were still flourishing when de Soto's expedition found them in the 1540s, and within two centuries disease and disruption had shattered the mound-building world. Cahokia remains an ongoing archaeological site.[[2]]"
+   }
+  ],
+  "description": "The Mississippian Culture and Cahokia (c. 800-1540): mound-building chiefdoms, maize agriculture and the largest city north of Mexico.",
+  "keywords": [
+   "mississippian culture",
+   "cahokia",
+   "monks mound",
+   "platform mounds",
+   "chiefdoms",
+   "maize agriculture",
+   "moundville",
+   "etowah",
+   "mound builders",
+   "de soto"
+  ]
  },
  {
   "filename": "themixteccivilization",
@@ -209,7 +315,63 @@
   "source3label": "Smarthistory: Mixtec civilization",
   "source3icon": "smarthistory.org.png",
   "source4label": "Humanities LibreTexts: 12.1: The Mixtec",
-  "source4icon": "human.libretexts.org.png"
+  "source4icon": "human.libretexts.org.png",
+  "article": [
+   {
+    "p": "The Mixtec were a Middle American Indian people living in the northern and western parts of Oaxaca and neighbouring parts of Guerrero and Puebla in southern Mexico. Historically the Mixtec possessed a high degree of civilization in Aztec and pre-Aztec times.[[1]] The region they inhabited is known as La Mixteca.[[4]] The Mixtecs called themselves the people of the rain god, and their homeland was divided into the dry highlands of the Mixteca Alta, the hot Mixteca Baja and the humid tropical Costa."
+   },
+   {
+    "h2": "Dates and Prominence"
+   },
+   {
+    "p": "Sources date the civilization differently. The Humanities LibreTexts chapter describes a Mesoamerican civilization centered in present-day Oaxaca flourishing from about 800 CE until the Spanish conquest.[[2]] Smarthistory gives c. 1200 to 1521 for a civilization of the Late Postclassic period in the Southern Highlands with a distinct artistic style.[[3]] Another LibreTexts chapter says that the Mixtec were most prominent in the eleventh century and the following years, until they were conquered by the Spanish and their allies in the sixteenth century.[[4]] The culture lasted from around 1500 BCE."
+   },
+   {
+    "h2": "City-States and Tututepec"
+   },
+   {
+    "p": "Before the arrival of the Spanish, a number of Mixtec city-states competed with each other and with the Zapotec kingdoms. The major Mixtec polity was Tututepec, which rose to prominence in the eleventh century under Eight Deer Jaguar Claw, the only Mixtec king to unite the highland and lowland polities into a single Mixtec state. During this era there were approximately 1.5 million Mixtecs in the region.[[4]] Tututepec was a prominent city center on the coast of modern Oaxaca.[[4]] Eight Deer, from Tilantongo, conquered kingdom after kingdom on his way to the coast, which had been the land of the Chatino people. The Mixtec were also briefly in control of Monte Alban, the principal Zapotec capital, during the Late Postclassic period.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "themixteccivilization-vind12dog.jpg",
+     "alt": "Painted codex figure of Lord 12 Dog of Tilantongo in profile, wearing a white tunic, a plumed headdress and jade jewelry, with a skull sign below.",
+     "cap": "Lord 12 Dog, a ruler of the Mixtec city-state of Tilantongo. Mixtec scribe, 14th century. Codex Vindobonensis Mexicanus, CC BY-SA 4.0."
+    }
+   },
+   {
+    "h2": "Codices and Crafts"
+   },
+   {
+    "p": "The Mixtec are well known in the anthropological world for their codices, phonetic pictures painted on deerskin and folded into books, in which they wrote their history and genealogies.[[4]] A codex is an illustrated screenfold manuscript recording history, genealogy, religion and important events.[[2]] The Mixtec were also known for goldsmithing and turquoise mosaics.[[2]] Smarthistory lists works such as a Mixtec gold pendant depicting a ruler, turquoise mosaics and the Codex Zouche-Nuttall (c. 1200 to 1521).[[3]]"
+   },
+   {
+    "figure": {
+     "src": "themixteccivilization-zn7monkey.jpg",
+     "alt": "Painted codex figure of Lord 7 Monkey of Ixpantepec in profile, wearing a feathered headdress and jade jewelry and holding a bow and arrows.",
+     "cap": "Lord 7 Monkey of Ixpantepec, a Mixtec ruler shown in a painted codex. Mixtec scribe, c. 1500. Codex Zouche-Nuttall, British Museum, CC BY-SA 4.0."
+    }
+   },
+   {
+    "h2": "Conquest and Survival"
+   },
+   {
+    "p": "The Aztec Empire expanded into Oaxaca in the fifteenth century and collected tribute from Mixtec towns.[[2]] The Mixtec were later conquered by the Spanish and their allies. The Mixtec survive today. The Mixtec language is a set of up to fifty languages and should not be confused with the Mixtec people.[[4]] The modern Mixtec are primarily farmers who use corn, beans and squash as staple crops, and weaving and ceramics are common crafts.[[1]]"
+   }
+  ],
+  "description": "The Mixtec Civilization (c. 800-1521): La Mixteca, Tututepec, Eight Deer Jaguar Claw and the Mixtec codices.",
+  "keywords": [
+   "mixtec",
+   "la mixteca",
+   "oaxaca",
+   "tututepec",
+   "eight deer jaguar claw",
+   "mixtec codices",
+   "zapotec",
+   "postclassic",
+   "goldsmithing",
+   "turquoise mosaic"
+  ]
  },
  {
   "filename": "thetoltecempire",
@@ -244,7 +406,7 @@
   ],
   "article": [
    {
-    "p": "After Teotihuacan burned, the next great power of central Mexico was the Toltecs, whose capital was Tollan-Xicocotitlan, the Tula of the Mexican chronicles, with other important centers at Tulancingo and Huapalcalco. The Toltecs had roots in the Tolteca-Chichimeca peoples who migrated from the deserts of the northwest into the Valley of Mexico in the ninth century, first settling at Culhuacan. Their state flourished through the tenth to mid-twelfth centuries, and its influence reached as far as the Yucatan Peninsula."
+    "p": "After Teotihuacan burned, the next great power of central Mexico was the Toltecs, whose capital was Tollan-Xicocotitlan, the Tula of the Mexican chronicles, with other important centers at Tulancingo and Huapalcalco. The Toltecs had roots in the Tolteca-Chichimeca peoples who migrated from the deserts of the northwest into the Valley of Mexico in the ninth century, first settling at Culhuacan.[[2]] Their state flourished through the tenth to mid-twelfth centuries, and its influence reached as far as the Yucatan Peninsula."
    },
    {
     "p": "The later Aztec chronicles remembered the Toltec past in legendary detail: a theocracy founded in the seventh century that became a monarchy, and above all the priest-king Topiltzin Ce Acatl Quetzalcoatl, placed by the traditional chronology in the tenth century, whose fall unleashed a long struggle between his followers and the cult of Tezcatlipoca. How much of this is history is honestly uncertain - modern scholars dispute whether the Toltecs were an empire at all, and whether Tula dominated or even directly influenced distant Yucatan - but the tradition shaped everything that came after."
@@ -253,10 +415,10 @@
     "h2": "Tollan"
    },
    {
-    "p": "The real Tula sits on a limestone promontory in what is now the state of Hidalgo. At its height the city covered some 14 square kilometers with a population of perhaps 30,000 to 40,000, its ceremonial heart laid out in a grid remarkably similar to the Maya city of Chichen Itza. The Aztecs remembered Tollan as a place of fabulous wealth, where craftsmen 'taught the clay to lie' and cotton grew in natural colors; the archaeology confirms at least a major trade in obsidian mined at nearby Pachuca."
+    "p": "The real Tula sits on a limestone promontory in what is now the state of Hidalgo. At its height the city covered some 14 square kilometers with a population of perhaps 30,000 to 40,000, its ceremonial heart laid out in a grid remarkably similar to the Maya city of Chichen Itza.[[2]] The Aztecs remembered Tollan as a place of fabulous wealth, where craftsmen 'taught the clay to lie' and cotton grew in natural colors; the archaeology confirms at least a major trade in obsidian mined at nearby Pachuca."
    },
    {
-    "p": "The surviving monuments are impressive: two large pyramids, a colonnaded walkway, a great palace, two ball courts, and a 40-meter L-shaped serpent wall. On top of Pyramid B stand the famous warrior columns, stone soldiers nearly five meters tall, each carved from four drums, holding a spear-thrower, wearing a butterfly pectoral and a drum-shaped headdress. Tollan also gives us the first known chacmools, the reclining stone figures holding offering vessels that would appear in temples across Mesoamerica."
+    "p": "The surviving monuments are impressive: two large pyramids, a colonnaded walkway, a great palace, two ball courts, and a 40-meter L-shaped serpent wall. On top of Pyramid B stand the famous warrior columns, stone soldiers nearly five meters tall, each carved from four drums, holding a spear-thrower, wearing a butterfly pectoral and a drum-shaped headdress. Tollan also gives us the first known chacmools, the reclining stone figures holding offering vessels that would appear in temples across Mesoamerica.[[2]]"
    },
    {
     "figure": {
@@ -269,7 +431,7 @@
     "h2": "Topiltzin and the Feathered Serpent"
    },
    {
-    "p": "At the center of Toltec memory stands Topiltzin Ce Acatl Quetzalcoatl, a priest-king who took the name of the Feathered Serpent god. The chronicles say he opposed large-scale human sacrifice and was driven from Tollan by the partisans of Tezcatlipoca, fleeing east toward the sea. In Yucatan the Maya knew a parallel figure as Kukulkan, and the striking central-Mexican styles at Chichen Itza - warrior columns, serpent columns, chacmools - have fueled centuries of debate about whether Toltec exiles conquered or transformed that city. No consensus has ever emerged about the direction of the influence."
+    "p": "At the center of Toltec memory stands Topiltzin Ce Acatl Quetzalcoatl, a priest-king who took the name of the Feathered Serpent god. The chronicles say he opposed large-scale human sacrifice and was driven from Tollan by the partisans of Tezcatlipoca, fleeing east toward the sea. In Yucatan the Maya knew a parallel figure as Kukulkan, and the striking central-Mexican styles at Chichen Itza - warrior columns, serpent columns, chacmools - have fueled centuries of debate about whether Toltec exiles conquered or transformed that city. No consensus has ever emerged about the direction of the influence.[[3]]"
    },
    {
     "h2": "Decline"
@@ -288,7 +450,7 @@
     "h2": "The Toltec Legacy"
    },
    {
-    "p": "Whatever the Toltecs actually were, their name became the highest praise in Mexico. The Aztecs looked back on the Toltec age as a golden era when writing, medicine, and metallurgy were invented, called their own finest craftsmen tolteca, and sought above all to claim Toltec descent. Their expression Toltecayotl, 'to have a Toltec heart,' meant to excel in all things. Culhuacan, the city where the Mexica first served as mercenaries, was honored as a refuge of Toltec blood. The empire may be partly legend, but the legacy governed Mexican civilization until the Spanish came."
+    "p": "Whatever the Toltecs actually were, their name became the highest praise in Mexico. The Aztecs looked back on the Toltec age as a golden era when writing, medicine, and metallurgy were invented, called their own finest craftsmen tolteca, and sought above all to claim Toltec descent.[[2]] Their expression Toltecayotl, 'to have a Toltec heart,' meant to excel in all things. Culhuacan, the city where the Mexica first served as mercenaries, was honored as a refuge of Toltec blood. The empire may be partly legend, but the legacy governed Mexican civilization until the Spanish came."
    }
   ]
  },
@@ -313,7 +475,55 @@
   "source4label": "Archaeology Magazine: Tzintzuntzan",
   "source2icon": "doi.org.png",
   "source3icon": "lugares.inah.gob.mx.png",
-  "source4icon": "archive.archaeology.org.png"
+  "source4icon": "archive.archaeology.org.png",
+  "article": [
+   {
+    "p": "The Purepecha Empire, also known as the Kingdom of Tzintzuntzan or colloquially the Tarascan Empire, was a polity in pre-Columbian Mexico.[[1]] Its territory roughly covered the present-day Mexican state of Michoacan, as well as eastern Jalisco, southern Guanajuato and western Guerrero. At the time of the Spanish conquest it was the second-largest state in Mesoamerica.[[1]]"
+   },
+   {
+    "h2": "Founding and Dates"
+   },
+   {
+    "p": "The kingdom was founded in the early fourteenth century and lost its independence to the Spanish in 1530. In 1543 it officially became the governorship of Michoacan.[[1]] Wikipedia lists the state as lasting from about 1300 to 1530, with the founder Tariacuri ruling from 1300 to 1350 and the last king, Tangaxuan II, reigning from 1520 to 1530.[[1]] Some accounts give 1350 to 1522, but Wikipedia dates the end of independence to 1530. The capital was Tzintzuntzan, on the shores of Lake Patzcuaro."
+   },
+   {
+    "h2": "Government and Territory"
+   },
+   {
+    "p": "The Purepecha Kingdom was constituted of a network of tributary systems and gradually became increasingly centralized, under the leadership of the Irecha, meaning \"king\" in the Purepecha language.[[1]] Its area in 1450 was about 75,000 square kilometers, and its population in 1519 about 1,500,000.[[1]] The Nahuas of the Aztec Empire called the region Michhuahcan, \"place of fisher folk.\"[[1]] The Purepecha language has no known relatives."
+   },
+   {
+    "h2": "Tzintzuntzan"
+   },
+   {
+    "p": "The National Institute of Anthropology and History (INAH) describes the lakeside capital as having a population of 30,000 when the Spaniards arrived.[[3]] Its temple platforms were distinctive keyhole-shaped structures called yacatas, which still stand above the lake. The Purepecha were also known for their metalwork, producing copper, bronze, gold and silver goods, and for obsidian, featherwork and lacquerware."
+   },
+   {
+    "h2": "The Aztec Frontier"
+   },
+   {
+    "p": "The Purepecha were the great rival of the Aztecs. When Aztec armies pushed west, the Purepecha met them at the frontier and in 1479 defeated the invading host of King Axayacatl, and the border held. The last king, Tangaxoan II, submitted to the Spanish, and the kingdom was absorbed into New Spain."
+   },
+   {
+    "h2": "Legacy"
+   },
+   {
+    "p": "The Purepecha language and the crafts of their ancestors are still kept in Michoacan today."
+   }
+  ],
+  "description": "The Purepecha Empire (c. 1300-1530): Tzintzuntzan, Tariacuri's kingdom and the state the Aztecs could not conquer.",
+  "keywords": [
+   "purepecha",
+   "tarascan state",
+   "tzintzuntzan",
+   "tariacuri",
+   "michoacan",
+   "lake patzcuaro",
+   "irecha",
+   "yacatas",
+   "metalworking",
+   "aztec rivals"
+  ]
  },
  {
   "filename": "thechichimecs",
@@ -336,7 +546,69 @@
   "source4": "https://digitalcommons.sacredheart.edu/cgi/viewcontent.cgi?article=1157&context=his_fac",
   "source4label": "Sacred Heart University: Discovering the Chichimecas",
   "source3icon": "scielo.org.mx.png",
-  "source4icon": "digitalcommons.sacredheart.edu.png"
+  "source4icon": "digitalcommons.sacredheart.edu.png",
+  "article": [
+   {
+    "p": "Chichimecs is a term for various groups of nomadic, warlike peoples to the north of Mexico City. It derives from the Nahuatl chichi (dog) and mecatl (lineage); the term may have been pejorative, or it may have had totemic significance, and the chronicler Fernando de Alva Ixtlilxochitl rejected these meanings and suggested a relationship with eagles.[[1]] Long before the Spanish Conquest the term was applied to succeeding waves of invading bands of Anahuac peoples.[[1]]"
+   },
+   {
+    "h2": "A Generic Name"
+   },
+   {
+    "p": "Chichimeca is the name that the Nahua peoples of Mexico generically applied to nomadic and semi-nomadic peoples who were established in the present-day Bajio region of Mexico. It carried the same meaning as the Roman term \"barbarian\" for Germanic tribes, and its pejorative sense was adopted by the Spanish.[[2]] It was used by both Spanish and Nahuatl speakers to refer collectively to many different peoples with a wide range of cultural development, from hunter-gatherers to sedentary agriculturalists with sophisticated political organizations.[[2]] In the sixteenth century it encompassed the Guachachiles, Guamares, Pames and Zacatecos, all of whom lived to the north of Mexico City.[[1]]"
+   },
+   {
+    "figure": {
+     "src": "thechichimecs-codexxolotl.jpg",
+     "alt": "Pictorial map on aged bark paper showing mountains, a blue lake, and small figures with place glyphs in the Valley of Mexico.",
+     "cap": "Pictorial map of the Valley of Mexico from the Codex Xolotl, showing the lake and Chichimec settlements. Unknown Acolhua artist, c. 1550. Bibliotheque nationale de France, Public domain."
+    }
+   },
+   {
+    "h2": "Toltecs and the Valley of Mexico"
+   },
+   {
+    "p": "The Chichimecs descended from the north and fused culturally with the Toltec or Toltec-successor peoples, which is essentially the story narrated by the Chichimec historian Alva Ixtlilxochitl.[[1]] The migrations are dated from about AD 600 to 1520, and after the fall of Tula around the twelfth century, bands under Xolotl and his son Nopaltzin settled in the eastern valley and founded the Acolhua realm of Texcoco. Painted manuscripts such as the Codex Boturini and Codex Xolotl preserved the traditions of the journeys south. The Mexica, the future Aztecs, told how they left Aztlan and founded Tenochtitlan in 1325."
+   },
+   {
+    "figure": {
+     "src": "thechichimecs-toltecmap.jpg",
+     "alt": "Colored map of Mexico and Central America with routes of Toltec migrations drawn as colored lines, labeled in English.",
+     "cap": "Map of Toltec migrations, with the emigration of Chichimec peoples to Tenayuca marked. Desire Charnay, 1887. Ancient Cities of the New World, Internet Archive Book Images, Public domain."
+    }
+   },
+   {
+    "h2": "The Chichimec War"
+   },
+   {
+    "p": "With the great silver discoveries of the mid-sixteenth century, the Chichimecs resisted the Spanish advance to the north.[[1]] For the Spanish, the Chichimecas were wild, nomadic people who lived north of the Valley of Mexico, had no fixed dwellings, lived by hunting, wore little clothing and fiercely resisted foreign intrusion into territory that contained silver mines.[[2]] Because of the Chichimecs' ferocity and successful resistance, colonists consistently called for a total war of extermination or enslavement. The proposed war was roundly condemned by the bishops of the Third Mexican Council in 1585.[[1]] Eventually the Chichimecs were pacified by a combination of presidios and missions directed by the Jesuits.[[1]]"
+   },
+   {
+    "h2": "Outcome"
+   },
+   {
+    "p": "The Chichimeca War (1550 to 1590) ended with the Spanish making favorable peace terms with the Chichimeca.[[2]] Spanish and Chichimeca interaction resulted in a drastic population decline of the peoples known collectively as Chichimecas and their eventual disappearance as peoples, save for the Pames of San Luis Potosi and the related Chichimeca-Jonaz of the Sierra Gorda in eastern Guanajuato.[[2]] In modern times only one ethnic group is customarily called Chichimec, the Chichimeca Jonaz, a few thousand of whom live in Guanajuato.[[2]]"
+   },
+   {
+    "h2": "Frontier"
+   },
+   {
+    "p": "The migrations show that the civilizations of Mexico were built in part by migrants from the desert edge, and that the line between the settled south and the nomadic north was a frontier where new peoples and new states were continually made."
+   }
+  ],
+  "description": "The Chichimec Migrations (c. 600-1590): the northern peoples of Mexico, their movements south and the Chichimec War.",
+  "keywords": [
+   "chichimecs",
+   "chichimeca war",
+   "nomadic peoples",
+   "toltecs",
+   "mexica",
+   "aztlan",
+   "codex xolotl",
+   "northern mexico",
+   "bajio",
+   "mesoamerica"
+  ]
  },
  {
   "filename": "thecreekandthesoutheast",
@@ -359,7 +631,69 @@
   "source4label": "New Georgia Encyclopedia: Late Prehistoric and Early Historic Chiefdoms",
   "source1icon": "doi.org.png",
   "source3icon": "okhistory.org.png",
-  "source4icon": "georgiaencyclopedia.org.png"
+  "source4icon": "georgiaencyclopedia.org.png",
+  "article": [
+   {
+    "p": "The Muskogee and the southeastern chiefdoms (c. AD 1000-1830) were the heirs of the mound-building world of the American Southeast. Before European exploration, the Indians of Georgia and other parts of the Southeast had achieved the highest level of political organization north of the Aztec and Maya states.[[4]]"
+   },
+   {
+    "h2": "The Mississippian Chiefdoms"
+   },
+   {
+    "p": "Anthropologists term these southeastern political organizations chiefdoms. A chiefdom was ruled by a hereditary and often semi-divine chief, typically a multiple-town organization with a population in the low thousands, in which other towns paid tribute to the chief in a capital town.[[4]] In the Southeast, Native Americans built large earthen mounds as platforms for the homes of their chiefs and the temples of their gods.[[4]] Inhabitants of these Georgia chiefdoms lived what archaeologists call a Mississippian lifestyle: the women farmed corn, beans, squash and sunflowers, and the men hunted and fished.[[4]] The chiefs controlled trade in copper, shell and prestige goods, and the towns played the ballgame called chunkey. The best-known centers were Etowah in Georgia and Moundville in Alabama."
+   },
+   {
+    "figure": {
+     "src": "thecreekandthesoutheast-moundplan.jpg",
+     "alt": "Engraved plan of a group of earthen mounds beside a river in Georgia, with the largest platform mound labeled A.",
+     "cap": "Plan of a mound group with a large platform mound in Georgia. Charles C. Jones, 1873. Antiquities of the Southern Indians, Internet Archive Book Images, Public domain."
+    }
+   },
+   {
+    "h2": "Origins of the Creek"
+   },
+   {
+    "p": "Creek oral tradition, recorded in the eighteenth century, told of a migration by a group of ancestral Creeks who established a colony at the Ocmulgee site near present Macon, Georgia. From that colony grew the pivotal towns of Cusseta and Coweta in the period AD 900 to 1000.[[3]] Archaeologists later judged that the Creek derived from prehistoric southern Appalachian Woodland cultures such as the Western Lamar, all sharing Mississippian culture and living in fortified towns with flat-topped temple mounds around a central plaza.[[3]] Mississippian culture declined after AD 1400, and the sites became single-mound ceremonial centers among separate towns that were related or allied.[[3]] The Creeks claimed most of modern Georgia and eastern Alabama.[[2]] They were a multiethnic nation, and the name \"Creek\" derives from the eighteenth-century British usage \"Ocheesee Creek Indians.\"[[2]]"
+   },
+   {
+    "h2": "Contact and Confederacy"
+   },
+   {
+    "p": "The expedition of Hernando de Soto marched through the Southeast in 1539 to 1542, left devastation and disease, and within a century the old mound centers had collapsed. Out of the survivors arose the confederacy of towns that Europeans called Creek. Encyclopedia.com notes that no reliable population estimates exist for the early contact period, but numbers were at least ten times as high as in the eighteenth century.[[2]] The Creeks numbered about 8,500 in 1715 and fell to only 4,000 to 5,000 in the 1720s and 1730s. By 1798 there were about 16,000, and 21,792 just before removal in 1832.[[2]]"
+   },
+   {
+    "figure": {
+     "src": "thecreekandthesoutheast-chicaca1731.jpg",
+     "alt": "Engraving of Spanish soldiers on horseback and on foot entering a burning native village while canoes gather on a river in the distance.",
+     "cap": "Spanish soldiers entering a native town in the province of Chicaza during the de Soto expedition. Engraving, 1731. Library of Congress, Public domain."
+    }
+   },
+   {
+    "h2": "War and Removal"
+   },
+   {
+    "p": "The Creek Confederacy was a nation of towns rather than a state, and its diplomats played Britain, France and Spain against one another for a century. The Red Stick War of 1813 to 1814 split the nation, and Andrew Jackson's victory at Horseshoe Bend forced a cession of millions of acres. By the 1830s the Creeks had been driven west to Indian Territory. By 1859 their population had declined to 13,573.[[2]]"
+   },
+   {
+    "h2": "Legacy"
+   },
+   {
+    "p": "The Oklahoma Historical Society describes the Creek Confederacy as widespread and influential.[[3]] The Georgia mounds of Etowah are preserved as monuments of the Mississippian world."
+   }
+  ],
+  "description": "The Muskogee and the Southeastern Chiefdoms (c. 1000-1830): Mississippian mounds, the Creek Confederacy and removal.",
+  "keywords": [
+   "muskogee",
+   "creek confederacy",
+   "mississippian",
+   "chiefdoms",
+   "etowah",
+   "moundville",
+   "de soto",
+   "horseshoe bend",
+   "ocmulgee",
+   "trail of tears"
+  ]
  },
  {
   "filename": "thethulemigration",
@@ -381,7 +715,56 @@
   "source4label": "University of Alaska Museum: Thule and their Ancestors",
   "source1icon": "thecanadianencyclopedia.ca.png",
   "source3icon": "degruyterbrill.com.png",
-  "source4icon": "uaf.edu.png"
+  "source4icon": "uaf.edu.png",
+  "article": [
+   {
+    "p": "The Thule migration (c. AD 1000-1600) was one of the fastest and most remarkable expansions in human prehistory: the movement of the ancestors of the Inuit across the top of the world, from Alaska to Greenland. Early Inuit groups from northern Alaska moved into the Eastern North American Arctic, meaning Canada and Greenland, and these early Inuit are the direct ancestors of Inuit today.[[1]]"
+   },
+   {
+    "h2": "Name and Origins"
+   },
+   {
+    "p": "Danish archaeologists called the group \"Thule,\" after a community in northern Greenland, a name still common in the archaeological literature.[[1]] The Thule are the precontact ancestors of the Inuit who now live in northern Labrador, and the culture appears to have grown out of an exchange of ideas, and perhaps peoples, from the Bering Sea and north coast of Alaska.[[2]] The University of Alaska Museum says the tradition seems to have developed out of the Norton tradition and was based on hunting large sea mammals in open water, using drag floats attached to harpoon lines.[[4]] Large skin boats and dogs pulling large sleds were other Thule innovations.[[4]] The earliest sites are on islands in the Bering Strait.[[4]]"
+   },
+   {
+    "h2": "The Eastward Spread"
+   },
+   {
+    "p": "Many archaeologists believe that around 1000 years ago, as the climate warmed, leads opened in the ice of the Beaufort Sea and Amundsen Gulf, allowing north Alaskan people to follow bowhead whales eastward in the summer.[[2]] The Canadian Encyclopedia dates the movement later, around 1200 CE, and says that in roughly a century some groups rapidly crossed the Northwest Territories, Nunavut and Greenland, so that by about the fifteenth century early Inuit lived throughout the Eastern Arctic.[[1]] The pace is debated. Robert Park argues that \"rapid\" is the usual description, with some suggesting a few decades, but that the evidence indicates a far slower pace, over centuries rather than decades.[[3]] In the Canadian Arctic the Thule people replaced the Dorset culture in a poorly understood fashion.[[4]] Inuit tradition remembers the Dorset as the Tuniit."
+   },
+   {
+    "h2": "Technology and Life"
+   },
+   {
+    "p": "The Thule used the bones, teeth and skins of the animals they killed to hunt those same animals. Umiaks were large whaling and travelling boats framed with walrus ribs and covered with walrus hide, and smaller one-person skin kayaks were used in the whale hunt.[[2]] Driftwood was fashioned into dog sleds, often with whale bone runners, and sealskin was braided into harnesses.[[2]] Winters were spent in large communities of semisubterranean houses, living on a stored surplus obtained most typically from bowhead whales.[[4]] Later sites show reliance on both maritime and land resources.[[4]]"
+   },
+   {
+    "figure": {
+     "src": "thethulemigration-polarbear.jpg",
+     "alt": "Engraving of an Inuk hunter in a fur parka and boots facing a snarling polar bear with a spear.",
+     "cap": "An Inuk hunter confronting a polar bear with a spear. Charles Francis Hall, 1864. Life with the Esquimaux, Public domain."
+    }
+   },
+   {
+    "h2": "Legacy"
+   },
+   {
+    "p": "Climatic deterioration after the thirteenth century is widely credited with causing the Thule to change their way of life into that of the historic Inuit groups.[[4]] The Thule are distinct from the Dorset and Pre-Dorset, and the Inuit of Canada and Greenland and the Inupiat of Alaska descend from these travelers. The migration stands with the Polynesian voyages as one of the great movements of the pre-industrial world."
+   }
+  ],
+  "description": "The Thule Migration (c. 1000-1600): the Inuit ancestors who spread from Alaska to Greenland and replaced the Dorset.",
+  "keywords": [
+   "thule",
+   "inuit",
+   "migration",
+   "dorset",
+   "bowhead whale",
+   "umiak",
+   "arctic",
+   "greenland",
+   "bering strait",
+   "palaeo-inuit"
+  ]
  },
  {
   "filename": "northwestcoastsocieties",
@@ -401,6 +784,62 @@
   "source2icon": "thecanadianencyclopedia.ca.png",
   "source3": "https://www.metmuseum.org/toah/hd/nort/hd_nort.htm",
   "source3label": "The Metropolitan Museum of Art: Northwest Coast Musical Instruments",
-  "source3icon": "metmuseum.org.png"
+  "source3icon": "metmuseum.org.png",
+  "article": [
+   {
+    "p": "Along the island-strewn coast from northern California to Alaska, Indigenous peoples built one of the most remarkable non-agricultural civilizations in world history. Britannica says the people of the Northwest Coast inhabited a narrow belt of Pacific coastland and offshore islands from the southern border of Alaska to northwestern California.[[1]] Their wealth came from five species of salmon, halibut, herring, shellfish and sea mammals, which supported large permanent villages of cedar-plank houses without farming."
+   },
+   {
+    "h2": "Peoples and Regions"
+   },
+   {
+    "p": "Britannica classifies the peoples into four provinces. The northern province includes speakers of Tlingit, Haida and Tsimshian, and the Wakashan province includes the Kwakiutl, Bella Coola and Nuu-chah-nulth. The Coast Salish-Chinook province extended south to the central coast of Oregon, and the northwestern California province includes the Karok, Yurok, Wiyot and Hupa.[[1]] In Canada, the cultural area is home to the Nuu-chah-nulth, Kwakwaka'wakw, Haida, Coast Salish and Haisla.[[2]] The Tlingit occupy territories from northwest British Columbia to south of the Alaska coast, the Haida live on Haida Gwaii, and the Nuu-chah-nulth on the west coast of Vancouver Island.[[2]]"
+   },
+   {
+    "h2": "Rank, Potlatch and Art"
+   },
+   {
+    "p": "Northwest Coast society was ranked and competitive. House groups held inherited rights to fishing sites and trade routes, and chiefs validated their status through the potlatch, a feast at which hosts distributed blankets, canoes, carved boxes and coppers. Enslaved war captives formed a lower class in many communities. Carved poles raised before houses proclaimed lineage histories and crests, and woven Chilkat blankets, masks and bentwood boxes displayed a distinct art style."
+   },
+   {
+    "figure": {
+     "src": "northwestcoastsocieties-skedans1878.jpg",
+     "alt": "Black and white photograph of the Haida village of Skedans on a shore, with carved poles standing in front of the plank houses.",
+     "cap": "The Haida village of Skedans with its carved poles and houses, Haida Gwaii. George M. Dawson, 1878. Public domain."
+    }
+   },
+   {
+    "h2": "Mariners and Traders"
+   },
+   {
+    "p": "Haida and Tlingit canoes carved from single giant cedars could carry dozens of paddlers on voyages of hundreds of kilometers. Grease trails carried eulachon oil and dentalia shells into the interior, returning furs, obsidian and copper, and dentalia circulated as a standard of value along the coast. Warfare and slave-raiding were part of this world, but so were peace marriages, trade partnerships and shared ceremonies."
+   },
+   {
+    "figure": {
+     "src": "northwestcoastsocieties-nootka1778.jpg",
+     "alt": "Watercolor of a Nootka Sound village with plank houses on a bluff, people on the beach, and dugout canoes at the water.",
+     "cap": "View of the habitations in Nootka Sound, with plank houses and canoes. John Webber, 1778. Public domain."
+    }
+   },
+   {
+    "h2": "Contact and Survival"
+   },
+   {
+    "p": "European and American ships entered this world in the late eighteenth century seeking sea otter furs for the China trade. The Tlingit leader Kowee and the Haida chief Cuneah grew wealthy managing the exchange. Contact also brought smallpox and other epidemics that killed immense numbers, sometimes half a village in a single outbreak. By the early twentieth century, Northwest Coast nations had carried their potlatches, carving arts and communities through the worst of colonial pressure, battered but unbroken."
+   }
+  ],
+  "description": "Pacific Northwest Coast Societies and Maritime Trade: peoples, potlatch, canoes and the sea otter trade.",
+  "keywords": [
+   "northwest coast",
+   "potlatch",
+   "tlingit",
+   "haida",
+   "salmon",
+   "totem poles",
+   "cedar",
+   "sea otter trade",
+   "maritime trade",
+   "coast salish"
+  ]
  }
 ]
