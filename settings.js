@@ -525,16 +525,16 @@
             why: 'If something on this page is broken or not working right, let me know and I will fix it.',
             corner: 'left',
             doodle: bugdoodle,
-            form: 'PASTE_BUG_FORM_URL_HERE',
-            entry: 'entry.0000000001'
+            form: 'https://docs.google.com/forms/d/e/1FAIpQLSegMEEBk6CLRt9cZOGWqeY9oPXZcaY-PjqO2PkBBfY8HRsZvQ/viewform',
+            entry: 'entry.1911684807'
         },
         {
             say: 'Report inaccuracy',
             why: 'If something in this topic is wrong or should be rewritten, tell me and I will check it.',
             corner: 'right',
             doodle: tornpage,
-            form: 'PASTE_INACCURACY_FORM_URL_HERE',
-            entry: 'entry.0000000001'
+            form: 'https://docs.google.com/forms/d/e/1FAIpQLSehpCzbxgKrerlVwI5Og1zGnWzqd6q89uI8FAYPxOpmz0rTTA/viewform',
+            entry: 'entry.352053636'
         }
     ];
     const talecard = document.querySelector('.table');
